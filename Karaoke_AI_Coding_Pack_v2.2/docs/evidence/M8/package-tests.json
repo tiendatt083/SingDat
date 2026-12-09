@@ -1,0 +1,26 @@
+{
+  "atUTC": "2026-12-08T20:38:36.384Z",
+  "scope": "Template/validation/PNG/bundle checks only; fixture identity NOT registered; no Tizen SDK signing/validation or install",
+  "results": [
+    {
+      "id": "M5-P01",
+      "status": "PASS"
+    },
+    {
+      "id": "M5-P02",
+      "status": "PASS"
+    },
+    {
+      "id": "M5-P03",
+      "status": "PASS"
+    },
+    {
+      "id": "M5-P04",
+      "status": "PASS"
+    },
+    {
+      "id": "M5-P05",
+      "status": "PASS"
+    }
+  ]
+}

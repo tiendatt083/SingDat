@@ -1,0 +1,49 @@
+{
+  "atUTC": "2026-12-08T08:14:49.080Z",
+  "scope": "Actual browser + production IFrame adapter/HTTP/realtime/host surface, intercepted official script/embed and API/WS fixtures only; no real media/key/cloud/device",
+  "actualYouTubePlayback": false,
+  "results": [
+    {
+      "id": "M4-E01 official adapter creation, autoplay blocked and actual browser OK gesture",
+      "status": "PASS",
+      "observed": {
+        "officialAdapterUnderInterceptedScript": true,
+        "realTrustedBrowserMouse": true,
+        "noRepeatedAutoplay": true,
+        "oneIframe": true,
+        "controlsAndTickerOutsidePlayer": true,
+        "actualYouTubePlayback": false
+      }
+    },
+    {
+      "id": "M4-E02 pause/resume desired vs observed, hidden surface pauses and skip updates ticker",
+      "status": "PASS",
+      "observed": {
+        "canonicalHttpControls": true,
+        "observationsViaAdapter": true,
+        "explicitLifecycleVisibilityPauses": true,
+        "manualSkipOne": true
+      }
+    },
+    {
+      "id": "M4-E03 error153 and network failure preserve current/queue; explicit retry only",
+      "status": "PASS",
+      "observed": {
+        "identity153NoAutoSkip": true,
+        "noAutomaticRecueLoop": true,
+        "explicitRetry": true,
+        "transient5NoDrain": true
+      }
+    },
+    {
+      "id": "M4-E04 network resync rejects offline actions and discards stale ENDED",
+      "status": "PASS",
+      "observed": {
+        "offlineDisabled": true,
+        "noStaleEndedReplay": true,
+        "reconnectedAuthoritativeSnapshot": true,
+        "queuePreserved": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "atUTC": "2026-12-08T06:35:01.861Z",
+  "sourceSha256": "07105a3eca100dc542ea631ebed3c098e8566ef445dc987d7b40086403081a43",
+  "valid": false,
+  "accepted": 0,
+  "errors": [
+    {
+      "code": "CSV_HEADER_MUST_BE_ID_TITLE_ARTIST_PROVENANCE"
+    }
+  ]
+}

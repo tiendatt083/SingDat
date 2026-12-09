@@ -1,0 +1,293 @@
+{
+  "generatedAtUTC": "2026-12-08T20:51:24.619Z",
+  "clientDate": "2026-12-09",
+  "timezone": "Asia/Saigon",
+  "milestone": "M8 only",
+  "status": "BLOCKED",
+  "releaseReady": false,
+  "localChecksPass": true,
+  "version": "2.2.0-m8",
+  "gitSHA": null,
+  "gitReason": "Source pack has no Git commit; SHA256 manifest supplied",
+  "node": "v24.18.0",
+  "versions": {
+    "typescript": "6.0.3",
+    "eslint": "10.16.0",
+    "typescript-eslint": "8.75.0",
+    "vite": "8.4.1",
+    "vitest": "5.1.2",
+    "zod": "4.6.7",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "hono": "5.0.0",
+    "wrangler": "4.171.1",
+    "miniflare": "5.20261203.0-beta",
+    "workerd": "1.20261203.1",
+    "electron": "45.6.1",
+    "electron-builder": "26.18.0",
+    "tar": "8.0.2",
+    "ws": "8.23.1",
+    "qrcode": "1.5.4",
+    "jsqr": "1.4.0",
+    "fuse.js": "7.5.0"
+  },
+  "sourceInventory": "docs/evidence/M8/inventory.json",
+  "artifacts": {
+    "workerAndClientBuilds": [
+      {
+        "path": "dist/assets/assets/index-D9c0kiAJ.js",
+        "bytes": 360373,
+        "sha256": "5ca7cb6315cbc839403f1d08eeace512e6a583c0d9a4121d5e96f56aa40bea9d"
+      },
+      {
+        "path": "dist/assets/assets/index-jaYnlnNd.css",
+        "bytes": 4699,
+        "sha256": "1b64558075d1726436ccd6c68575645cdb3511c423d0453576ef5237766b0ff0"
+      },
+      {
+        "path": "dist/assets/desktop/assets/index-1WJwr_4u.js",
+        "bytes": 415280,
+        "sha256": "0eb2f7125461cf3fa3fced80bf642fa19ddd69f33b89ff502673b6917a03d025"
+      },
+      {
+        "path": "dist/assets/desktop/assets/index-CXeRnNOY.css",
+        "bytes": 8601,
+        "sha256": "b420d5796decca88c9fe60fcd33f77264ac41932990e01ac05aada21197cf254"
+      },
+      {
+        "path": "dist/assets/desktop/index.html",
+        "bytes": 771,
+        "sha256": "631d7c1b9cf4e4324a432b534ea965eac9820ad26040b1acb18a90cc08c295c7"
+      },
+      {
+        "path": "dist/assets/index.html",
+        "bytes": 712,
+        "sha256": "12cc67ea11ea3cfb522b8354c0c311e8a7e2cb0837ef619716759344215388f4"
+      },
+      {
+        "path": "dist/assets/tv/assets/index-Cyxjo_iL.css",
+        "bytes": 6340,
+        "sha256": "0012dfdcdf7e62c6541085bb9032ca16d1448bcacbe1c2ca50cf849965397d25"
+      },
+      {
+        "path": "dist/assets/tv/assets/index-TNA8EZvY.js",
+        "bytes": 414307,
+        "sha256": "0782b4cb0955194090f4b0bf9139ca2cb47fbf3649a310ec2d61283371f32aa8"
+      },
+      {
+        "path": "dist/assets/tv/index.html",
+        "bytes": 748,
+        "sha256": "e8841e4dd65adcbf418c269f7191280f3d9caa78c20e1af76accf22c7fbbd59b"
+      },
+      {
+        "path": "dist/desktop/icon.ico",
+        "bytes": 2003,
+        "sha256": "95458beebae6bb390e36049b3af68b05f98cd78313d9de89333df5c6fc8e2c4c"
+      },
+      {
+        "path": "dist/desktop/main.cjs",
+        "bytes": 794207,
+        "sha256": "65a7a48608658c5872e24735c10b9242805740b8168e7cb9fd79647ed9a5c266"
+      },
+      {
+        "path": "dist/desktop/package.json",
+        "bytes": 176,
+        "sha256": "1a73f806fed145f7a045bd6c26166264c6a5dfd22b0068e0b1795003fd16dfb4"
+      },
+      {
+        "path": "dist/desktop/preload.cjs",
+        "bytes": 776613,
+        "sha256": "ecd468fc441fd8f609623207ed66086d4f23c19958722cc0c97b78f035fc66bf"
+      },
+      {
+        "path": "dist/desktop/renderer/assets/index-1WJwr_4u.js",
+        "bytes": 415280,
+        "sha256": "0eb2f7125461cf3fa3fced80bf642fa19ddd69f33b89ff502673b6917a03d025"
+      },
+      {
+        "path": "dist/desktop/renderer/assets/index-CXeRnNOY.css",
+        "bytes": 8601,
+        "sha256": "b420d5796decca88c9fe60fcd33f77264ac41932990e01ac05aada21197cf254"
+      },
+      {
+        "path": "dist/desktop/renderer/index.html",
+        "bytes": 771,
+        "sha256": "631d7c1b9cf4e4324a432b534ea965eac9820ad26040b1acb18a90cc08c295c7"
+      },
+      {
+        "path": "dist/worker/build-inputs.json",
+        "bytes": 6637,
+        "sha256": "c1439f26e1985035fa22586b9c116d85e2833e83042cf70a6a2f6ed3241bf754"
+      },
+      {
+        "path": "dist/worker/index.mjs",
+        "bytes": 1031763,
+        "sha256": "1d903146a77dc9488d4fddae8aa254a92676aabdc83e3c6ec499a86a08108042"
+      }
+    ],
+    "wgt": null,
+    "exe": null
+  },
+  "live": {
+    "stagingUrl": null,
+    "productionUrl": null,
+    "workerVersionId": null,
+    "accountPlanVerified": null,
+    "actualProjectQuota": null,
+    "actualYouTubeCalls": 0,
+    "actualVideoSound": false
+  },
+  "authorization": {
+    "stagingDeploy": "NOT AUTHORIZED; owner previously deferred cloud configuration",
+    "productionDeploy": "NOT AUTHORIZED",
+    "paidUpgrade": false,
+    "realYouTube": "DEFERRED by owner",
+    "ownerReleaseSignoff": null
+  },
+  "gates": [
+    {
+      "id": "G1",
+      "status": "PARTIAL",
+      "reason": "Local reproducible checks recorded; remote CI not run and source pack has no Git commit."
+    },
+    {
+      "id": "G2",
+      "status": "PARTIAL",
+      "reason": "Auth/search/queue/clock fixtures pass; T07 actual progressing media and live upstream absent."
+    },
+    {
+      "id": "G3",
+      "status": "PARTIAL",
+      "reason": "69 browser screenshots and interactions; physical/native/public UI acceptance absent."
+    },
+    {
+      "id": "G4",
+      "status": "BLOCKED",
+      "reason": "No authorized deployment/live URL/real provider/corpus/native WGT/EXE/device proof."
+    },
+    {
+      "id": "G5",
+      "status": "PARTIAL",
+      "reason": "Runbooks and bundle hashes provided; native hashes/live URL/Git commit and owner release signoff absent."
+    }
+  ],
+  "acceptanceMatrix": "docs/evidence/M8/acceptance-matrix.json",
+  "counts": {
+    "unit": 66,
+    "doAndNetwork": 100,
+    "releaseChecks": 4,
+    "browser": 27,
+    "packageSource": 10,
+    "screenshots": 69
+  },
+  "screenshots": [
+    "docs/evidence/M8/screenshots/H00-offline-1280.png",
+    "docs/evidence/M8/screenshots/H00-offline-1920.png",
+    "docs/evidence/M8/screenshots/H00-setup-1280.png",
+    "docs/evidence/M8/screenshots/H00-setup-1920.png",
+    "docs/evidence/M8/screenshots/H01-home-1280.png",
+    "docs/evidence/M8/screenshots/H01-home-1920.png",
+    "docs/evidence/M8/screenshots/H02-room-1280.png",
+    "docs/evidence/M8/screenshots/H02-room-1920.png",
+    "docs/evidence/M8/screenshots/H03-waiting-1280.png",
+    "docs/evidence/M8/screenshots/H03-waiting-1920.png",
+    "docs/evidence/M8/screenshots/H04-search-1280.png",
+    "docs/evidence/M8/screenshots/H04-search-1920.png",
+    "docs/evidence/M8/screenshots/H05-playlist-1280.png",
+    "docs/evidence/M8/screenshots/H05-playlist-1920.png",
+    "docs/evidence/M8/screenshots/H05-results-1280.png",
+    "docs/evidence/M8/screenshots/H05-results-1920.png",
+    "docs/evidence/M8/screenshots/H06-identity-error-1280.png",
+    "docs/evidence/M8/screenshots/H06-player-fixture-1280.png",
+    "docs/evidence/M8/screenshots/H06-player-fixture-1920.png",
+    "docs/evidence/M8/screenshots/H07-devices-1280.png",
+    "docs/evidence/M8/screenshots/H07-devices-1920.png",
+    "docs/evidence/M8/screenshots/H07-queue-1280.png",
+    "docs/evidence/M8/screenshots/H07-queue-1920.png",
+    "docs/evidence/M8/screenshots/H08-privacy-1280.png",
+    "docs/evidence/M8/screenshots/H08-privacy-1920.png",
+    "docs/evidence/M8/screenshots/H08-settings-1280.png",
+    "docs/evidence/M8/screenshots/H08-settings-1920.png",
+    "docs/evidence/M8/screenshots/H08-terminal-1280.png",
+    "docs/evidence/M8/screenshots/H08-terminal-1920.png",
+    "docs/evidence/M8/screenshots/player-fixture-1280.png",
+    "docs/evidence/M8/screenshots/player-fixture-153.png",
+    "docs/evidence/M8/screenshots/player-fixture-1920.png",
+    "docs/evidence/M8/screenshots/player-fixture-offline.png",
+    "docs/evidence/M8/screenshots/W01-join-1440.png",
+    "docs/evidence/M8/screenshots/W01-join-390.png",
+    "docs/evidence/M8/screenshots/W01-join-768.png",
+    "docs/evidence/M8/screenshots/W02-empty-1440.png",
+    "docs/evidence/M8/screenshots/W02-empty-390.png",
+    "docs/evidence/M8/screenshots/W02-empty-768.png",
+    "docs/evidence/M8/screenshots/W02-playlist-390.png",
+    "docs/evidence/M8/screenshots/W02-results-390.png",
+    "docs/evidence/M8/screenshots/W02-suggestions-390.png",
+    "docs/evidence/M8/screenshots/W03-controls-390.png",
+    "docs/evidence/M8/screenshots/W03-controls-768.png",
+    "docs/evidence/M8/screenshots/W04-desktop-1440.png",
+    "docs/evidence/M8/screenshots/W05-closed-390.png",
+    "docs/evidence/M8/screenshots/W05-expired-390.png",
+    "docs/evidence/M8/screenshots/W05-full-390.png",
+    "docs/evidence/M8/screenshots/W05-locked-390.png",
+    "docs/evidence/M8/screenshots/W05-offline-390.png",
+    "docs/evidence/M8/screenshots/W05-quota100-390.png",
+    "docs/evidence/M8/screenshots/W05-quota80-390.png",
+    "docs/evidence/M8/screenshots/W05-quota90-confirm-390.png",
+    "docs/evidence/M8/screenshots/W05-revoked-390.png",
+    "docs/evidence/M8/screenshots/windows-devices-1280.png",
+    "docs/evidence/M8/screenshots/windows-enrollment-1280.png",
+    "docs/evidence/M8/screenshots/windows-home-1280.png",
+    "docs/evidence/M8/screenshots/windows-offline-1280.png",
+    "docs/evidence/M8/screenshots/windows-player-fullscreen-layout-fixture.png",
+    "docs/evidence/M8/screenshots/windows-player-window-fixture.png",
+    "docs/evidence/M8/screenshots/windows-queue-1920.png",
+    "docs/evidence/M8/screenshots/windows-results-1000.png",
+    "docs/evidence/M8/screenshots/windows-results-1280.png",
+    "docs/evidence/M8/screenshots/windows-room-1280.png",
+    "docs/evidence/M8/screenshots/windows-search-1280.png",
+    "docs/evidence/M8/screenshots/windows-service-1280.png",
+    "docs/evidence/M8/screenshots/windows-settings-1280.png",
+    "docs/evidence/M8/screenshots/windows-terminal-1280.png",
+    "docs/evidence/M8/screenshots/windows-waiting-1280.png"
+  ],
+  "security": {
+    "sourceScan": "PASS",
+    "dependencyAudit": "PARTIAL",
+    "counts": {
+      "info": 0,
+      "low": 0,
+      "moderate": 11,
+      "high": 0,
+      "critical": 0,
+      "total": 11
+    }
+  },
+  "coverage": "docs/evidence/M8/coverage-review.json",
+  "benchmark": "docs/evidence/M8/benchmark.json",
+  "rollback": {
+    "scope": "Local exact M7 archive/current bundle restarts with unchanged schemas; not cloud rollback",
+    "evidence": "docs/evidence/M8/release-checks.json",
+    "targetEligibility": "BLOCKED: archived M7 native provider defect; no known-good published target",
+    "knownGoodPublishedTarget": null,
+    "legacyM7NativeProviderBug": "Reproduced; M8 fetch receiver fix verified using native runtime and fixture upstream",
+    "databaseRestorePerformed": false
+  },
+  "blockers": [
+    "G4 unmet; live deployment and actual Google/Cloudflare account verification deferred",
+    "Native WGT/EXE installers/player identity and actual video/audio/device/laptop-off/reboot acceptance missing",
+    "Approved corpus/real playlists/coverage missing; six-row seed is sample only",
+    "M7 archived rollback target has provider receiver defect; no known-good published rollback target",
+    "Remote CI/Git commit/owner release signoff absent",
+    "Dependency dev/build advisories require review"
+  ],
+  "notPerformed": {
+    "cloudDeploy": true,
+    "cloudRollback": true,
+    "paidUpgrade": true,
+    "pushOrTag": true,
+    "newServiceRegistration": true,
+    "actualDeviceInstall": true
+  },
+  "nextAction": "Owner chooses blocker-remediation task or provides non-secret evidence and explicit authorization later; no M9 and no automatic deployment."
+}

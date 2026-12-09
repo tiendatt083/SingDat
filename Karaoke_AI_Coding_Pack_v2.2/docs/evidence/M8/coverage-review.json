@@ -1,0 +1,20 @@
+{
+  "atUTC": "2026-12-08T20:36:05.910Z",
+  "status": "BLOCKED",
+  "productionOwnerCatalogSupplied": false,
+  "productionOwnerPlaylistsSupplied": false,
+  "freshNamespaceCatalog": {
+    "singleton": 1,
+    "version": 0,
+    "owner_approved": 0,
+    "source_sha256": null,
+    "row_count": 0,
+    "imported_at": null
+  },
+  "freshNamespaceConfiguredPlaylists": 0,
+  "remoteProductionData": "NOT INSPECTED / owner deferred access",
+  "seedValidationReport": "docs/evidence/M8/catalog-validation.json",
+  "sampleNotProduction": true,
+  "coveragePercentage": null,
+  "reason": "Only repository sample available; no approved corpus, selected real playlists, representative query set or live provider evidence. Synthetic test catalogs are excluded from coverage."
+}

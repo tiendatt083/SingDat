@@ -1,0 +1,51 @@
+{
+  "atUTC": "2026-12-08T03:06:16.922Z",
+  "id": "M0-PLAYER-WEB-01",
+  "status": "BLOCKED",
+  "videoSource": "Official YouTube IFrame API documentation sample M7lc1UVf-VE; owner allowed M0 playback test",
+  "surface": "local HTTP Chrome; not hosted HTTPS, TV or installed Electron",
+  "requests": [
+    {
+      "host": "www.youtube.com",
+      "kind": "iframe_api",
+      "refererOrigin": "http://127.0.0.1:8790"
+    }
+  ],
+  "failures": [
+    {
+      "host": "www.youtube.com",
+      "error": "net::ERR_CONNECTION_RESET"
+    }
+  ],
+  "actualSoundVerified": false,
+  "naturalEndedVerified": false,
+  "events": [
+    {
+      "atUTC": "2026-12-08T03:06:17.435Z",
+      "type": "surface",
+      "detail": {
+        "protocol": "http:",
+        "origin": "http://127.0.0.1:8790",
+        "secureContext": true,
+        "ownerApprovedVideo": true,
+        "registeredAppIdentityVerified": false,
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+        "viewport": {
+          "width": 1280,
+          "height": 900
+        }
+      }
+    },
+    {
+      "atUTC": "2026-12-08T03:06:17.515Z",
+      "type": "load-requested",
+      "detail": null
+    },
+    {
+      "atUTC": "2026-12-08T03:06:17.596Z",
+      "type": "iframe-api-network-error",
+      "detail": null
+    }
+  ],
+  "reason": "Real provider network failure; no event simulated"
+}

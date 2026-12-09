@@ -1,0 +1,13 @@
+{
+  "atUTC": "2026-12-08T06:29:22.795Z",
+  "sourceSha256": "1890bc965524a6b18dafabbde52bffe814ab3e3c37550d92a678ddd5cb6ce986",
+  "valid": true,
+  "rows": 6,
+  "accepted": 6,
+  "duplicates": 0,
+  "missingProvenance": 0,
+  "limitedSample": true,
+  "errors": [],
+  "coverage": "SAMPLE_ONLY_NOT_PRODUCTION",
+  "estimatedMinimumSqlRowWrites": 224
+}

@@ -1,0 +1,80 @@
+{
+  "atUTC": "2026-12-08T20:39:17.184Z",
+  "scope": "Real local certificate-verified HTTPS/WSS network and actual Worker/SQLite DO; ephemeral CA trusted only by test client, no TLS bypass or OS trust modifications. Provider/clock/host playback witnesses are fixtures. Not deployed public WSS or physical host.",
+  "results": [
+    {
+      "id": "M7-I01",
+      "status": "PASS",
+      "observed": {
+        "actualHttps": true,
+        "untrustedCertificateRejected": true,
+        "explicitEphemeralTestCa": true,
+        "systemTrustUnchanged": true,
+        "tlsVerificationEnabled": true
+      }
+    },
+    {
+      "id": "M7-I02",
+      "status": "PASS",
+      "observed": {
+        "actualWss": true,
+        "actualHttpCommandBroadcast": true,
+        "secureCookieAndJoinReceipt": true,
+        "slotCount": 1,
+        "ackDoesNotFakePlaying": true,
+        "actualMedia": false
+      }
+    },
+    {
+      "id": "M7-I03",
+      "status": "PASS",
+      "observed": {
+        "realTlsOriginRejected": true,
+        "wrongOriginDoesNotConsumeTicket": true,
+        "replay401": true,
+        "hostOnly403": true,
+        "csrf403": true
+      }
+    },
+    {
+      "id": "M7-I04",
+      "status": "PASS",
+      "observed": {
+        "actualWssRevokedEvent": true,
+        "httpOnlyCookieExpiredByServer": true,
+        "newAdmissionLocked": true,
+        "noSessionResurrection": true
+      }
+    },
+    {
+      "id": "M7-I05",
+      "status": "PASS",
+      "observed": {
+        "actualHttpsConcurrentJoins": 6,
+        "accepted": 5,
+        "webCount": 5,
+        "sixthRejected": true
+      }
+    },
+    {
+      "id": "M7-I06",
+      "status": "PASS",
+      "observed": {
+        "fakeClockActivityMinutes": 315,
+        "unchangedQrAndCode": true,
+        "noGuestIdle": true,
+        "deadlineMinusOneActive": true,
+        "exactDeadlineTerminal": true,
+        "actualPlaybackDuration": false
+      }
+    }
+  ],
+  "fixtureUpstreamCounts": {
+    "search": 0,
+    "videos": 2,
+    "playlistItems": 0,
+    "unexpected": 0
+  },
+  "actualProviderCalls": 0,
+  "actualMedia": false
+}

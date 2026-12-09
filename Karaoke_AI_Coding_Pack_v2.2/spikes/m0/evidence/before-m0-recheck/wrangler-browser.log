@@ -1,0 +1,8 @@
+[wrangler:info] Ready on http://127.0.0.1:8790
+[wrangler:info] GET /health 200 OK (385ms)
+[wrangler:info] GET / 200 OK (12ms)
+[wrangler:info] GET /style.css 200 OK (10ms)
+[wrangler:info] GET /player.js 200 OK (13ms)
+[wrangler:info] GET /config.js 200 OK (17ms)
+[wrangler:info] GET /favicon.ico 404 Not Found (9ms)
+[wrangler:info] GET /probe/room/ws 101 Switching Protocols (20ms)

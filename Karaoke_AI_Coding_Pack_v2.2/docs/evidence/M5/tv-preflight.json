@@ -1,0 +1,17 @@
+﻿{
+    "atUTC":  "2026-12-08T09:00:54.9301409+00:00",
+    "os":  "Microsoft Windows NT 10.0.26300.0",
+    "sdkSelection":  "Studio 6.1 Windows x64; TV Extension 10.0.0; Certificate Extension \u003e=2.0.73; selected in M0, not installation evidence",
+    "target":  "UA55TU8100KXXV; Tizen 5.5 / Chromium 69 per model-year docs; engine NOT measured",
+    "firmware":  "T-NKLUABC-2743.0, A2811712/011300, BT-S (owner-reported)",
+    "cliAvailable":  false,
+    "sdbAvailable":  false,
+    "conventionalSdkPathExists":  false,
+    "certificateProfileConfigured":  false,
+    "hardware":  "BLOCKED: owner has no TV available",
+    "signedWgt":  "NOT BUILT",
+    "install":  "NOT RUN",
+    "actualPlayback":  "NOT RUN",
+    "laptopOff":  "NOT RUN",
+    "cloudAndYoutube":  "Owner deferred configuration"
+}

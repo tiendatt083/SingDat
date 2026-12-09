@@ -1,0 +1,69 @@
+{
+  "name": "karaoke-system-v22",
+  "version": "2.2.0-m8",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=24.18.0 <25",
+    "npm": ">=11 <12"
+  },
+  "scripts": {
+    "lint": "eslint apps packages tests scripts types *.ts *.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:integration": "node scripts/integration.mjs",
+    "test:e2e": "node scripts/e2e.mjs",
+    "test:security": "node scripts/security.mjs",
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/dev.mjs",
+    "build:tv": "node scripts/build.mjs --tv-only",
+    "package:win": "node scripts/package-win.mjs",
+    "deploy:staging": "node scripts/deploy.mjs",
+    "migrations:check": "node scripts/migrations.mjs --check",
+    "inventory": "node scripts/inventory.mjs",
+    "test:tv": "node scripts/tv-e2e.mjs",
+    "prepare:tv": "node scripts/prepare-tv.mjs",
+    "package:tv": "powershell -NoProfile -File scripts/package-tv.ps1",
+    "test:desktop": "node scripts/desktop-e2e.mjs",
+    "test:desktop:native": "node scripts/desktop-native.mjs",
+    "test:desktop:package": "node scripts/desktop-package-test.mjs",
+    "test:web": "node scripts/web-e2e.mjs",
+    "test:release": "node scripts/release-checks.mjs",
+    "release:manifest": "node scripts/release-manifest.mjs",
+    "release:check": "node scripts/release-manifest.mjs --check"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "5.20261207.1",
+    "@eslint/js": "10.0.1",
+    "@playwright/test": "1.65.2",
+    "@types/node": "24.19.4",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.3.1",
+    "electron": "45.6.1",
+    "electron-builder": "26.18.0",
+    "esbuild": "0.28.2",
+    "eslint": "10.16.0",
+    "globals": "17.15.0",
+    "jsqr": "1.4.0",
+    "miniflare": "5.20261203.0-beta",
+    "qrcode": "1.5.4",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.75.0",
+    "vite": "8.4.1",
+    "vitest": "5.1.2",
+    "wrangler": "4.171.1",
+    "ws": "8.23.1"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true,
+    "workerd@1.20261203.1": true
+  },
+  "overrides": {
+    "tar": "8.0.2"
+  }
+}

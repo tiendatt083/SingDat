@@ -1,0 +1,10 @@
+{
+  "atUTC": "2026-12-08T03:01:27.687Z",
+  "results": [
+    {
+      "id": "M0-ELECTRON-01",
+      "status": "BLOCKED",
+      "error": "MISSING_ELECTRON_BINARY: official GitHub download required; TLS must remain enabled"
+    }
+  ]
+}

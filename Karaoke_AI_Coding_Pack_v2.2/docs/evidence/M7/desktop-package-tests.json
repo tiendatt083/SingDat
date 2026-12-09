@@ -1,0 +1,27 @@
+{
+  "atUTC": "2026-12-08T20:14:10.284Z",
+  "scope": "electron-builder config schema/local packaged assets/icon/source security; NOT NSIS build/install/runtime/identity proof",
+  "results": [
+    {
+      "id": "M6-P01",
+      "status": "PASS"
+    },
+    {
+      "id": "M6-P02",
+      "status": "PASS"
+    },
+    {
+      "id": "M6-P03",
+      "status": "PASS"
+    },
+    {
+      "id": "M6-P04",
+      "status": "PASS"
+    },
+    {
+      "id": "M6-P05",
+      "status": "PASS"
+    }
+  ],
+  "mainBundleSha256": "8100074811a740c3153b604d965fd07332dbff7cc2b28890eccc57a159d14cfa"
+}

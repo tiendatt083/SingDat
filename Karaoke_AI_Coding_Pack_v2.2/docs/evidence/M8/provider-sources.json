@@ -1,0 +1,24 @@
+{
+  "checkedClientDate": "2026-12-09",
+  "timezone": "Asia/Saigon",
+  "scope": "Read-only official published constraints; no authenticated account or dashboard inspected",
+  "cloudflare": {
+    "pricingSource": "https://developers.cloudflare.com/durable-objects/platform/pricing/",
+    "limitsSource": "https://developers.cloudflare.com/durable-objects/platform/limits/",
+    "publishedFree": {"requestsPerDay":100000,"durationGbSecondsPerDay":13000,"sqliteRowsReadPerDay":5000000,"sqliteRowsWrittenPerDay":100000,"sqliteAccountStorageGb":5,"dailyReset":"00:00 UTC"},
+    "actualAccountPlan":null,"actualAccountQuotas":null,"actualBilledUsage":null,
+    "accountBenchmarkStatus":"BLOCKED: owner deferred configuration and deployment"
+  },
+  "youtube": {
+    "source":"https://developers.google.com/youtube/data/determine_quota_cost",
+    "publishedDefaultSearchCallsPerDay":100,"publishedOtherUnitsPerDay":10000,"reset":"00:00 America/Los_Angeles",
+    "actualProjectQuota":null,"actualUpstreamCalls":0,"status":"BLOCKED: owner deferred real key/provider validation"
+  },
+  "rollback": {
+    "source":"https://developers.cloudflare.com/workers/versions-and-deployments/rollbacks/",
+    "connectedResourcesDoNotRollbackWithCode":true,
+    "classLifecycleMigrationChangesCanBlockRollback":true,
+    "oldVersionAssetsMustBeCompatible":true,
+    "actualCloudRollback":"NOT RUN"
+  }
+}

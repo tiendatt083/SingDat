@@ -1,0 +1,450 @@
+{
+  "atUTC": "2026-12-08T19:28:02.595Z",
+  "records": [
+    {
+      "path": "docs/evidence/M6/screenshots/H00-offline-1280.png",
+      "bytes": 55037,
+      "sha256": "4c9d83ee91d02be941109706d9c5d3d51313d4b7dba8685a4163300d1716ebcd",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/screenshots/H00-offline-1920.png",
+      "bytes": 111990,
+      "sha256": "5dda4cd77381df0b368d59778811419ec755bbcf5dcc0e30422ddb3d2e69b1c0",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/screenshots/H00-setup-1280.png",
+      "bytes": 38641,
+      "sha256": "e101dbfc00e5d924c115f721b3f8240c60ab80d6008db80e677985f175c4f1a9",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/screenshots/H00-setup-1920.png",
+      "bytes": 81534,
+      "sha256": "9aa055c051aeaae969dca95a6e2404adce3ae649b6ec0dfe260905dd4884bf13",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/screenshots/H01-home-1280.png",
+      "bytes": 32118,
+      "sha256": "30c419266729b0d05da8bd4095178c94141c48b80a78c5e7aaeaae5522f7589e",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/screenshots/H01-home-1920.png",
+      "bytes": 62528,
+      "sha256": "53b6023830911270db1af90e82739ec34bd6cd48d9fbde06429384af9af498cc",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/screenshots/H02-room-1280.png",
+      "bytes": 64727,
+      "sha256": "d82342f57d167197b8807b1e370bb12dd82075a1c71ce5d2a127aca591a141c4",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/screenshots/H02-room-1920.png",
+      "bytes": 116598,
+      "sha256": "fd3479f1f24bf2e535939b25eb313b985c6e34c221ab4b26aaad89c38076d3c6",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/screenshots/H03-waiting-1280.png",
+      "bytes": 64348,
+      "sha256": "0434cfa0aaa7f0df57281abeef282f833ecdb2df800a6433285dee0ed050c2eb",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/screenshots/H03-waiting-1920.png",
+      "bytes": 105915,
+      "sha256": "1195075e86c1bc7ad9f4bad19138c8f91dcc1c84bd172090d30d779442d62926",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/screenshots/H04-search-1280.png",
+      "bytes": 63696,
+      "sha256": "937cd21b61433b9f8e57b6b38b42dbd87ec1968603c984b41398b2bd36827ab0",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/screenshots/H04-search-1920.png",
+      "bytes": 133033,
+      "sha256": "12acd1ea936abcb46db14c7f4e619cad4786af6508484411eeca4d242c974bb8",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/screenshots/H05-playlist-1280.png",
+      "bytes": 58318,
+      "sha256": "3f3854eadba1f1f311425344cfd45ad95ac3da5d2e43c93821d95ff5f347dd60",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/screenshots/H05-playlist-1920.png",
+      "bytes": 159927,
+      "sha256": "9c75ad4c17134b2ab47e754fb1237ef58fb193c0de9ae07c6a4baf5df773ce44",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/screenshots/H05-results-1280.png",
+      "bytes": 54722,
+      "sha256": "010e85c4a6eb3426c2f3e7dc3a2ae317bf3bfd8833d9f06f24705e15bd087342",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/screenshots/H05-results-1920.png",
+      "bytes": 155119,
+      "sha256": "993bdc57a139cbec352960bbb342ebd4a56a22bcfb4829faf42ca18943ce263b",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/screenshots/H06-identity-error-1280.png",
+      "bytes": 37897,
+      "sha256": "297ca48b51684656c14255555e17f9c9c4dc69797bcd37533135565b35650b8c",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/screenshots/H06-player-fixture-1280.png",
+      "bytes": 34204,
+      "sha256": "04400afa4721ab8d05b7dc86827750a8d091f442a59154c7d90bbcdd3f2d6775",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/screenshots/H06-player-fixture-1920.png",
+      "bytes": 57143,
+      "sha256": "7d1563b6e6ca63ee575a90c3f9aa6c4a8dc6f9cd432ab3614166dff858fedb98",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/screenshots/H07-devices-1280.png",
+      "bytes": 38592,
+      "sha256": "16f59d3e5d893f9e8ace16df21c7e8be7c418e043670b25c2b8172b8a5b088fd",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/screenshots/H07-devices-1920.png",
+      "bytes": 80205,
+      "sha256": "4b4d6586d892b601caaca3ea6aab92efa580b20c45e12b5106da2902d6c17358",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/screenshots/H07-queue-1280.png",
+      "bytes": 60421,
+      "sha256": "3c87beff16bbde14dc7bd7290a87d08f7e8f4e4c18259d829bb04280f6557bf2",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/screenshots/H07-queue-1920.png",
+      "bytes": 132383,
+      "sha256": "c425170babd6e76fc363e1624334a4d5fba85735c616d24b2ded3aff95e5ebc6",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/screenshots/H08-privacy-1280.png",
+      "bytes": 56484,
+      "sha256": "ed5432c1d39fbd8eba0f021ef5a3c3788fb601bf7043cfaf6838d59ed5f7acca",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/screenshots/H08-privacy-1920.png",
+      "bytes": 124086,
+      "sha256": "22abb0cb5b5f2fe3170674e7364bd87fa94cd77b4b397f9baa2780e9fb716691",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/screenshots/H08-settings-1280.png",
+      "bytes": 46270,
+      "sha256": "85eac64dc4333545200a25f1b8ce7b1cdab67f30a3d14df10668b6592950cb53",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/screenshots/H08-settings-1920.png",
+      "bytes": 95649,
+      "sha256": "d85e495ac87a43fdeb7a15c503cc4f147aa616c33b62f93bf8ebc04d972fbcc8",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/screenshots/H08-terminal-1280.png",
+      "bytes": 37792,
+      "sha256": "d2788fe2c83225618d90073ae20d9f35568081e75d257a35250fcdaa2eed572b",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/screenshots/H08-terminal-1920.png",
+      "bytes": 75356,
+      "sha256": "6af29d06da99ec88a16afa64f7993299809ee14f5cea76ab00c743461d99706d",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/screenshots/player-fixture-1280.png",
+      "bytes": 28194,
+      "sha256": "a4ed5bbe19b8a911ff8bae70323354c269836a5a9af65d1a01b1857fbcfa5273",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/screenshots/player-fixture-153.png",
+      "bytes": 38916,
+      "sha256": "1cc4c00a5dc58a99313bfb8df8b7074d749169060c722cbb70ed35ce050ca649",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/screenshots/player-fixture-1920.png",
+      "bytes": 41919,
+      "sha256": "87e9814cf9307787a0baabaf7f77a63fb83ee1a623517435bc4b645e3641edf1",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/screenshots/player-fixture-offline.png",
+      "bytes": 34322,
+      "sha256": "b52c2e7937d3a5fa5f47edf11941583fe5cc1ef926d491fe00057a03269f39a6",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/screenshots/web-1440.png",
+      "bytes": 51415,
+      "sha256": "adedcc1ae108071f3410108cb6f4e446a7c1457771204ad1059ef9276e8837a3",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/screenshots/web-390.png",
+      "bytes": 43794,
+      "sha256": "092ac3f42866508f843b64c70f281f69f984325b120fc69a5910185f9b552f65",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/screenshots/web-768.png",
+      "bytes": 49549,
+      "sha256": "f3255bbf759cca74bd5767869c245c34ce2c19db118bf5bc7ecfa94396c50b2f",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/screenshots/web-offline-test.png",
+      "bytes": 51521,
+      "sha256": "60d5a9eb74225ca9c41ab405ab65fce8342e99182fe51330fe360ffca3282439",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/screenshots/windows-devices-1280.png",
+      "bytes": 52133,
+      "sha256": "b5273b09ea39243529db3a1a886b6f3ac9f40f174a29d192941a2bb71653f5ef",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/screenshots/windows-enrollment-1280.png",
+      "bytes": 54517,
+      "sha256": "1b8f70d2dfafa0327cbc683a62a0c1c22d4ca9fdacea98cd88c264a1a647c81e",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/screenshots/windows-home-1280.png",
+      "bytes": 43566,
+      "sha256": "870b2a254e59d8440815f01a63ab63da2b5b9f8db98363de40169c6df6135145",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/screenshots/windows-offline-1280.png",
+      "bytes": 52962,
+      "sha256": "70ad7d801eddfecb22f764d286b68aac572389fa8cdb00afdc12d386512245d1",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/screenshots/windows-player-fullscreen-layout-fixture.png",
+      "bytes": 47574,
+      "sha256": "ce950a48df101748d9b26ffb8c4e75088580c66aef6b997bd6809f2dcf4a294f",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/screenshots/windows-player-window-fixture.png",
+      "bytes": 44519,
+      "sha256": "3f8f77d3a494453f72fb56687566737b509041d073aa198b14dd7da90b94cc5c",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/screenshots/windows-queue-1920.png",
+      "bytes": 84754,
+      "sha256": "beac962ad6bf550db92f183a537f4cd5398d916d127db45276373475ec705d22",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/screenshots/windows-results-1000.png",
+      "bytes": 65169,
+      "sha256": "97be462f74fe68a7f87061fb007db2398f591961c9d9b402aded1d2d5ef6ad8b",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/screenshots/windows-results-1280.png",
+      "bytes": 73589,
+      "sha256": "cfee3dbaf55488de651e0dbfad69065e2c4b90216ed57a991a1eeaa3c6d6a495",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/screenshots/windows-room-1280.png",
+      "bytes": 74763,
+      "sha256": "e21eeb81434863f01971adcc0735f0fa46a65c065a19cb9d830fd98626981a06",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/screenshots/windows-search-1280.png",
+      "bytes": 49864,
+      "sha256": "485b55cf0853e05db6992416f45d0ffdce3d5eba133c572bfffe00d8124c2bb4",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/screenshots/windows-service-1280.png",
+      "bytes": 40577,
+      "sha256": "1222af2748072f63c941dcbcb9df8ff8f1ae0fd5f6f0aef1f98b5e808574e166",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/screenshots/windows-settings-1280.png",
+      "bytes": 59600,
+      "sha256": "f9743c281fb51a7955d0f0963b11e71ebf367977e763f0f7fed5683e948380dc",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/screenshots/windows-terminal-1280.png",
+      "bytes": 46672,
+      "sha256": "7d6e3b4cd9b5eab72f4bd2b56f55e1a897b59a4a87921b80a19af713ff5f64ca",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/screenshots/windows-waiting-1280.png",
+      "bytes": 74156,
+      "sha256": "bcbea27eb5b7fc9b16e31a940915b8f332405332e06c270d6b1bbfe6254af454",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/scaffold-regression-results.json",
+      "bytes": 14409,
+      "sha256": "9482a1f9f379ae93221d759c0bdbe7e0fbd37657189758a0626f19f1dda6fd16",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/room-integration-results.json",
+      "bytes": 8142,
+      "sha256": "e3f83c09f0b3a56cd2e87ab8a5496cbd38c5e924af2e96b3d94871487133ce9d",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/search-integration-results.json",
+      "bytes": 11850,
+      "sha256": "0c7d99c47c0020620f3caa5d41e99ec54c18841be4b2402fb3baae7efc85e34c",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/playback-integration-results.json",
+      "bytes": 9296,
+      "sha256": "55762b2aaca045f99527dbb53b714f74590902d4a20f636836811fe0233058db",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/desktop-integration-results.json",
+      "bytes": 1463,
+      "sha256": "ff773f37b390eb4f2d39182146eb92beba1738147fd843b5d927ec0d5cdf295d",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/e2e-results.json",
+      "bytes": 670,
+      "sha256": "e529c320518bc0d9711aa16da2be0c931efe5f4aae74c82ae6d4216dc32bd968",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/playback-e2e-results.json",
+      "bytes": 1607,
+      "sha256": "555b859f1d0ca362e32a333968da25110670098880a5e9b4644527545f3a1eb6",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/tv-e2e-results.json",
+      "bytes": 2842,
+      "sha256": "61f5e7a7139f7d5827d3da9d102410e366c390dc2cca314f87217b6ce25bf447",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/desktop-e2e-results.json",
+      "bytes": 2088,
+      "sha256": "a3b0351a07226403e99d2c000d52fe402270c0dc65bde4149671ee0c45f6f785",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/package-tests.json",
+      "bytes": 484,
+      "sha256": "a0777107482c64b519d076f59e56657be429ed98d0b347cdb5f538a31c4e7821",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/desktop-package-tests.json",
+      "bytes": 575,
+      "sha256": "0acb56484999a042b40ec49bf7d1bab442f6cf4dba678393eada8a06653d0193",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/unit-results.json",
+      "bytes": 22585,
+      "sha256": "e1627e6aa9ec51a74481e1e80b518201d1d0d9f2e1397d201232cb75c6bacfa5",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/security-results.json",
+      "bytes": 527,
+      "sha256": "c3d3733a12a588ce5e7cbd4d08a92fa49424fa83d778029ff481d677b213cafd",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/dev-smoke.json",
+      "bytes": 176,
+      "sha256": "8c40c91af8132cb1398d2c3902a99a541adece0b5cc499b618dd753994600cfb",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/desktop-preflight.json",
+      "bytes": 915,
+      "sha256": "647bedc4df908cfabdcb88945356e6f41e7a0968700aabaa3d17c6aea55be749",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/desktop-native-results.json",
+      "bytes": 318,
+      "sha256": "e952aee0922fe3814ffaba5195d89b0cf95db81bd4f159f3bd5a5aa914f48c59",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/installer.json",
+      "bytes": 305,
+      "sha256": "cf511fd48720de76e9994b540f84bac2815cb8dfd0b25a01233b79375801cb68",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/dependency-audit-summary.json",
+      "bytes": 696,
+      "sha256": "46d08e28c65d7e8dec4bb691f3313d60dae5396539a2c1641e1556bdb519b4b8",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/audit-all.json",
+      "bytes": 7581,
+      "sha256": "08a3bc53d2229c8f16db229950483fd118111c844078fcfeab39ce9d1cc20e22",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": "docs/evidence/M6/audit-runtime.json",
+      "bytes": 522,
+      "sha256": "4b6eeba65cb595a9fd867f75fdbead37b3f5d23d4d9f44127bc816dba89d34ae",
+      "scope": "Final local evidence; fixture screenshots labeled, not native hardware"
+    },
+    {
+      "path": ".test-dist/m6-worker.mjs",
+      "bytes": 1035662,
+      "sha256": "e7981553a56952e1aaaa40c7a77fe6e657b24b4294e065190fc203871da94a73",
+      "scope": "Test-only compiled harness, not product distribution"
+    },
+    {
+      "path": ".test-dist/m6-broker.mjs",
+      "bytes": 780974,
+      "sha256": "7c4ea75fe80b4d9cb6d25754b2510eb59a4736cf0a2ac9f7b02f3c0c00008f44",
+      "scope": "Test-only compiled harness, not product distribution"
+    }
+  ],
+  "note": "Failure screenshots/logs retained; only final screenshots counted. Source/product hashes in inventory. No native installer or native screenshot."
+}

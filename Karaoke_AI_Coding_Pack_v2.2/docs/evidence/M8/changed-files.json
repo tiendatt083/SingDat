@@ -1,0 +1,294 @@
+{
+  "atUTC": "2026-12-08T20:51:25.648Z",
+  "comparison": "SHA256 against exact preserved M7 inventory; no Git commit",
+  "changes": [
+    {
+      "path": "./.dev.vars.example",
+      "change": "modified",
+      "beforeSha256": "3a701e39656aa136b2dd4c6580a01abd951bc2415e6e9a77af11368dca8d5f1a",
+      "afterSha256": "66ad11445f8d2f897d9f41425d0bc59cc037e7bca3bc502a4ab3264f98f89964",
+      "reason": "Correct obsolete M1-only comment; retain blank secret values and per-environment private configuration instructions."
+    },
+    {
+      "path": "./.github/workflows/ci.yml",
+      "change": "modified",
+      "beforeSha256": "19c5b12f94fb24cb0167ff95afb32053c684291dffd197298a9bec009f9ba2e8",
+      "afterSha256": "6df52b401f10e51760637f3697a6ce8269c0869347412264ec0274b0bca62a25",
+      "reason": "Label current validation M8 and route evidence to M8; no remote workflow run or deploy."
+    },
+    {
+      "path": "./.github/workflows/windows.yml",
+      "change": "modified",
+      "beforeSha256": "a15d5d5ad5a6d829b9a75f8c14e930e655225a0a16d43399da6ed4d401232f7c",
+      "afterSha256": "bb5b09951d91c282f609b6c3bd141834c20c1223d727136b1b1d32a60607848e",
+      "reason": "Route native workflow artifact evidence to M8; no remote dispatch or installer PASS claim."
+    },
+    {
+      "path": "./apps/worker/src/providers/youtube.ts",
+      "change": "modified",
+      "beforeSha256": "44506fd217956cb7c338e09fcc213978625791419b2ea9c6b9080bb5d3f63889",
+      "afterSha256": "d2648c23d8de659df172752fd4b4baad5435413005bd7893bb6982f419616d55",
+      "reason": "Fix native fetch receiver binding defect found by exact production-bundle regression; preserve API/quota/auth contracts."
+    },
+    {
+      "path": "./docs/09_TRACEABILITY.md",
+      "change": "modified",
+      "beforeSha256": "8ef90500c1f5f06996db4daf295b59bd540579ea8807c2563dbcaa8079a39dbd",
+      "afterSha256": "f90fb40b7ce6ce3de2a35b1a2867fc30e60a10ad11cb75e4aa869a8aaa571957",
+      "reason": "Append actual M8 test/module evidence and release blockers without changing requirements."
+    },
+    {
+      "path": "./docs/IMPLEMENTATION_STATUS.md",
+      "change": "modified",
+      "beforeSha256": "edb13953f0ee95a7b3a284cfbe82b660ac5af7e84c5a3d5d2b1d51ee9c645836",
+      "afterSha256": "036a7e62fdea5672af500f7023d08effa753bf6863c9c890263602e593e2505e",
+      "reason": "Record M8 local checks, provider fix, unsafe legacy rollback target and unmet release gates; preserve history."
+    },
+    {
+      "path": "./docs/M8_REPORT.md",
+      "change": "created",
+      "beforeSha256": null,
+      "afterSha256": "e39bd6b92c66d0e3fd410fab1d71c276265ed64ae0e9ca811adf524f7778600d",
+      "reason": "Mandatory M8 files/reasons/commands/tests/screenshots/benchmark/failures/blockers and gate report."
+    },
+    {
+      "path": "./docs/PRIVACY.md",
+      "change": "created",
+      "beforeSha256": null,
+      "afterSha256": "090c7b931dd339114e62b4d75e6cd93bafb1df778fdb186b9791d694b1f3953a",
+      "reason": "Document data/session/retention/transfers/owner contact gap for operator review before release."
+    },
+    {
+      "path": "./docs/RELEASE_RUNBOOK.md",
+      "change": "created",
+      "beforeSha256": null,
+      "afterSha256": "6be1ea0e9a65fb1d38d564247960cb4bcfc1c5c90d7f18730e3466cf2d47b73a",
+      "reason": "Exact local install/check commands and pending authorized cloud/native/operation/acceptance steps; no implied authorization."
+    },
+    {
+      "path": "./docs/ROLLBACK.md",
+      "change": "created",
+      "beforeSha256": null,
+      "afterSha256": "920f114f32f39e99138ce5dcbf2b3e5fcb2feb66e30cf4a246942f49070d3391",
+      "reason": "State/schema/revocation invariants, artifact retention, rollback limitations and defective M7 target; no auto cloud rollback."
+    },
+    {
+      "path": "./package-lock.json",
+      "change": "modified",
+      "beforeSha256": "16d23c4382802c27d5b714f04a71f690e466a71646335cb0790322d831681e90",
+      "afterSha256": "8ddfb6b78e301e06bf44ff91e49675c3850bf15055cca1b6a1fe52e3bf98d98e",
+      "reason": "Root milestone version only; no external dependency upgrade."
+    },
+    {
+      "path": "./package.json",
+      "change": "modified",
+      "beforeSha256": "a7aa48b6842bee1a0e1a702a559a9fd6ad152753dd6923a3d330e652aa6cd913",
+      "afterSha256": "682d86c5eab7eb4806a0240044d8d0484593fcfd40cd935d4780a4adc4a37017",
+      "reason": "M8 version and local release-check/audit-manifest scripts; no publish/deploy automation."
+    },
+    {
+      "path": "./packages/core/src/index.ts",
+      "change": "modified",
+      "beforeSha256": "99f502f113e9404e0aa4cafc2c8014232e876dc8638a668f2542eb9e0110fbcb",
+      "afterSha256": "08e8bc1ac5ef978814cc4e64d815a778a66af2cd16234920b1f6a1f0b7dba16c",
+      "reason": "Current health/build version 2.2.0-m8."
+    },
+    {
+      "path": "./README.md",
+      "change": "modified",
+      "beforeSha256": "7b20d7d4703544845f489366a163e1ad68c2257556592b2d198cf3bc6b4e216d",
+      "afterSha256": "28fecd63f3c4ee33d12806b9b11b34cab9ba341d5dcfdac404d5f0172e916761",
+      "reason": "Current M8 audit status, exact commands, docs/evidence and explicit release blockers."
+    },
+    {
+      "path": "./scripts/desktop-audit.mjs",
+      "change": "modified",
+      "beforeSha256": "3edc444bd3e4523c116f9c4adcabaf3b4ac9276f3e0dd640fad0e2901dc3e23c",
+      "afterSha256": "6d3f7ac0f861ab8ab7436dd842da72c3c3820acc430cebb4a67f254f5f07f857",
+      "reason": "Route current evidence to M8; preserve existing assertions, production/test separation and native/environment blockers."
+    },
+    {
+      "path": "./scripts/desktop-e2e.mjs",
+      "change": "modified",
+      "beforeSha256": "67b8b69faf41118084ebeac7881829297da559bbf8ccf0a255fa47edcdd21d6e",
+      "afterSha256": "f29a57fab6afa007beb28abd423baab533abe780ee459aaa58863d20eb26cdcb",
+      "reason": "Route current evidence to M8; preserve existing assertions, production/test separation and native/environment blockers."
+    },
+    {
+      "path": "./scripts/desktop-integration.mjs",
+      "change": "modified",
+      "beforeSha256": "76262517a353e801872ca381623026a23f30e8a03c9655a08c934d59eb22742c",
+      "afterSha256": "50dac3d7dbda2af7aacf313ea9000932da2a080a8646a1cdcb0fd9bf788f7079",
+      "reason": "Route current evidence to M8; preserve existing assertions, production/test separation and native/environment blockers."
+    },
+    {
+      "path": "./scripts/desktop-native.mjs",
+      "change": "modified",
+      "beforeSha256": "127deb2abf6f3ac1a4777bc6a7a348cc1747d1232918dca8d47cfaeb712880a9",
+      "afterSha256": "e2081ed69e7586bc26cce492d15cb5f895c8d2c937f73605aab32a07a40db61f",
+      "reason": "Route current evidence to M8; preserve existing assertions, production/test separation and native/environment blockers."
+    },
+    {
+      "path": "./scripts/desktop-package-test.mjs",
+      "change": "modified",
+      "beforeSha256": "b05f01ca47adf9fa71bcb73f7526f6cb4c3772ec2790fe6416b105daea05e8c3",
+      "afterSha256": "aa2b07dbd6dfc5f9f59345cb818c345b6f063e863fb134de7c086b6fdf692e75",
+      "reason": "Route current evidence to M8; preserve existing assertions, production/test separation and native/environment blockers."
+    },
+    {
+      "path": "./scripts/desktop-preflight.ps1",
+      "change": "modified",
+      "beforeSha256": "b367323f61b12b497e5dcf5b3aaf95d1d04623efc1406e35208086848ddfca79",
+      "afterSha256": "2fdca511d37eb9c378198316a0f901246fc0a549b2767fb82fd06639d01357a4",
+      "reason": "Route current evidence to M8; preserve existing assertions, production/test separation and native/environment blockers."
+    },
+    {
+      "path": "./scripts/dev-smoke.mjs",
+      "change": "modified",
+      "beforeSha256": "f0e8c1f799fe652bcafdcd7908fb7cc2b38f2a589f5db8fb097843da4933eea4",
+      "afterSha256": "025701c44670d27441b176fa0da559c6df564ed280ae80be5fee19f1571cfc49",
+      "reason": "Route current evidence to M8; preserve existing assertions, production/test separation and native/environment blockers."
+    },
+    {
+      "path": "./scripts/inventory.mjs",
+      "change": "modified",
+      "beforeSha256": "a590361a36d037fa860576f7aca4bd24577b541d93289a70b019423cc652cbcb",
+      "afterSha256": "dce2797eab5a19d9e2486f76f311ce511d01d1b57a53fff407ab6495fb6c1d90",
+      "reason": "Route source/build/installed-version inventory to M8, retain exact pinned versions."
+    },
+    {
+      "path": "./scripts/local-worker.mjs",
+      "change": "modified",
+      "beforeSha256": "6f28d70a1aeb8ca99164a8efecc698c417d79ae09fa45bb3774cd57109dc1a11",
+      "afterSha256": "dd78b426fc6d9b124670b48ab8194f9cac4cea42e79047709cc37499289fc997",
+      "reason": "Current M8 readiness version and owned worker evidence path."
+    },
+    {
+      "path": "./scripts/package-win.mjs",
+      "change": "modified",
+      "beforeSha256": "1f188ff61704d9485c1bd07aaf8ad8673649bcba6412129a23066369d42dcba2",
+      "afterSha256": "601996ccf7df2bc6ece6a2b7fce2ffee8a5eac29d119db3ffc0d8195ed77e1f8",
+      "reason": "Route current evidence to M8; preserve existing assertions, production/test separation and native/environment blockers."
+    },
+    {
+      "path": "./scripts/playback-e2e.mjs",
+      "change": "modified",
+      "beforeSha256": "d60cfd5224f5ac4263131d919e70706ba61e3173c22726b2a43f886654698e43",
+      "afterSha256": "7b01b4b1a1e17bbeda3cb8d28ba0f95fe80ea5c40747aae4ad567d70cb234c9a",
+      "reason": "Route current evidence to M8; preserve existing assertions, production/test separation and native/environment blockers."
+    },
+    {
+      "path": "./scripts/playback-integration.mjs",
+      "change": "modified",
+      "beforeSha256": "493cc290117872a85a855d2b18a180ce185a3c2986ac757e9ffa091eddd1ace8",
+      "afterSha256": "370457bcc2b46d98f90d7df01085c0d728359956c7ee1c855194958f2abe5bc4",
+      "reason": "Route current evidence to M8; preserve existing assertions, production/test separation and native/environment blockers."
+    },
+    {
+      "path": "./scripts/record.ps1",
+      "change": "modified",
+      "beforeSha256": "2a3bbf08f91c6f607be1051b96b256a4a6d134081f535b1aa9d87b52f4da394a",
+      "afterSha256": "b6ea2c3b3b94052dded1ca0ee53b53cfdaf6d0989bd0319254b2aa5def31afdb",
+      "reason": "Route current evidence to M8; preserve existing assertions, production/test separation and native/environment blockers."
+    },
+    {
+      "path": "./scripts/release-checks.mjs",
+      "change": "created",
+      "beforeSha256": null,
+      "afterSha256": "5c619afd3ebcf7822b877a2f4ef5659f09fd2f77fdf4ba924084fd85714c6f57",
+      "reason": "Four actual local runtime restart/schema/auth/production-provider and bounded cache/storage/alarm checks with labeled upstream/clock fixtures."
+    },
+    {
+      "path": "./scripts/release-manifest.mjs",
+      "change": "created",
+      "beforeSha256": null,
+      "afterSha256": "7a9ed9dae5e0d43e01c5a21f960ba7c6479fc4e541019f0033ed4fc21318b478",
+      "reason": "Verify source/artifact inventory; emit scoped T01-T36 and G1-G5 audit with missing native/live/Git evidence null and release BLOCKED."
+    },
+    {
+      "path": "./scripts/room-integration.mjs",
+      "change": "modified",
+      "beforeSha256": "0d331a2387210ab39db2a4308decf3174599af1578eba3e4cdff5a24703ce9db",
+      "afterSha256": "7bc8b2d5021bf5250b14c8dc0193a3f19b5a033f1e50090f496584cb033805d2",
+      "reason": "Route current evidence to M8; preserve existing assertions, production/test separation and native/environment blockers."
+    },
+    {
+      "path": "./scripts/scaffold-integration.mjs",
+      "change": "modified",
+      "beforeSha256": "eae92953513aff7b256737fce88e34ed6f29e2e66f7ced0f5304c18b45f71eb4",
+      "afterSha256": "3b430ef41d5e4ae5a5118b8abe72dac0232f106b4b3f6bb480324080fcdae1a9",
+      "reason": "Expect M8 health version, route schema/FTS regressions to M8."
+    },
+    {
+      "path": "./scripts/search-integration.mjs",
+      "change": "modified",
+      "beforeSha256": "6ea3cda0b3f4e2e15dea80d2932ae280f5598bca745ba6aa308ff5974a196576",
+      "afterSha256": "d9d704d919fd9484f7487753a20d3e26c28422359fae9d7d879ba5267132d78a",
+      "reason": "Route current evidence to M8; preserve existing assertions, production/test separation and native/environment blockers."
+    },
+    {
+      "path": "./scripts/security.mjs",
+      "change": "modified",
+      "beforeSha256": "e8c0a923555d9fb98399519ed4c143c69f52d82a8ed728fb543d18a810f869bf",
+      "afterSha256": "819130a89e3e1679889b91304d30544a59f09f046d814a3515b34813781ddcdc",
+      "reason": "Route source/secret/policy scan to M8 and describe archive scope; no weakened checks."
+    },
+    {
+      "path": "./scripts/tv-e2e.mjs",
+      "change": "modified",
+      "beforeSha256": "927fae731f7f9b6c960c77a83841b944638562a73a385a2e9892517117701561",
+      "afterSha256": "f010ae814998c304f9bea600e47982440084a349b74ced34e93e27a03f4823ac",
+      "reason": "Route current evidence to M8; preserve existing assertions, production/test separation and native/environment blockers."
+    },
+    {
+      "path": "./scripts/tv-package-test.mjs",
+      "change": "modified",
+      "beforeSha256": "3edfdec158655e84e1c2c8528e9aeb60f26b616abe474164f1416e824c744446",
+      "afterSha256": "474c1bff1b37acf702ae741a736424013f0df68bcba933a6471198cd168300b6",
+      "reason": "Route current evidence to M8; preserve existing assertions, production/test separation and native/environment blockers."
+    },
+    {
+      "path": "./scripts/tv-preflight.ps1",
+      "change": "modified",
+      "beforeSha256": "a02095545117b229acdf13c9d41cabc7f6834bc958ed05870293a8aa118b43f0",
+      "afterSha256": "fb8eb355f47ff055184f89684a2bab2afc9ac5299503865763d17cd9d0e704c8",
+      "reason": "Route current evidence to M8; preserve existing assertions, production/test separation and native/environment blockers."
+    },
+    {
+      "path": "./scripts/web-e2e.mjs",
+      "change": "modified",
+      "beforeSha256": "eef27113e85c80f59aa53ec6dbce4f45eab24a811475c63863aaa383b70c14b9",
+      "afterSha256": "0e36d310380e1f30b4bff6c190b501095234039d402b5c5c0bfb7886d07b532a",
+      "reason": "Route current evidence to M8; preserve existing assertions, production/test separation and native/environment blockers."
+    },
+    {
+      "path": "./scripts/web-integration.mjs",
+      "change": "modified",
+      "beforeSha256": "a8f65b9ac11ec07fc5badb3989a20608069285f2a983eb2a76d27905ad0b81eb",
+      "afterSha256": "510ec790ca7a598399b1f574162f877bb0cad149b1ac0c8c36f008060d13b677",
+      "reason": "Route current evidence to M8; preserve existing assertions, production/test separation and native/environment blockers."
+    },
+    {
+      "path": "./tests/unit/search.test.ts",
+      "change": "modified",
+      "beforeSha256": "6a4bb750112a185f659e603d6a64d89a55c2edd708b8587742a5abc0780f7415",
+      "afterSha256": "fb8b549806c33bd83dde06c58813052b7c3c215dc12dec9a7d20d6108907f47c",
+      "reason": "M8-U01 receiver-sensitive fetch regression reproduces pre-fix native receiver failure."
+    },
+    {
+      "path": "./vitest.config.ts",
+      "change": "modified",
+      "beforeSha256": "19bc97cbad1bea4896a53ae5d21938751be06f9feffeddc865495b9d7ae3a82e",
+      "afterSha256": "c0af486ec4fc9252d3ab77934baa5950e5dd0e6454473dc1ab6d2b378425c4ea",
+      "reason": "Route unit JSON evidence to M8, preserve prior reports."
+    }
+  ],
+  "removed": [],
+  "sourceFiles": 243,
+  "productArtifacts": 18,
+  "unchangedBaselineSourceFilesVerified": 203,
+  "protectedSourceFilesVerified": 82,
+  "historicM7EvidenceVerified": 87,
+  "archivedM7ProductHashesVerified": 18,
+  "evidenceFiles": "New logs/JSON/screenshots/finalizer and exact baseline archive under docs/evidence/M8; excluded from product source inventory"
+}

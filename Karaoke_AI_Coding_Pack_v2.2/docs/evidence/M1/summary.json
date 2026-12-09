@@ -1,0 +1,41 @@
+{
+  "atUTC": "2026-12-08T04:08:18.407Z",
+  "clientDate": "2026-12-08",
+  "clientTimezone": "Asia/Saigon",
+  "milestone": "M1 only",
+  "gateG0": "BLOCKED (physical/native/provider/cloud)",
+  "gateG1": "PARTIAL: local checks PASS, remote GitHub CI NOT RUN",
+  "nextMilestone": "M2 NOT STARTED",
+  "gitSHA": null,
+  "changedSourceAndDocumentationPaths": 81,
+  "hashesVerified": {
+    "source": 129,
+    "artifacts": 16
+  },
+  "localDocumentationLinksVerified": 61,
+  "completedCommandRecords": 31,
+  "unit": {
+    "passed": 16,
+    "failed": 0
+  },
+  "localDurableObjectIntegration": {
+    "passed": 10,
+    "failed": 0,
+    "storage": "SQLite-backed DO in workerd",
+    "fts5": "Actual runtime capability verified",
+    "fallback": "Missing-module error simulated, actual SQLite indexed queries verified"
+  },
+  "browser": {
+    "passed": 4,
+    "failed": 0,
+    "nativeTVOrElectronVerified": false
+  },
+  "secretScan": "PASS",
+  "localDevSmoke": "PASS",
+  "localPort8877FreeAfterTests": true,
+  "deployment": "NOT PERFORMED; default command exit2",
+  "windowsInstaller": "NOT BUILT; explicit M6 gate exit2",
+  "screenshots": "docs/evidence/M1/screenshots/",
+  "commandEvidence": "docs/evidence/M1/commands.jsonl",
+  "sourceAndBuildHashes": "docs/evidence/M1/inventory.json"
+}

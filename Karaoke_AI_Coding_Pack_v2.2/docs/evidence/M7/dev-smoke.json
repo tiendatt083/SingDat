@@ -1,0 +1,7 @@
+{
+  "atUTC": "2026-12-08T20:16:13.985Z",
+  "status": "PASS",
+  "command": "node scripts/dev.mjs (same entrypoint as npm run dev)",
+  "healthStatus": 200,
+  "assetStatus": 200
+}

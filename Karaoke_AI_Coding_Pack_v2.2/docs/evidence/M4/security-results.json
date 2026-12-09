@@ -1,0 +1,11 @@
+{
+  "atUTC": "2026-12-08T08:12:37.044Z",
+  "status": "PASS",
+  "scope": "M4 repository text, production Worker/client bundles, CSP and player API source; excludes local secrets, dependencies, binary storage and isolated M0 tree",
+  "scannedFiles": 380,
+  "findings": [],
+  "productionFixtureImports": 0,
+  "policyT33": "source scan only, no platform or legal approval claimed",
+  "nativeElectronSecurityRuntime": "NOT TESTED",
+  "acceptanceT34": "PARTIAL only"
+}

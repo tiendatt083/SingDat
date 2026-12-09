@@ -1,0 +1,9 @@
+{
+  "atUTC": "2026-12-08T03:00:07.202Z",
+  "results": [
+    {
+      "status": "FAIL",
+      "error": "electron.launch: Electron failed to install correctly. Please delete `node_modules/electron` and run \"npx install-electron --no\" manually."
+    }
+  ]
+}

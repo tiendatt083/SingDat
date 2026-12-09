@@ -1,0 +1,69 @@
+{
+  "atUTC": "2026-12-08T20:36:06.382Z",
+  "scope": "Local rollback of actual archived M7/current production bundles and bounded fixture cache/storage benchmark. No cloud, live YouTube, device or account acceptance.",
+  "results": [
+    {
+      "id": "M8-R01",
+      "status": "PASS",
+      "observed": {
+        "exactArchivedM7ProductionBundle": true,
+        "upgradeAndRollbackRealRuntimeRestarts": true,
+        "hostAndGuestAuthPersistedOnUpgrade": true,
+        "currentAndNewQueueItemsPreserved": true,
+        "idempotencyReceiptRetained": true,
+        "oldAssetsPairedWithOldWorker": true,
+        "schemasUnchanged": {
+          "directory": 3,
+          "room": 4,
+          "search": 3
+        },
+        "actualCloudRollback": false,
+        "legacyM7NativeFetchDefectReproduced": true,
+        "candidateProductionNativeFetchVerifiedAgainstFixture": true,
+        "rollbackTargetEligibility": "BLOCKED: archived M7 has native fetch receiver defect; only persistence invariants tested"
+      }
+    },
+    {
+      "id": "M8-R02",
+      "status": "PASS",
+      "observed": {
+        "revocationRetainedAfterRollback": true,
+        "closedRoomNotResurrected": true,
+        "joinLockRetained": true,
+        "unknownFutureSchemaRefused": true,
+        "noDestructiveDownMigration": true
+      }
+    },
+    {
+      "id": "M8-B01",
+      "status": "PASS",
+      "observed": {
+        "measuredRequests": 20,
+        "normalSingleFlight5to1": true,
+        "fixtureSearchAttempts": 6,
+        "actualProviderCalls": 0,
+        "cacheHitRate": 0.5,
+        "upstreamAvoidanceRatio": 0.7,
+        "logicalCacheBytes": 73551,
+        "localDatabaseBytes": 434176,
+        "actualFreeAccountBenchmark": false
+      }
+    },
+    {
+      "id": "M8-B02",
+      "status": "PASS",
+      "observed": {
+        "fake20DayBoundary": true,
+        "actualAlarmCleanup": true,
+        "remainingMetadata": 0,
+        "remainingQueryCache": 0,
+        "logicalBytes": 0,
+        "noVacuumOrPhysicalReclamationClaim": true
+      }
+    }
+  ],
+  "rollbackTargetEligibility": "BLOCKED: archived M7 native provider defect; no known-good published target",
+  "actualCloudDeployment": false,
+  "actualCloudRollback": false,
+  "actualProviderCalls": 0
+}

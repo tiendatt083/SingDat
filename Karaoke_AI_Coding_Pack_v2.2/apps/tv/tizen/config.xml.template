@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Local packaged candidate. Actual app identity/origin/referrer and store approval remain M0/M5 gates. -->
+<widget xmlns="http://www.w3.org/ns/widgets" xmlns:tizen="http://tizen.org/ns/widgets" id="{{ORIGIN}}/tv" version="2.2.0" viewmodes="maximized">
+  <tizen:application id="{{APP_ID}}" package="{{PACKAGE_ID}}" required_version="5.5"/>
+  <tizen:profile name="tv-samsung"/>
+  <content src="index.html"/>
+  <name>Karaoke TV</name>
+  <icon src="icon.png"/>
+  <tizen:privilege name="http://tizen.org/privilege/internet"/>
+  <tizen:setting screen-orientation="landscape" background-support="disable" context-menu="disable" hwkey-event="enable"/>
+  <access origin="{{ORIGIN}}" subdomains="false"/>
+  <access origin="{{WS_ORIGIN}}" subdomains="false"/>
+  <access origin="https://www.youtube.com" subdomains="false"/>
+  <access origin="https://s.ytimg.com" subdomains="false"/>
+  <access origin="https://i.ytimg.com" subdomains="false"/>
+  <access origin="https://img.youtube.com" subdomains="false"/>
+  <tizen:content-security-policy>default-src 'self'; script-src 'self' https://www.youtube.com https://s.ytimg.com; style-src 'self'; connect-src 'self' {{ORIGIN}} {{WS_ORIGIN}}; img-src 'self' data: https://i.ytimg.com https://img.youtube.com https://*.ytimg.com; frame-src https://www.youtube.com; object-src 'none'; base-uri 'none'</tizen:content-security-policy>
+</widget>

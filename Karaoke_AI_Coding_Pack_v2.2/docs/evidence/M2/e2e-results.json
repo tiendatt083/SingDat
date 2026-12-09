@@ -1,0 +1,50 @@
+{
+  "atUTC": "2026-12-08T05:31:42.595Z",
+  "scope": "Actual built scaffold in Chromium, not native TV/Electron or T31 acceptance",
+  "results": [
+    {
+      "id": "M1-E01-web",
+      "status": "PASS",
+      "observed": {
+        "noAutomaticRoomOrSearch": true,
+        "health": "actual local Worker /api/v1/health",
+        "widths": [
+          390,
+          768,
+          1440
+        ],
+        "nativeRuntimeVerified": false
+      }
+    },
+    {
+      "id": "M1-E01-tv",
+      "status": "PASS",
+      "observed": {
+        "noAutomaticRoomOrSearch": true,
+        "health": "actual local Worker /api/v1/health",
+        "widths": [
+          1280,
+          1920
+        ],
+        "nativeRuntimeVerified": false
+      }
+    },
+    {
+      "id": "M1-E01-windows",
+      "status": "PASS",
+      "observed": {
+        "noAutomaticRoomOrSearch": true,
+        "health": "actual local Worker /api/v1/health",
+        "widths": [
+          1280
+        ],
+        "nativeRuntimeVerified": false
+      }
+    },
+    {
+      "id": "M1-E02",
+      "status": "PASS",
+      "observed": "Real built SPA navigation and Worker health; delayed actual request loading; explicit test-only network abort then retry/keyboard success"
+    }
+  ]
+}

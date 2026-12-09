@@ -1,0 +1,19 @@
+{
+  "atUTC": "2026-12-08T02:59:21.066Z",
+  "results": [
+    {
+      "id": "M0-UI-01",
+      "status": "PASS",
+      "observed": "Missing approved video blocks player. Zero YouTube requests; no fake player."
+    },
+    {
+      "id": "M0-UI-02",
+      "status": "PASS",
+      "observed": "Actual browser same-origin local WS message and close; WSS/TLS not tested."
+    },
+    {
+      "status": "FAIL",
+      "error": "Expected values to be strictly equal:\n\n'socket' !== 'export'\n"
+    }
+  ]
+}

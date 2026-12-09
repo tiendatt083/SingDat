@@ -1,0 +1,439 @@
+{
+  "atUTC": "2026-12-08T19:28:02.571Z",
+  "comparison": "SHA256 vs preserved M5 inventory; source pack has no Git commit",
+  "changes": [
+    {
+      "path": "./.github/workflows/ci.yml",
+      "change": "modified",
+      "beforeSha256": "ac1ce61306ef8c23b7725c92790cfd89c5cb2553e0ae74687f56421a294317c5",
+      "afterSha256": "ae00d90477880080b99f40462e0f3bcdee3476834b373e136aaead06e252ebb5",
+      "reason": "M6 evidence destination and packaging source check; remote CI not run."
+    },
+    {
+      "path": "./.github/workflows/windows.yml",
+      "change": "created",
+      "beforeSha256": null,
+      "afterSha256": "c55e3a4f6a0255268774bff877d90ba509bcf174d100dbac4286061371deeb71",
+      "reason": "Owner-triggered Windows official runtime/native smoke/real NSIS build workflow, not dispatched."
+    },
+    {
+      "path": "./apps/desktop/package.json",
+      "change": "modified",
+      "beforeSha256": "8a3585e175023e9dac14142b26f536e8b0cd06f7564d9535bfc994f206af0ba0",
+      "afterSha256": "9a2f442d1867ea6088ba0ecab24b7dc1ab29ca11ad5a6d360d0cd24760dc893c",
+      "reason": "Declare local contracts/platform workspace dependencies for the actual host."
+    },
+    {
+      "path": "./apps/desktop/resources/icon.ico",
+      "change": "created",
+      "beforeSha256": null,
+      "afterSha256": "95458beebae6bb390e36049b3af68b05f98cd78313d9de89333df5c6fc8e2c4c",
+      "reason": "Deterministic original256px launcher icon derived from repository artwork."
+    },
+    {
+      "path": "./apps/desktop/src/broker.ts",
+      "change": "created",
+      "beforeSha256": null,
+      "afterSha256": "eee89bf38c3701bd146382316c0a10a9d5cb0828c41491528b3c2d0eed7c1bcd",
+      "reason": "Production main-process API allowlist, private bearer/enrollment, DTO/key validation, timeout/size/pending/cancel bounds."
+    },
+    {
+      "path": "./apps/desktop/src/electron-main.ts",
+      "change": "modified",
+      "beforeSha256": "bc1ac0a3e83f8cda513bde40907cdb5847f95db9593efdb10d3b8fe5f32f41c7",
+      "afterSha256": "b9857ecff351e013953e9185b60e8484282a3a02995c9867bbf8d094d74fbd7a",
+      "reason": "Independent local host, exact IPC sender, secure window/session/navigation, public origin config, OS fullscreen and main-only safeStorage."
+    },
+    {
+      "path": "./apps/desktop/src/local-assets.ts",
+      "change": "created",
+      "beforeSha256": null,
+      "afterSha256": "059dc6ca332afd4d5792f9d5d3c8f9c1a91a14d4f4325abf45e5d68ee07f6afc",
+      "reason": "Contained local protocol assets, strict runtime CSP with official YouTube sources, exact local trusted frame URL."
+    },
+    {
+      "path": "./apps/desktop/src/main.tsx",
+      "change": "modified",
+      "beforeSha256": "ad65f65ccafd9ce1a799f88dcd1fa7c028e4d62336125019b5e7205178700790",
+      "afterSha256": "e2299a55caeb38a491cc7db26a00924ec90abfd0f233d5835d0d4ddb693fd188",
+      "reason": "Replace scaffold with native setup and shared full host UI; fail closed without native bridge/encryption."
+    },
+    {
+      "path": "./apps/desktop/src/preload.ts",
+      "change": "modified",
+      "beforeSha256": "04573bd34f29c300b4f72f738678be963150fe407d44c6c1a0761bf9e6394800",
+      "afterSha256": "9d51fdcf750e893035950b9df60d29c96e633b385ab0ec3bbf857bb9237c698a",
+      "reason": "Main-frame-only frozen typed bridge, no token reader or raw IPC API."
+    },
+    {
+      "path": "./apps/desktop/src/vault.ts",
+      "change": "created",
+      "beforeSha256": null,
+      "afterSha256": "42799b4a2d3c2f0eacdf6ee57959568787ba4fd7602fd0b5680bb880bccdba80",
+      "reason": "OS-encrypted origin-bound credential, atomic disk writes, reject corruption/symlinks/no plaintext fallback."
+    },
+    {
+      "path": "./apps/worker/src/index.ts",
+      "change": "modified",
+      "beforeSha256": "37501fa5b8c5ee0d410502e59fc990f4d5c1dd220caee68a9d3db230d26476d2",
+      "afterSha256": "5b22e8fe829c3c951a72da8af323db1fb981f3ebc9416fe4a720ffaebd39e6fe",
+      "reason": "Host-authenticated exact native WS origin binding; guest/HTTP CSRF/CORS restrictions unchanged."
+    },
+    {
+      "path": "./docs/09_TRACEABILITY.md",
+      "change": "modified",
+      "beforeSha256": "f0586460316676c3840e2e15c1c73eaa0a019568f0086ae22ea3c466688e37cb",
+      "afterSha256": "88209f0d0366c2bb979f3ed3d178685e031654e8a1cf684923b3723573ed2f2c",
+      "reason": "Append M6 modules/API/test links and explicit local-versus-native acceptance limits."
+    },
+    {
+      "path": "./docs/ADR-0007-M6-WINDOWS.md",
+      "change": "created",
+      "beforeSha256": null,
+      "afterSha256": "ca4b98b6ca60b9c7fee395fe77768d8609175a66adde6fde54f82898fd471ab3",
+      "reason": "Record local native security/transport/build decisions and unresolved M0 YouTube identity."
+    },
+    {
+      "path": "./docs/IMPLEMENTATION_STATUS.md",
+      "change": "modified",
+      "beforeSha256": "b7ca29635365ee2438ceb10e2b9e3a06038aff92668890d82c4f77bebc93dd0a",
+      "afterSha256": "ebe3a18c0444e42cd0d8cc537f6645af4f221f07fdcd15d0e0985d57bd8562d8",
+      "reason": "Update current M6 checks and BLOCKED gate; preserve prior milestone snapshots."
+    },
+    {
+      "path": "./docs/M6_COMPATIBILITY.md",
+      "change": "created",
+      "beforeSha256": null,
+      "afterSha256": "bb10b5c28edfa0617957eca03964cd0f441e9e129e3997786f25c95ab322cb51",
+      "reason": "Separate renderer/source/DO evidence from absent EXE/DPAPI/clean-install/video/device evidence."
+    },
+    {
+      "path": "./docs/M6_REPORT.md",
+      "change": "created",
+      "beforeSha256": null,
+      "afterSha256": "4385597b85820a25574657b9771b7f106064f519bff5a85332092acd763a57ed",
+      "reason": "Mandatory file/reason/command/exit/test/screenshot/blocker report; stop before M7."
+    },
+    {
+      "path": "./docs/M6_SETUP.md",
+      "change": "created",
+      "beforeSha256": null,
+      "afterSha256": "5beb3c478252f69860cd5e4c19788c00cfd99e83883ce20c398bc6128280c8f6",
+      "reason": "Reproduction and owner protocol for binary/build/hash/unsigned/security/install/restart/update/uninstall."
+    },
+    {
+      "path": "./electron-builder.json",
+      "change": "created",
+      "beforeSha256": null,
+      "afterSha256": "967b90de8e7aa8ad022dab49633ac1d5306d490fc4673b49e4c32448707943a4",
+      "reason": "Real per-user NSISx64/asInvoker config with stable ID, bundled local UI, no publish or auto launch."
+    },
+    {
+      "path": "./package-lock.json",
+      "change": "modified",
+      "beforeSha256": "a556dac0d27f788165604a7aa1bd33fec2123fe12e606d507aa18ee8dcebc09c",
+      "afterSha256": "8d5891d56161a65c9444a37146e6964f2e52a029b975a7fb8515a08d287752f8",
+      "reason": "Pin electron-builder and transitive graph/tar8.0.2; retain all existing direct external versions."
+    },
+    {
+      "path": "./package.json",
+      "change": "modified",
+      "beforeSha256": "92683d186dbf56ebcbde238e1bb2809dc50f5c524feb8f5c15d8199336b56b24",
+      "afterSha256": "d0bbb1c8c73447328acb2194bdb89f92b8adaa7367baa0eab78541f371fc59e8",
+      "reason": "M6 version and actual native/packaging/test commands, pinned builder and tar security override."
+    },
+    {
+      "path": "./packages/api-client/src/host.ts",
+      "change": "modified",
+      "beforeSha256": "2943cbc7856afe166034c1d9743893fa04dd5b02a8bd48da46f9b7525ca668ff",
+      "afterSha256": "79fd3c0ed587dd553fbbeb04b88a8a72906e891909b0a0d3a23cea946330bcc9",
+      "reason": "Explicit injected native host transport with main auth; existing TV bearer path retained."
+    },
+    {
+      "path": "./packages/api-client/src/room.ts",
+      "change": "modified",
+      "beforeSha256": "4ab37f39ea162175f97647f709ca6cb14864f41d6d62c723da56e0f5d2395f74",
+      "afterSha256": "d68aabcac32353c6dd1d7231e13d0a41da0d008030053555e2e736ad08faee83",
+      "reason": "Use explicit native host fetch without requiring renderer token; standard Web/TV auth retained."
+    },
+    {
+      "path": "./packages/contracts/src/desktop.ts",
+      "change": "created",
+      "beforeSha256": null,
+      "afterSha256": "7a853ec9f271e173d6158b0af977ec9854519502032c7967113337e3c4c2f4b2",
+      "reason": "Runtime validation of narrow desktop bridge/config/IPC requests/responses and exact origins."
+    },
+    {
+      "path": "./packages/contracts/src/index.ts",
+      "change": "modified",
+      "beforeSha256": "04f2f33cbc847733addf5e1e7782ea281d8c0033ec65e50922b6d59d20808207",
+      "afterSha256": "c8f9deb921a2c644531b4bebc3bae4a8e200aeb5b6fd9b33c58c361f9d60f131",
+      "reason": "Export shared desktop IPC contract."
+    },
+    {
+      "path": "./packages/core/src/index.ts",
+      "change": "modified",
+      "beforeSha256": "20482b56c4fd65316c48f6f252089a42834d090e603263ce0cd2bc08a282e954",
+      "afterSha256": "c09c9c8d4189e4f59d56d924a3d85e9923a4caf30f2acd48f8c31a209cff708f",
+      "reason": "Current health/build version2.2.0-m6."
+    },
+    {
+      "path": "./packages/host-ui/package.json",
+      "change": "modified",
+      "beforeSha256": "6935687b4941a4fd8d3a7069fc806a15176f0f99900a30ab44ee40cdb774267f",
+      "afterSha256": "b0ebd7ed98ae867c6ab45bb3700db0ade8e5758172a37dba35bff740cab45bc7",
+      "reason": "Export desktop stylesheet for shared host UI."
+    },
+    {
+      "path": "./packages/host-ui/src/desktop.css",
+      "change": "created",
+      "beforeSha256": null,
+      "afterSha256": "8d44ca88231e5407876e3a44e7047dfd3045061d5a578f89eb1aee70676f4978",
+      "reason": "Fluid Windows window/fullscreen H09 layout, controls outside iframe, minimum-window scrolling."
+    },
+    {
+      "path": "./packages/host-ui/src/playback.tsx",
+      "change": "modified",
+      "beforeSha256": "948ddf4d4813f40a800eb0d3437b141af72b559c448212689730716341402676",
+      "afterSha256": "94fa5c8b8f010d2416729383f6d98c142736997f7e228841448c5d62d9f2b51e",
+      "reason": "Report local initialization identity failure honestly; distinguish local error from observed IFrame153."
+    },
+    {
+      "path": "./packages/host-ui/src/tv.tsx",
+      "change": "modified",
+      "beforeSha256": "a412ffe2c58f4a7e635424c456b99e8c9f5409a1717957794bae4d823b91dcf6",
+      "afterSha256": "72209cbc11b2b9a3792eaff2713248164592eacbcb501674d432b0ca83729631",
+      "reason": "Reuse real host screens with native main auth/fullscreen/exit, Windows copy and mouse/keyboard; retain TV branch."
+    },
+    {
+      "path": "./packages/platform/package.json",
+      "change": "modified",
+      "beforeSha256": "3a3a833ea35ec8daced65a300e7712ac7608ef2552897358b6674d74c362ef09",
+      "afterSha256": "c3793859ee04815386df1c09672e160a51832223ff0364f50bb7120041efddca",
+      "reason": "Export dedicated desktop adapter subpath."
+    },
+    {
+      "path": "./packages/platform/src/desktop.ts",
+      "change": "created",
+      "beforeSha256": null,
+      "afterSha256": "20d01978c2ef59d0ab6fd5c6d7be3e9db08cef41f1b5c6621699430ab6d48ed3",
+      "reason": "Narrow IPC fetch/lifecycle/fullscreen adapter with no renderer bearer or arbitrary service URLs."
+    },
+    {
+      "path": "./packages/platform/src/index.ts",
+      "change": "modified",
+      "beforeSha256": "bba3c2d18d36d92b2ede4a06e8e79f67761a361ca830d7b289777546f4b49d6d",
+      "afterSha256": "414953b4be523ddc162f60e71b5bdbe0c9496e76a468908b2a6db189650563e8",
+      "reason": "Optional native host capabilities while retaining TV credential adapter."
+    },
+    {
+      "path": "./README.md",
+      "change": "modified",
+      "beforeSha256": "de4906b3325e5397a562dbfeec95fc2114c4aed28de2a6e7df09b648bc0a7d04",
+      "afterSha256": "491d151f904188c08f1bf37dae661e2e025b9ef4a7a7794878b0b7251211fbc9",
+      "reason": "Current M6 outcome, exact scripts, native identity/installer/audit blockers and no M7/deployment claim."
+    },
+    {
+      "path": "./scripts/build.mjs",
+      "change": "modified",
+      "beforeSha256": "0522b74543bbae16aa99ddbaec0d944ebd38a3efaae817c49d3bb4985c78a995",
+      "afterSha256": "6269153e3113fd182a86a632f847a4886df6dd650dd0a77a8c3beb577a089a8c",
+      "reason": "Bundle native main/preload/local renderer/icon/app metadata and correctly label output limits."
+    },
+    {
+      "path": "./scripts/desktop-audit.mjs",
+      "change": "created",
+      "beforeSha256": null,
+      "afterSha256": "f93b0bb6d2b0215d6b995426d0935525c873afa0d7a7b43bfef40a123a44d5ed",
+      "reason": "Fresh all/runtime dependency audit with actual npm exits; PARTIAL for remaining moderate advisories."
+    },
+    {
+      "path": "./scripts/desktop-e2e.mjs",
+      "change": "created",
+      "beforeSha256": null,
+      "afterSha256": "aad01614a8c99a223db2a4d634e470b09688be05477ab700c0b6d84ce08dcc1b",
+      "reason": "Six real built-renderer/broker/local-DO scenarios with clearly labeled test-only IPC/vault/media/transport fixtures."
+    },
+    {
+      "path": "./scripts/desktop-icon.mjs",
+      "change": "created",
+      "beforeSha256": null,
+      "afterSha256": "ce54557f7cdc02d1a0d6dff5843745ea409df2d215ec43d7d0df6ecc81c1dc74",
+      "reason": "Reproduce Windows ICO from original repository PNG without external assets."
+    },
+    {
+      "path": "./scripts/desktop-integration.mjs",
+      "change": "created",
+      "beforeSha256": null,
+      "afterSha256": "2124a6cd73fbc32595ba544534982c2846596f34899b2d8be631e57e99bf6fd4",
+      "reason": "Five production-broker/local-DO cross-platform/origin/role/quota scenarios; no actual upstream."
+    },
+    {
+      "path": "./scripts/desktop-native.mjs",
+      "change": "created",
+      "beforeSha256": null,
+      "afterSha256": "b7f48f5add5e2bf4d00b9f156db1bb7acb9bce3d1c04807f712ff9b2d1d934c8",
+      "reason": "Actual Electron smoke only when official binary and safe empty owner profile available; otherwise BLOCKED."
+    },
+    {
+      "path": "./scripts/desktop-package-test.mjs",
+      "change": "created",
+      "beforeSha256": null,
+      "afterSha256": "59bdf433dc22f26b3f14ff92b72628a8da5e08640be9ca3741e933670ec00bb0",
+      "reason": "Validate real builder config schema/icon/local bundles/security source, not NSIS execution proof."
+    },
+    {
+      "path": "./scripts/desktop-preflight.ps1",
+      "change": "created",
+      "beforeSha256": null,
+      "afterSha256": "2e594c623cd7decb117e44e17a1270cc2ac12904cb309fc6767320a24d5caf23",
+      "reason": "Read-only Windows/runtime/profile/clean-machine availability evidence, no private certificate scan."
+    },
+    {
+      "path": "./scripts/dev-smoke.mjs",
+      "change": "modified",
+      "beforeSha256": "68a9ca95e12b800dbb2324ed2aad5011e15d3f423a070da675b6fd98b29d8336",
+      "afterSha256": "e374fe9d36f10d28e8e9e06a924e8be3f455f44dfdd3495caac7524f4820e13b",
+      "reason": "Keep actual dev Worker health/assets smoke and owned-process cleanup, write M6 evidence."
+    },
+    {
+      "path": "./scripts/e2e.mjs",
+      "change": "modified",
+      "beforeSha256": "18b31208e6c0b56db5cc336279eda8d7e04d850b90dcdab026d67daeffadd665",
+      "afterSha256": "d897da026df188da8db07401293cc3870f6c770cb7d1d77b3bb0f47e5f7eb7df",
+      "reason": "Replace obsolete Desktop shell case with full6 host cases; retain Web/player/TV regressions."
+    },
+    {
+      "path": "./scripts/integration.mjs",
+      "change": "modified",
+      "beforeSha256": "2665da5829ce87d4c1874b78b079b8ca901091b8868a7837e03a5ab8b3377bb8",
+      "afterSha256": "ee3d63c6e1c416fb12ba841fc7dec36cd1785fd9bfdbf88244b00fc7f3cdb2f6",
+      "reason": "Append five M6 scenarios to89 existing schema/auth/search/playback regressions."
+    },
+    {
+      "path": "./scripts/inventory.mjs",
+      "change": "modified",
+      "beforeSha256": "04985fe0513c4c74c4697b0499d1dce8d8ea94dd63d2a079f689996fdf780e7d",
+      "afterSha256": "87f4d497a043c0c94c5206fd794e2ff6a3269a865b17282622ad613ba2f4d538",
+      "reason": "M6 source/product hashes and actual installed builder/tar versions, no fabricated Git SHA."
+    },
+    {
+      "path": "./scripts/local-worker.mjs",
+      "change": "modified",
+      "beforeSha256": "aa9006acf239bfc084eae0e9814fc1075d80f3e25ef5b43e6855fc567112c99d",
+      "afterSha256": "e545acb185194910c9eb63d4c85c05961b4438a20f4033771feac6337f8c55e5",
+      "reason": "Current health readiness version and M6 owned-worker logs."
+    },
+    {
+      "path": "./scripts/m6-test-runtime.mjs",
+      "change": "created",
+      "beforeSha256": null,
+      "afterSha256": "6f50d1e22b78a985f11ef2adb03cb64d10113dfd3aa4b21ec6b30d9a400dc2d6",
+      "reason": "Test-only compiled production broker/fixture DO harness; never imported by product."
+    },
+    {
+      "path": "./scripts/package-win.mjs",
+      "change": "created",
+      "beforeSha256": null,
+      "afterSha256": "ac4dc965fd7921b42133c2ad86cb3698287ae041273918516ccec2ce75a8ecce",
+      "reason": "Invoke electron-builder NSIS for real, hash only actual EXE; exit2/artifact null when runtime absent."
+    },
+    {
+      "path": "./scripts/platform-gate.mjs",
+      "change": "modified",
+      "beforeSha256": "948a78b6b85eadc1185f111c7b0a39564a9371231290bd8eb7ce95024f1191d5",
+      "afterSha256": "f484ad8b6e2cca7d20dd9e9e858904f174f69149b6efed38e7fa1262bd3a1c6e",
+      "reason": "Forward legacy Windows packaging entry to actual M6 packager instead of permanent scaffold gate."
+    },
+    {
+      "path": "./scripts/playback-e2e.mjs",
+      "change": "modified",
+      "beforeSha256": "773d3c97243cd687deab17bd22ead48b674709162d4ff767f80195aa3bc9560f",
+      "afterSha256": "563eac3b857e29ad4bd2dd00ceecce4a304cf34544d927fec8e062602af40853",
+      "reason": "Keep four player assertions and actual153/no-drain semantics with accurate new error copy selector; output M6."
+    },
+    {
+      "path": "./scripts/playback-integration.mjs",
+      "change": "modified",
+      "beforeSha256": "738975d7f46360ad37875f7687e55a6325ce228332e6456fa3ab1259e37129dd",
+      "afterSha256": "2263525406cb79a0817230f25b1a6f09f084a02f952de74d41805c211a8e196d",
+      "reason": "Retain22 authoritative playback regression assertions, output M6."
+    },
+    {
+      "path": "./scripts/record.ps1",
+      "change": "modified",
+      "beforeSha256": "cae42033292a5405e319d1bc4e6c090999bb3247927eb85fbcb2bdf0f9d5f685",
+      "afterSha256": "bb232f23503d6ec4803383865c2d1c031cce4a826104e97d16a07d36fc325f8f",
+      "reason": "Record actual command exits/timestamps/args/logs under M6, preserve historic logs."
+    },
+    {
+      "path": "./scripts/room-integration.mjs",
+      "change": "modified",
+      "beforeSha256": "05c10a57338494b85aaf52a99e24426aec9370d46c8d1c9dae2e0e5f4356c3a2",
+      "afterSha256": "c24a8f4cae3f4f38acdb6f3937e19f7013085789fd80b49b01a7ba2624a768f3",
+      "reason": "Retain28 lifecycle/auth/clock/concurrency regression assertions, output M6."
+    },
+    {
+      "path": "./scripts/scaffold-integration.mjs",
+      "change": "modified",
+      "beforeSha256": "f65b1b3834aef22efc2eaba58382713e4a0b1c684e46c4781ff0101fb29f0f3c",
+      "afterSha256": "e12e93d14d8677f3ea403b4910591dd8c9403d66c39f1133b6abaec5a34853dd",
+      "reason": "Retain13 SQLite DO/migration/FTS/security scenarios, current version/output M6."
+    },
+    {
+      "path": "./scripts/search-integration.mjs",
+      "change": "modified",
+      "beforeSha256": "783e1982a3b5cf563cd7d5f4bacdc516156d11be00f503863a3d2ee3f2c16902",
+      "afterSha256": "5d370d38689e6506ed3ce2953efae70de9062ae133365cffb0702696216fe11b",
+      "reason": "Retain26 hard-TTL/quota/cache/provenance regression assertions, output M6."
+    },
+    {
+      "path": "./scripts/security.mjs",
+      "change": "modified",
+      "beforeSha256": "75b9b94c862914514f046c2c31671208eaecd3fa84250ffe9f6293151042ea82",
+      "afterSha256": "f0f5b62cd1fb7dd9b67f82a7cdd90c5352efc9371dbc48d4bebc9b8428b400e2",
+      "reason": "M6 source/bundle/secret/IPC/native-fixture heuristic scan; dependency/native runtime approval separate."
+    },
+    {
+      "path": "./scripts/tv-e2e.mjs",
+      "change": "modified",
+      "beforeSha256": "2dc8c527b57b89af5606e2a0b6805d3ac58c92d590bebbeb45d750a66b66268d",
+      "afterSha256": "da438a328900d9b08248fe49528f01d772618de23b430e366146abb336fc821e",
+      "reason": "Retain seven TV scenarios, use accurate identity error selector, output M6 without rewriting M5 history."
+    },
+    {
+      "path": "./scripts/tv-package-test.mjs",
+      "change": "modified",
+      "beforeSha256": "71ca125e4c625cf75a67eb8b7ab2fd7a7f2bd731729b36285b1a1434fa4e8f21",
+      "afterSha256": "a6fd4be778d1fae8b2b103f80897cfd3105e5063a372aee9a3d12ba2caa9cfff",
+      "reason": "Retain five TV packaging source checks, output M6."
+    },
+    {
+      "path": "./scripts/tv-preflight.ps1",
+      "change": "modified",
+      "beforeSha256": "11e09638cc1aa5ff383988b58bce36d7b8c1d55767037eafc43780351c55a28b",
+      "afterSha256": "70a45bc772285c927bdc205701446729daa7fc2890af4c7f9077f2a2c8741325",
+      "reason": "Future preflight output destination M6, no historical M5 output overwrite."
+    },
+    {
+      "path": "./tests/unit/desktop.test.ts",
+      "change": "created",
+      "beforeSha256": null,
+      "afterSha256": "6a886db490d086f3c54c0b3fb897fd6ca9ccf69b097deadde9f946d2292a5744",
+      "reason": "Eight meaningful broker/enrollment/vault/assetCSP/transport/identity fail-closed tests, fixture crypto explicitly not DPAPI."
+    },
+    {
+      "path": "./vitest.config.ts",
+      "change": "modified",
+      "beforeSha256": "e4e1b3bae1fd43672e113e2cefca22b6179edb1aba92509ef7ef2973c2e86ef1",
+      "afterSha256": "c9f725f26d3c464c8a59f7c5c24877c03dcf73a08708232312e799f20ea82eb1",
+      "reason": "Write current unit JSON to M6."
+    }
+  ],
+  "removed": [],
+  "protectedSourceFilesVerified": 75,
+  "historicM5EvidenceVerified": 50,
+  "sourceFiles": 225,
+  "productArtifacts": 18,
+  "evidenceScope": "Generated M6 logs/results/screenshots/finalizer separate from source changes; historical failure evidence retained."
+}

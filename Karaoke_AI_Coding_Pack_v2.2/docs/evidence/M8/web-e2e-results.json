@@ -1,0 +1,136 @@
+{
+  "atUTC": "2026-12-08T20:38:10.284Z",
+  "browserVersion": "158.0.8127.108",
+  "scope": "Actual built Web UI, actual browser HTTP/WS connections (no API/WS shims) to local Worker/SQLite DO. Loopback development transport; synthetic provider/catalog/clock/host reports and thumbnail fixture. Fault injection only for documented network/race tests. TLS WSS separately tested with verified CA; public cloud and physical hosts not tested.",
+  "results": [
+    {
+      "id": "M7-E01",
+      "status": "PASS",
+      "observed": {
+        "widths": [
+          390,
+          768,
+          1440
+        ],
+        "realHttpWs": true,
+        "keyboardAndTouch": true,
+        "leadingZero": true,
+        "noAutomaticSearchRoom": true,
+        "noPlayerAdminSecrets": true
+      }
+    },
+    {
+      "id": "M7-E02",
+      "status": "PASS",
+      "observed": {
+        "qrFragmentRemoved": true,
+        "autoJoinOnce": true,
+        "refreshAndTabsOneSlot": true,
+        "actualWsRevoke": true,
+        "cookieExpired": true,
+        "noAutomaticRejoin": true
+      }
+    },
+    {
+      "id": "M7-E03",
+      "status": "PASS",
+      "observed": {
+        "concurrentBrowserProfiles": 6,
+        "accepted": 5,
+        "full": 1,
+        "leaveReleasesSlot": true,
+        "manualRetryAfterLeave": true
+      }
+    },
+    {
+      "id": "M7-E04",
+      "status": "PASS",
+      "observed": {
+        "quota80Warning90Confirm100Cache": true,
+        "staleSuggestionsDiscarded": true,
+        "imeNoPrematureSuggestion": true,
+        "max8": true,
+        "typingZeroUpstream": true,
+        "rendered10of50": true,
+        "localFiltersPagingZeroSearch": true,
+        "selectedPlaylistBrowse": true,
+        "keyboardSuggestionFocus": true
+      }
+    },
+    {
+      "id": "M7-E05",
+      "status": "PASS",
+      "observed": {
+        "allGuestSongCommands": true,
+        "foreignItemRemove": true,
+        "mouseDragAndAccessibleUpDown": true,
+        "confirmCancelFocusRestore": true,
+        "serverObservedSeparate": true,
+        "actualBrowserWsSync": true,
+        "actualMedia": false
+      }
+    },
+    {
+      "id": "M7-E06",
+      "status": "PASS",
+      "observed": {
+        "capturedVersionConflict": true,
+        "noBlindCommandRetry": true,
+        "staleConfirmationFencedByPlaybackId": true,
+        "noDoubleAdvance": true
+      }
+    },
+    {
+      "id": "M7-E07",
+      "status": "PASS",
+      "observed": {
+        "realBrowserOffline": true,
+        "mutationsDisabled": true,
+        "realWsReconnect": true,
+        "sameCookieSlot": true,
+        "noMutationReplayOrRejoin": true
+      }
+    },
+    {
+      "id": "M7-E08",
+      "status": "PASS",
+      "observed": {
+        "joinLockedVisible": true,
+        "actualWsCloseTerminal": true,
+        "noAutomaticRejoin": true,
+        "returnToManualJoinExplicit": true
+      }
+    },
+    {
+      "id": "M7-E09",
+      "status": "PASS",
+      "observed": {
+        "actualCookieFlags": true,
+        "noJsReadableCookie": true,
+        "hostApisServerDenied403": true,
+        "actualNetworkCsrf403": true,
+        "webFrameCspNone": true
+      }
+    },
+    {
+      "id": "M7-E10",
+      "status": "PASS",
+      "observed": {
+        "injectedLostJoinResponse": true,
+        "manualRetrySameRequestId": true,
+        "noExtraSlot": true,
+        "idleExactBoundaryTerminal": true,
+        "cookieClearedNoRejoin": true
+      }
+    }
+  ],
+  "fixtureUpstreamCounts": {
+    "search": 5,
+    "videos": 9,
+    "playlistItems": 1,
+    "unexpected": 0
+  },
+  "actualProviderCalls": 0,
+  "actualMedia": false,
+  "actualPublicWss": false
+}

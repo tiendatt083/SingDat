@@ -1,0 +1,150 @@
+{
+  "atUTC": "2026-12-08T08:15:41.959Z",
+  "records": [
+    {
+      "path": "docs/evidence/M4/screenshots/player-fixture-1280.png",
+      "bytes": 35918,
+      "sha256": "8c321c4607ffa78ad003f420e7fe29fa5fc26995caa8eff683c0265df1d72c3d",
+      "scope": "final evidence"
+    },
+    {
+      "path": "docs/evidence/M4/screenshots/player-fixture-1920.png",
+      "bytes": 41919,
+      "sha256": "87e9814cf9307787a0baabaf7f77a63fb83ee1a623517435bc4b645e3641edf1",
+      "scope": "final evidence"
+    },
+    {
+      "path": "docs/evidence/M4/screenshots/player-fixture-153.png",
+      "bytes": 38762,
+      "sha256": "8f98f2f4d07a8b971c5bc98b62daa666a7cd21dc04b26e1352ddd6c4b40eddcf",
+      "scope": "final evidence"
+    },
+    {
+      "path": "docs/evidence/M4/screenshots/player-fixture-offline.png",
+      "bytes": 34322,
+      "sha256": "b52c2e7937d3a5fa5f47edf11941583fe5cc1ef926d491fe00057a03269f39a6",
+      "scope": "final evidence"
+    },
+    {
+      "path": "docs/evidence/M4/screenshots/web-390.png",
+      "bytes": 43784,
+      "sha256": "1de72c997f67bd7e81494207d30091cd6797efd6dde24045410fcf40ab719ff1",
+      "scope": "final evidence"
+    },
+    {
+      "path": "docs/evidence/M4/screenshots/web-768.png",
+      "bytes": 49502,
+      "sha256": "5483bf433629c47e357269c4bfeae6b327849730d277af26e6c91b927b25d66a",
+      "scope": "final evidence"
+    },
+    {
+      "path": "docs/evidence/M4/screenshots/web-1440.png",
+      "bytes": 51356,
+      "sha256": "53f589372df2ea7069c24d7b77a80344238bde17c8f806f9a50616901cc9eb28",
+      "scope": "final evidence"
+    },
+    {
+      "path": "docs/evidence/M4/screenshots/tv-1280.png",
+      "bytes": 77480,
+      "sha256": "577a7f80d55d16b17ae049e3bcaf9ae750e52ffdbb312ed251580ae3643a143b",
+      "scope": "final evidence"
+    },
+    {
+      "path": "docs/evidence/M4/screenshots/tv-1920.png",
+      "bytes": 82542,
+      "sha256": "24194378e54648cce8ce7a28f83a0b20baa8ad9bd141931a6791c7ad6671f3be",
+      "scope": "final evidence"
+    },
+    {
+      "path": "docs/evidence/M4/screenshots/windows-1280.png",
+      "bytes": 52720,
+      "sha256": "7b76e3b55767f5682813f8719c566f550b286e136e82d211d54aebe72ceee987",
+      "scope": "final evidence"
+    },
+    {
+      "path": "docs/evidence/M4/screenshots/web-offline-test.png",
+      "bytes": 51465,
+      "sha256": "3c7ef81e615d0797a1827c3375cc0ec4a541368778426a7b9174c824323d1c39",
+      "scope": "final evidence"
+    },
+    {
+      "path": "docs/evidence/M4/unit-results.json",
+      "bytes": 17545,
+      "sha256": "3404aff3b7ab155b6f5a00ad7b97b6606d3319fb61200b364a77af41be44143c",
+      "scope": "final evidence"
+    },
+    {
+      "path": "docs/evidence/M4/scaffold-regression-results.json",
+      "bytes": 14409,
+      "sha256": "8cd49776fc8001a02a8554d7df5c0b8bbed09a1fde62182ee2a56b4eea43d215",
+      "scope": "final evidence"
+    },
+    {
+      "path": "docs/evidence/M4/room-integration-results.json",
+      "bytes": 8142,
+      "sha256": "f59252798a5771c9aee6cb6882892e0190ed5ad451bfa5d358be53348167f3ee",
+      "scope": "final evidence"
+    },
+    {
+      "path": "docs/evidence/M4/search-integration-results.json",
+      "bytes": 11850,
+      "sha256": "0f9d541d34fa78aebc35e225e58992d392458f54cbb8c7f1a9d34544b17fda45",
+      "scope": "final evidence"
+    },
+    {
+      "path": "docs/evidence/M4/playback-integration-results.json",
+      "bytes": 9296,
+      "sha256": "317bec54efe0b92da49b1ce7ed36a7b7bd2bbe797451b077edeceb3a22201dea",
+      "scope": "final evidence"
+    },
+    {
+      "path": "docs/evidence/M4/e2e-results.json",
+      "bytes": 1235,
+      "sha256": "cbd43dd9dfbf988644ce5458a9f8dec8493ae5fffd68b502b2df2780100d7cd3",
+      "scope": "final evidence"
+    },
+    {
+      "path": "docs/evidence/M4/playback-e2e-results.json",
+      "bytes": 1607,
+      "sha256": "a7357d3959332de6581c3d66d334cde26186e18199cfdfa41952ff320d0bb27a",
+      "scope": "final evidence"
+    },
+    {
+      "path": "docs/evidence/M4/security-results.json",
+      "bytes": 462,
+      "sha256": "fd76de2e700f84bf6579c1b1a7ecb106ef6a08345bebf20652b2b3276e63cd5f",
+      "scope": "final evidence"
+    },
+    {
+      "path": "docs/evidence/M4/dev-smoke.json",
+      "bytes": 176,
+      "sha256": "b0673ab75b418fffec05d7a112d8fe4622b707620e360ac1cebd2629f458150c",
+      "scope": "final evidence"
+    },
+    {
+      "path": ".test-dist/m4-worker.mjs",
+      "bytes": 1035208,
+      "sha256": "c1ec6782ffc04422e074444b07f44a99816e5c7366662477c2d772407ee7c94d",
+      "scope": "test-only compiled fixture, never production distribution"
+    },
+    {
+      "path": ".test-dist/m4-harness.js",
+      "bytes": 2033898,
+      "sha256": "35c6cfebb0338f2cddef11857560bcc59182b357cb1d3fefdec9e00418818285",
+      "scope": "test-only compiled fixture, never production distribution"
+    },
+    {
+      "path": ".test-dist/m4-harness.css",
+      "bytes": 1442,
+      "sha256": "25857b661e2ffdac4bf72ba3b47f17cc16824fefc45927263b79eacb3fb54f07",
+      "scope": "test-only compiled fixture, never production distribution"
+    },
+    {
+      "path": ".test-dist/m4-core.mjs",
+      "bytes": 782483,
+      "sha256": "70ce38a3a9d4b8d5418a1d360f5215b7b0c586db05476a5bd1ef5ab2e0116536",
+      "scope": "test-only compiled fixture, never production distribution"
+    }
+  ],
+  "note": "Source/product build hashes are in inventory.json. Commands/summary/handover log are excluded from self-referential hashing."
+}

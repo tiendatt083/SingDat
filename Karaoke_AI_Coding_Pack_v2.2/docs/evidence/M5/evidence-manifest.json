@@ -1,0 +1,318 @@
+{
+  "atUTC": "2026-12-08T09:26:35.934Z",
+  "records": [
+    {
+      "path": "docs/evidence/M5/screenshots/H00-offline-1280.png",
+      "bytes": 55095,
+      "sha256": "24184921ea255424a15d312be2f6cd78969e1acc90e18be671e4ae0d65a46c51",
+      "scope": "final evidence; screenshots use labeled synthetic fixtures when applicable"
+    },
+    {
+      "path": "docs/evidence/M5/screenshots/H00-offline-1920.png",
+      "bytes": 111880,
+      "sha256": "640473cac507ecfdbe24c30aafd5c16c3df18141a233afd1e8df6d5516cd5a74",
+      "scope": "final evidence; screenshots use labeled synthetic fixtures when applicable"
+    },
+    {
+      "path": "docs/evidence/M5/screenshots/H00-setup-1280.png",
+      "bytes": 38954,
+      "sha256": "ee7a55f6e0189a61a039e436fa56ac772490a45b327f9390952d9f655ab9c3fc",
+      "scope": "final evidence; screenshots use labeled synthetic fixtures when applicable"
+    },
+    {
+      "path": "docs/evidence/M5/screenshots/H00-setup-1920.png",
+      "bytes": 81912,
+      "sha256": "6c9219956305fa900e009c88f0bb2cac38a3f9d76cbdd95f13d09f6d97e01142",
+      "scope": "final evidence; screenshots use labeled synthetic fixtures when applicable"
+    },
+    {
+      "path": "docs/evidence/M5/screenshots/H01-home-1280.png",
+      "bytes": 32118,
+      "sha256": "30c419266729b0d05da8bd4095178c94141c48b80a78c5e7aaeaae5522f7589e",
+      "scope": "final evidence; screenshots use labeled synthetic fixtures when applicable"
+    },
+    {
+      "path": "docs/evidence/M5/screenshots/H01-home-1920.png",
+      "bytes": 62528,
+      "sha256": "53b6023830911270db1af90e82739ec34bd6cd48d9fbde06429384af9af498cc",
+      "scope": "final evidence; screenshots use labeled synthetic fixtures when applicable"
+    },
+    {
+      "path": "docs/evidence/M5/screenshots/H02-room-1280.png",
+      "bytes": 65331,
+      "sha256": "108bb2c00b530cdea36a700b6d53db05bb17fa18d3616dea3e00bc3d8f617a1b",
+      "scope": "final evidence; screenshots use labeled synthetic fixtures when applicable"
+    },
+    {
+      "path": "docs/evidence/M5/screenshots/H02-room-1920.png",
+      "bytes": 116953,
+      "sha256": "80c5207c750c03fa04941250fef9a05498b7ef1c470cbe3c70ae20f4883fe401",
+      "scope": "final evidence; screenshots use labeled synthetic fixtures when applicable"
+    },
+    {
+      "path": "docs/evidence/M5/screenshots/H03-waiting-1280.png",
+      "bytes": 64745,
+      "sha256": "ca3fa383623a35ea586fd63643e39c2d164bb82963307469ae4fdeaf5d45fd73",
+      "scope": "final evidence; screenshots use labeled synthetic fixtures when applicable"
+    },
+    {
+      "path": "docs/evidence/M5/screenshots/H03-waiting-1920.png",
+      "bytes": 106468,
+      "sha256": "8e5ff7d84ee0dc9b30a59c4e2cd17fe08b1a00a68f243cfc93cf1e815e074787",
+      "scope": "final evidence; screenshots use labeled synthetic fixtures when applicable"
+    },
+    {
+      "path": "docs/evidence/M5/screenshots/H04-search-1280.png",
+      "bytes": 63579,
+      "sha256": "25a64a5170e970d137d5b64c423eadd30a4351b02deb2abd973798ea74bde285",
+      "scope": "final evidence; screenshots use labeled synthetic fixtures when applicable"
+    },
+    {
+      "path": "docs/evidence/M5/screenshots/H04-search-1920.png",
+      "bytes": 132419,
+      "sha256": "329bad22138db3bd52d32a4230234e33df50e6ccb98264ee34680fa011ef3cd1",
+      "scope": "final evidence; screenshots use labeled synthetic fixtures when applicable"
+    },
+    {
+      "path": "docs/evidence/M5/screenshots/H05-playlist-1280.png",
+      "bytes": 58322,
+      "sha256": "62063ad963a3c26bba42717991d5a62f3ca086d87c5f89f37a48d31daec9e081",
+      "scope": "final evidence; screenshots use labeled synthetic fixtures when applicable"
+    },
+    {
+      "path": "docs/evidence/M5/screenshots/H05-playlist-1920.png",
+      "bytes": 159809,
+      "sha256": "5a0479d2521e8c8cfbd7c8cb51fa298311b100c3ef06413ee5ef1e6ef94e214e",
+      "scope": "final evidence; screenshots use labeled synthetic fixtures when applicable"
+    },
+    {
+      "path": "docs/evidence/M5/screenshots/H05-results-1280.png",
+      "bytes": 54650,
+      "sha256": "56c11ab299688afb5352f4901cab2c027eab3f35c9d9daa4acf75b2be4fe3363",
+      "scope": "final evidence; screenshots use labeled synthetic fixtures when applicable"
+    },
+    {
+      "path": "docs/evidence/M5/screenshots/H05-results-1920.png",
+      "bytes": 154466,
+      "sha256": "e8f8c2f14f03a49aba2dfa16d8f696b73344df277e8a912276a47acb4c118a31",
+      "scope": "final evidence; screenshots use labeled synthetic fixtures when applicable"
+    },
+    {
+      "path": "docs/evidence/M5/screenshots/H06-identity-error-1280.png",
+      "bytes": 37928,
+      "sha256": "3118bbad9da63c01da72e890b76af625b949d076324eb04e7637527e5604475c",
+      "scope": "final evidence; screenshots use labeled synthetic fixtures when applicable"
+    },
+    {
+      "path": "docs/evidence/M5/screenshots/H06-player-fixture-1280.png",
+      "bytes": 34483,
+      "sha256": "23fda9ee7bb50573b3a40f242d7b60a83b4db6729b93115865e9cbe71a8ae00f",
+      "scope": "final evidence; screenshots use labeled synthetic fixtures when applicable"
+    },
+    {
+      "path": "docs/evidence/M5/screenshots/H06-player-fixture-1920.png",
+      "bytes": 57321,
+      "sha256": "c9cb1d18e7931d1890227385bd1b69d00c843f659dc99c3e4ba9e2298d427a09",
+      "scope": "final evidence; screenshots use labeled synthetic fixtures when applicable"
+    },
+    {
+      "path": "docs/evidence/M5/screenshots/H07-devices-1280.png",
+      "bytes": 38755,
+      "sha256": "861717e2bfe7745dc52b974a91efd9b65d5c7fb1ccf699d20a612e13a7396db2",
+      "scope": "final evidence; screenshots use labeled synthetic fixtures when applicable"
+    },
+    {
+      "path": "docs/evidence/M5/screenshots/H07-devices-1920.png",
+      "bytes": 79985,
+      "sha256": "ca32075cff2e24e9a948507174ad9e171e529add29f197b0f604b0fda0b5a6e1",
+      "scope": "final evidence; screenshots use labeled synthetic fixtures when applicable"
+    },
+    {
+      "path": "docs/evidence/M5/screenshots/H07-queue-1280.png",
+      "bytes": 60309,
+      "sha256": "1fd2191301a9d4f23bd7ce65344c0f82ffacba8736c8ffbd87ceb08b6ed8615e",
+      "scope": "final evidence; screenshots use labeled synthetic fixtures when applicable"
+    },
+    {
+      "path": "docs/evidence/M5/screenshots/H07-queue-1920.png",
+      "bytes": 132726,
+      "sha256": "6dc5906eed749bbe92327e10ec8864b71ab38bb77260f9ab297a8eab7cc5202b",
+      "scope": "final evidence; screenshots use labeled synthetic fixtures when applicable"
+    },
+    {
+      "path": "docs/evidence/M5/screenshots/H08-privacy-1280.png",
+      "bytes": 56111,
+      "sha256": "54bbd2257b4155bce5143afd8a7e262162f018283038804f3440beef4d594620",
+      "scope": "final evidence; screenshots use labeled synthetic fixtures when applicable"
+    },
+    {
+      "path": "docs/evidence/M5/screenshots/H08-privacy-1920.png",
+      "bytes": 123578,
+      "sha256": "8c4d9755e2a95780ca834031ca64c91615a9596f15352d17cc7cfff31ce60285",
+      "scope": "final evidence; screenshots use labeled synthetic fixtures when applicable"
+    },
+    {
+      "path": "docs/evidence/M5/screenshots/H08-settings-1280.png",
+      "bytes": 46335,
+      "sha256": "eecd970a14434d6103e2e2588395c9bd8901fae67e00b62a8d48c28343dc1336",
+      "scope": "final evidence; screenshots use labeled synthetic fixtures when applicable"
+    },
+    {
+      "path": "docs/evidence/M5/screenshots/H08-settings-1920.png",
+      "bytes": 95333,
+      "sha256": "3fa31525e216fd4499fa2b13726638b8bb03b6b66de44c955eab20603339af30",
+      "scope": "final evidence; screenshots use labeled synthetic fixtures when applicable"
+    },
+    {
+      "path": "docs/evidence/M5/screenshots/H08-terminal-1280.png",
+      "bytes": 37257,
+      "sha256": "29e13d84f3d4ec690e3a60a9c2db8966ebb84bfa9bf21deca229d24d4ed9db19",
+      "scope": "final evidence; screenshots use labeled synthetic fixtures when applicable"
+    },
+    {
+      "path": "docs/evidence/M5/screenshots/H08-terminal-1920.png",
+      "bytes": 74732,
+      "sha256": "99da7c78638dabb89187fe3c352cf5ab40803a0b871aefeb4f8b3a916dd91368",
+      "scope": "final evidence; screenshots use labeled synthetic fixtures when applicable"
+    },
+    {
+      "path": "docs/evidence/M5/screenshots/player-fixture-1280.png",
+      "bytes": 35918,
+      "sha256": "8c321c4607ffa78ad003f420e7fe29fa5fc26995caa8eff683c0265df1d72c3d",
+      "scope": "final evidence; screenshots use labeled synthetic fixtures when applicable"
+    },
+    {
+      "path": "docs/evidence/M5/screenshots/player-fixture-153.png",
+      "bytes": 38762,
+      "sha256": "8f98f2f4d07a8b971c5bc98b62daa666a7cd21dc04b26e1352ddd6c4b40eddcf",
+      "scope": "final evidence; screenshots use labeled synthetic fixtures when applicable"
+    },
+    {
+      "path": "docs/evidence/M5/screenshots/player-fixture-1920.png",
+      "bytes": 41919,
+      "sha256": "87e9814cf9307787a0baabaf7f77a63fb83ee1a623517435bc4b645e3641edf1",
+      "scope": "final evidence; screenshots use labeled synthetic fixtures when applicable"
+    },
+    {
+      "path": "docs/evidence/M5/screenshots/player-fixture-offline.png",
+      "bytes": 34322,
+      "sha256": "b52c2e7937d3a5fa5f47edf11941583fe5cc1ef926d491fe00057a03269f39a6",
+      "scope": "final evidence; screenshots use labeled synthetic fixtures when applicable"
+    },
+    {
+      "path": "docs/evidence/M5/screenshots/web-1440.png",
+      "bytes": 51379,
+      "sha256": "5ba1161dda357a13f76552ebd36839cef32fc4915766504f3c9570201dc5e4a6",
+      "scope": "final evidence; screenshots use labeled synthetic fixtures when applicable"
+    },
+    {
+      "path": "docs/evidence/M5/screenshots/web-390.png",
+      "bytes": 43789,
+      "sha256": "45ed2654839a02c8b6b57b592ec20ca1d8b5cc89aba64e2c0efc07d45bfe8eb9",
+      "scope": "final evidence; screenshots use labeled synthetic fixtures when applicable"
+    },
+    {
+      "path": "docs/evidence/M5/screenshots/web-768.png",
+      "bytes": 49530,
+      "sha256": "2e3a1287a35460ff1380de66348b0239cf6afa385b323a9e9363185ca9381d74",
+      "scope": "final evidence; screenshots use labeled synthetic fixtures when applicable"
+    },
+    {
+      "path": "docs/evidence/M5/screenshots/web-offline-test.png",
+      "bytes": 51496,
+      "sha256": "816d241ded18e1e9ef4ad0c04bfccd2f0a79159e309e1177b80e4e3b70304681",
+      "scope": "final evidence; screenshots use labeled synthetic fixtures when applicable"
+    },
+    {
+      "path": "docs/evidence/M5/screenshots/windows-1280.png",
+      "bytes": 52749,
+      "sha256": "bb5df2385866796fe1bd66782b6416d40cd7ff1f0069337791c1e8fd87c0f4bb",
+      "scope": "final evidence; screenshots use labeled synthetic fixtures when applicable"
+    },
+    {
+      "path": "docs/evidence/M5/scaffold-regression-results.json",
+      "bytes": 14409,
+      "sha256": "457049f07e621e7bffd8a635634d2ecfae9f6581f56d154a934699ccd14c74a8",
+      "scope": "final evidence; screenshots use labeled synthetic fixtures when applicable"
+    },
+    {
+      "path": "docs/evidence/M5/room-integration-results.json",
+      "bytes": 8142,
+      "sha256": "d0e961894319ad71cde8e564f0a4b33f1adbb157bf2b089b377593951883800c",
+      "scope": "final evidence; screenshots use labeled synthetic fixtures when applicable"
+    },
+    {
+      "path": "docs/evidence/M5/search-integration-results.json",
+      "bytes": 11850,
+      "sha256": "6d1fee218fcb45056a920f7b2d114028b264888b053a858cf60fadb1d4547298",
+      "scope": "final evidence; screenshots use labeled synthetic fixtures when applicable"
+    },
+    {
+      "path": "docs/evidence/M5/playback-integration-results.json",
+      "bytes": 9296,
+      "sha256": "8ec092d95f17a17c3765800d660d7dcdbe0d1e209612873c6fe397b91dc5cf4f",
+      "scope": "final evidence; screenshots use labeled synthetic fixtures when applicable"
+    },
+    {
+      "path": "docs/evidence/M5/e2e-results.json",
+      "bytes": 947,
+      "sha256": "fd00dfddcd95bfe5f08e513c4f38b352bb9532c6f97968128704f291b34880d5",
+      "scope": "final evidence; screenshots use labeled synthetic fixtures when applicable"
+    },
+    {
+      "path": "docs/evidence/M5/playback-e2e-results.json",
+      "bytes": 1607,
+      "sha256": "85553332edf93bd6b9782f5c9f1e71ec9fe48cca3ad175297b8cf856672f52e6",
+      "scope": "final evidence; screenshots use labeled synthetic fixtures when applicable"
+    },
+    {
+      "path": "docs/evidence/M5/tv-e2e-results.json",
+      "bytes": 2842,
+      "sha256": "8eca794757cb51319404b2cdd9692e09ebb03f05dc2c0436a7f77bd5877d5318",
+      "scope": "final evidence; screenshots use labeled synthetic fixtures when applicable"
+    },
+    {
+      "path": "docs/evidence/M5/package-tests.json",
+      "bytes": 484,
+      "sha256": "4250c23e972779100f0f9d50fa43d21e23d7c2263d6079edd74b5d42a73ec73b",
+      "scope": "final evidence; screenshots use labeled synthetic fixtures when applicable"
+    },
+    {
+      "path": "docs/evidence/M5/unit-results.json",
+      "bytes": 19670,
+      "sha256": "52fe65665973ca273e6c2c286e3a0851c9cf77c941efd86f98c5796f489452a1",
+      "scope": "final evidence; screenshots use labeled synthetic fixtures when applicable"
+    },
+    {
+      "path": "docs/evidence/M5/security-results.json",
+      "bytes": 527,
+      "sha256": "b0701aaad12cdc4325b1c2309bb3e03d53b1d6e26abc930f3f0e0c8924504da0",
+      "scope": "final evidence; screenshots use labeled synthetic fixtures when applicable"
+    },
+    {
+      "path": "docs/evidence/M5/dev-smoke.json",
+      "bytes": 176,
+      "sha256": "1b35f23c23877c18edf58c53bdc26c5c63156c1dae27ed70f716a0250fb9c856",
+      "scope": "final evidence; screenshots use labeled synthetic fixtures when applicable"
+    },
+    {
+      "path": "docs/evidence/M5/tv-preflight.json",
+      "bytes": 819,
+      "sha256": "670be27356b84423a8d9760c3c7b07c16129eef27b24f6f92c25f7c7a475b8a0",
+      "scope": "final evidence; screenshots use labeled synthetic fixtures when applicable"
+    },
+    {
+      "path": ".test-dist/m5-worker.mjs",
+      "bytes": 1034188,
+      "sha256": "2c4883b72c91fd84cc24ae38d7828949c701a96a203bdb7de4c8f0a074ca7363",
+      "scope": "test-only compiled fixture, not product distribution"
+    },
+    {
+      "path": ".test-dist/m5-config-fixture.xml",
+      "bytes": 1477,
+      "sha256": "8c12309e2c87d33f2654682e0f14621bb4cc7139788927bc76951809435f8121",
+      "scope": "test-only compiled fixture, not product distribution"
+    }
+  ],
+  "note": "Failure screenshots remain historical and excluded. Product/source hashes in inventory; generated summaries/commands excluded from self-hashing."
+}

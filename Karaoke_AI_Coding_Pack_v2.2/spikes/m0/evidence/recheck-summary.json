@@ -1,0 +1,248 @@
+{
+  "atUTC": "2026-12-08T03:30:59.799Z",
+  "gate": "G0 BLOCKED",
+  "onlyMilestone": "M0",
+  "sourceHashesChecked": 91,
+  "commands": [
+    {
+      "label": "recheck-npm-ci",
+      "executable": "npm.cmd",
+      "args": [
+        "ci",
+        "--include=optional"
+      ],
+      "exitCode": 0,
+      "log": "evidence/recheck-npm-ci.log",
+      "startedAtUTC": "2026-12-08T03:26:18.1802873+00:00",
+      "finishedAtUTC": "2026-12-08T03:27:04.9889783+00:00"
+    },
+    {
+      "label": "recheck-build",
+      "executable": "npm.cmd",
+      "args": [
+        "run",
+        "build"
+      ],
+      "exitCode": 0,
+      "log": "evidence/recheck-build.log",
+      "startedAtUTC": "2026-12-08T03:27:59.3540739+00:00",
+      "finishedAtUTC": "2026-12-08T03:28:00.0487190+00:00"
+    },
+    {
+      "label": "recheck-typecheck",
+      "executable": "npm.cmd",
+      "args": [
+        "run",
+        "typecheck"
+      ],
+      "exitCode": 0,
+      "log": "evidence/recheck-typecheck.log",
+      "startedAtUTC": "2026-12-08T03:28:00.9569997+00:00",
+      "finishedAtUTC": "2026-12-08T03:28:01.8115082+00:00"
+    },
+    {
+      "label": "recheck-scripts",
+      "executable": "npm.cmd",
+      "args": [
+        "run",
+        "check:scripts"
+      ],
+      "exitCode": 0,
+      "log": "evidence/recheck-scripts.log",
+      "startedAtUTC": "2026-12-08T03:28:00.9569997+00:00",
+      "finishedAtUTC": "2026-12-08T03:28:02.4321447+00:00"
+    },
+    {
+      "label": "recheck-audit",
+      "executable": "npm.cmd",
+      "args": [
+        "run",
+        "audit:offline"
+      ],
+      "exitCode": 0,
+      "log": "evidence/recheck-audit.log",
+      "startedAtUTC": "2026-12-08T03:28:03.3055547+00:00",
+      "finishedAtUTC": "2026-12-08T03:28:03.9512836+00:00"
+    },
+    {
+      "label": "recheck-runner",
+      "executable": "npm.cmd",
+      "args": [
+        "run",
+        "test:runner"
+      ],
+      "exitCode": 0,
+      "log": "evidence/recheck-runner.log",
+      "startedAtUTC": "2026-12-08T03:28:04.4722674+00:00",
+      "finishedAtUTC": "2026-12-08T03:28:05.1723720+00:00"
+    },
+    {
+      "label": "recheck-integration",
+      "executable": "npm.cmd",
+      "args": [
+        "run",
+        "test:integration"
+      ],
+      "exitCode": 0,
+      "log": "evidence/recheck-integration.log",
+      "startedAtUTC": "2026-12-08T03:28:05.6035938+00:00",
+      "finishedAtUTC": "2026-12-08T03:28:12.4011984+00:00"
+    },
+    {
+      "label": "recheck-hibernation",
+      "executable": "npm.cmd",
+      "args": [
+        "run",
+        "test:hibernation"
+      ],
+      "exitCode": 0,
+      "log": "evidence/recheck-hibernation.log",
+      "startedAtUTC": "2026-12-08T03:28:20.1370719+00:00",
+      "finishedAtUTC": "2026-12-08T03:28:21.6873829+00:00"
+    },
+    {
+      "label": "recheck-browser",
+      "executable": "npm.cmd",
+      "args": [
+        "run",
+        "test:browser"
+      ],
+      "exitCode": 0,
+      "log": "evidence/recheck-browser.log",
+      "startedAtUTC": "2026-12-08T03:28:22.1253785+00:00",
+      "finishedAtUTC": "2026-12-08T03:28:26.8206731+00:00"
+    },
+    {
+      "label": "recheck-electron",
+      "executable": "npm.cmd",
+      "args": [
+        "run",
+        "test:electron"
+      ],
+      "exitCode": 2,
+      "log": "evidence/recheck-electron.log",
+      "startedAtUTC": "2026-12-08T03:28:27.2382337+00:00",
+      "finishedAtUTC": "2026-12-08T03:28:28.2933719+00:00"
+    },
+    {
+      "label": "recheck-environment",
+      "executable": "powershell",
+      "args": [
+        "-NoProfile",
+        "-File",
+        "scripts/environment.ps1"
+      ],
+      "exitCode": 0,
+      "log": "evidence/recheck-environment.log",
+      "startedAtUTC": "2026-12-08T03:28:28.7173110+00:00",
+      "finishedAtUTC": "2026-12-08T03:28:31.4283209+00:00"
+    },
+    {
+      "label": "recheck-security",
+      "executable": "npm.cmd",
+      "args": [
+        "run",
+        "test:security"
+      ],
+      "exitCode": 0,
+      "log": "evidence/recheck-security.log",
+      "startedAtUTC": "2026-12-08T03:30:06.7116149+00:00",
+      "finishedAtUTC": "2026-12-08T03:30:08.3712340+00:00"
+    },
+    {
+      "label": "recheck-inventory",
+      "executable": "npm.cmd",
+      "args": [
+        "run",
+        "inventory"
+      ],
+      "exitCode": 0,
+      "log": "evidence/recheck-inventory.log",
+      "startedAtUTC": "2026-12-08T03:30:57.8413577+00:00",
+      "finishedAtUTC": "2026-12-08T03:30:59.1628693+00:00"
+    }
+  ],
+  "latest": {
+    "offline-audit": [
+      {
+        "id": "M0-TOOLCHAIN-01",
+        "status": "PASS"
+      },
+      {
+        "id": "M0-SCHEMA-01",
+        "status": "PASS"
+      }
+    ],
+    "integration-results": [
+      {
+        "id": "M0-DO-01 separate-reference-schemas",
+        "status": "PASS"
+      },
+      {
+        "id": "M0-DO-02 atomic-concurrency-rollback",
+        "status": "PASS"
+      },
+      {
+        "id": "M0-DO-03 fts-and-forced-indexed-fallback",
+        "status": "PASS"
+      },
+      {
+        "id": "M0-DO-04 real-local-alarm",
+        "status": "PASS"
+      },
+      {
+        "id": "M0-WS-01 hibernation-api-attachment-auto-response-reconnect",
+        "status": "PASS"
+      },
+      {
+        "id": "M0-SEC-01 local-origin-and-diagnostic-guards",
+        "status": "PASS"
+      },
+      {
+        "id": "M0-DO-05 process-restart-persists-sql-and-migration",
+        "status": "PASS"
+      }
+    ],
+    "hibernation-results": [
+      {
+        "id": "M0-WS-02",
+        "status": "PASS"
+      }
+    ],
+    "browser-results": [
+      {
+        "id": "M0-UI-01",
+        "status": "PASS"
+      },
+      {
+        "id": "M0-UI-02",
+        "status": "PASS"
+      },
+      {
+        "id": "M0-UI-03",
+        "status": "PASS"
+      },
+      {
+        "id": "M0-UI-04",
+        "status": "PASS"
+      },
+      {
+        "id": "M0-SEC-02",
+        "status": "PASS"
+      }
+    ],
+    "electron-results": [
+      {
+        "id": "M0-ELECTRON-01",
+        "status": "BLOCKED"
+      }
+    ],
+    "security-results": {
+      "status": "PASS"
+    }
+  },
+  "problems": [],
+  "providersRetested": false,
+  "hardwareRetested": false,
+  "productionDeployed": false
+}

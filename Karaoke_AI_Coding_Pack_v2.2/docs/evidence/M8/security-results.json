@@ -1,0 +1,12 @@
+{
+  "atUTC": "2026-12-08T20:51:20.954Z",
+  "status": "PASS",
+  "scope": "M8 repository text, archived baseline text, production Worker/client bundles, Tizen manifest privilege/CSP and TV storage source; excludes local secrets, dependencies, binary storage and isolated M0 tree",
+  "scannedFiles": 760,
+  "findings": [],
+  "productionFixtureImports": 0,
+  "policyT33": "source scan only, no platform or legal approval claimed",
+  "nativeTvSecurityRuntime": "BLOCKED",
+  "nativeElectronSecurityRuntime": "NOT TESTED",
+  "acceptanceT34": "PARTIAL only"
+}

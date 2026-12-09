@@ -1,0 +1,27 @@
+{
+  "atUTC": "2026-12-08T19:04:05.750Z",
+  "command": "npm audit --omit=dev --json",
+  "exitCode": 0,
+  "audit": {
+    "auditReportVersion": 2,
+    "vulnerabilities": {},
+    "metadata": {
+      "vulnerabilities": {
+        "info": 0,
+        "low": 0,
+        "moderate": 0,
+        "high": 0,
+        "critical": 0,
+        "total": 0
+      },
+      "dependencies": {
+        "prod": 56,
+        "dev": 529,
+        "optional": 109,
+        "peer": 13,
+        "peerOptional": 0,
+        "total": 584
+      }
+    }
+  }
+}

@@ -1,0 +1,65 @@
+Generated output directory: C:\Users\nguye\OneDrive\Desktop\karaok prj\Karaoke_AI_Coding_Pack_v2.2\dist
+vite v8.4.1 building client environment for production...
+transforming...
+✓ 129 modules transformed.
+rendering chunks...
+computing gzip size...
+apps/web/dist/index.html                   0.71 kB │ gzip:   0.41 kB
+apps/web/dist/assets/index-jaYnlnNd.css    4.69 kB │ gzip:   1.64 kB
+apps/web/dist/assets/index-CkkJaB7b.js   360.37 kB │ gzip: 109.20 kB
+
+✓ built in 320ms
+vite v8.4.1 building client environment for production...
+transforming...
+✓ 163 modules transformed.
+rendering chunks...
+computing gzip size...
+apps/tv/dist/index.html                   0.74 kB │ gzip:   0.41 kB
+apps/tv/dist/assets/index-Cyxjo_iL.css    6.34 kB │ gzip:   1.98 kB
+apps/tv/dist/assets/index-sEy8eh1Q.js   414.30 kB │ gzip: 125.94 kB
+
+✓ built in 289ms
+vite v8.4.1 building client environment for production...
+transforming...
+✓ 164 modules transformed.
+rendering chunks...
+computing gzip size...
+apps/desktop/dist/index.html                   0.77 kB │ gzip:   0.44 kB
+apps/desktop/dist/assets/index-CXeRnNOY.css    8.60 kB │ gzip:   2.34 kB
+apps/desktop/dist/assets/index-BY08dS68.js   415.28 kB │ gzip: 126.28 kB
+
+✓ built in 296ms
+Client/Worker bundles built; TV host UI implemented, Desktop host bundled locally; Web Controller implemented. Native/cloud/media acceptance NOT TESTED.
+
+ ⛅️ wrangler 4.171.1
+────────────────────
+Your Worker has access to the following bindings:
+Binding                               Resource                  Mode
+env.DIRECTORY (DirectoryDO)           Durable Object            local
+env.ROOM (RoomDO)                     Durable Object            local
+env.SEARCH_QUOTA (SearchQuotaDO)      Durable Object            local
+env.ASSETS                            Assets                    local
+env.ENVIRONMENT ("development")       Environment Variable      local
+
+Wrangler detected this dev session is running in an AI agent.
+The Local Explorer API is available at http://127.0.0.1:8877/cdn-cgi/local/explorer/api
+Useful routes:
+  GET http://127.0.0.1:8877/cdn-cgi/local/explorer/api/local/workers - local Workers and bindings
+  POST http://127.0.0.1:8877/cdn-cgi/local/explorer/api/local/scheduled?worker=<name> - invoke a Worker's scheduled handler; cron is required (see the OpenAPI schema for the full request)
+  GET http://127.0.0.1:8877/cdn-cgi/local/explorer/api/storage/kv/namespaces - KV namespaces
+  GET http://127.0.0.1:8877/cdn-cgi/local/explorer/api/d1/database - D1 databases
+  GET http://127.0.0.1:8877/cdn-cgi/local/explorer/api/r2/buckets - R2 buckets
+  GET http://127.0.0.1:8877/cdn-cgi/local/explorer/api/workers/durable_objects/namespaces - Durable Object namespaces
+  GET http://127.0.0.1:8877/cdn-cgi/local/explorer/api/workflows - Workflows
+  POST http://127.0.0.1:8877/cdn-cgi/local/explorer/api/local/observability/query - run a read-only SQL query (SELECT/WITH only) over captured request traces and console logs. Tables: spans, logs (read attributes via json(attributes)). Example:
+    curl -X POST http://127.0.0.1:8877/cdn-cgi/local/explorer/api/local/observability/query -H 'Content-Type: application/json' -d '{"sql":"SELECT service, name, outcome, duration_ms FROM spans WHERE parent_id IS NULL LIMIT 20"}'
+  POST http://127.0.0.1:8877/cdn-cgi/local/explorer/api/local/observability/clear - clear all captured traces and logs
+If the routes above don't cover what you need, fetch the full OpenAPI schema (large - use only as a last resort):
+  GET http://127.0.0.1:8877/cdn-cgi/local/explorer/api - OpenAPI schema
+⎔ Starting local server...
+[wrangler:info] Ready on http://127.0.0.1:8877
+[wrangler:info] GET /api/v1/health 200 OK (2018ms)
+[wrangler:info] GET /api/v1/health 200 OK (1089ms)
+[wrangler:info] GET /api/v1/health 200 OK (85ms)
+[wrangler:info] GET /api/v1/health 200 OK (14ms)
+[wrangler:info] GET / 200 OK (43ms)

@@ -1,0 +1,711 @@
+{
+  "atUTC": "2026-12-08T20:51:24.621Z",
+  "scope": "Full T01-T36 requirement assessment; PASS rows are explicitly local fixture evidence, never G4 approval",
+  "tests": [
+    {
+      "id": "T01",
+      "status": "PASS",
+      "scope": "Explicit Home; no automatic create/search.",
+      "evidence": [
+        {
+          "path": "docs/evidence/M8/room-integration-results.json",
+          "testIds": [
+            "M2-T01 home/active lookup does not create a room"
+          ]
+        },
+        {
+          "path": "docs/evidence/M8/tv-e2e-results.json",
+          "testIds": [
+            "M5-E01"
+          ]
+        },
+        {
+          "path": "docs/evidence/M8/desktop-e2e-results.json",
+          "testIds": [
+            "M6-E01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T02",
+      "status": "PASS",
+      "scope": "Saga/idempotency/leading zero local DO.",
+      "evidence": [
+        {
+          "path": "docs/evidence/M8/room-integration-results.json",
+          "testIds": [
+            "M2-T02 leading zero, concurrent retries, collision and one-room-per-host",
+            "M2-T02-SAGA crash after Room init reconciles on retry"
+          ]
+        },
+        {
+          "path": "docs/evidence/M8/room-integration-results.json",
+          "testIds": [
+            "M2-SAGA-TERMINAL compensation before init cannot create orphan room"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T03",
+      "status": "PASS",
+      "scope": "Six actual local browser/HTTPS joins, exactly five slots.",
+      "evidence": [
+        {
+          "path": "docs/evidence/M8/web-e2e-results.json",
+          "testIds": [
+            "M7-E03"
+          ]
+        },
+        {
+          "path": "docs/evidence/M8/web-integration-results.json",
+          "testIds": [
+            "M7-I05"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T04",
+      "status": "PASS",
+      "scope": "QR/cookie/refresh/tabs/receipt recovery local; physical camera pending.",
+      "evidence": [
+        {
+          "path": "docs/evidence/M8/room-integration-results.json",
+          "testIds": [
+            "M2-T04 manual/real QR decode, cookie reuse and lost-response retry"
+          ]
+        },
+        {
+          "path": "docs/evidence/M8/web-e2e-results.json",
+          "testIds": [
+            "M7-E02"
+          ]
+        },
+        {
+          "path": "docs/evidence/M8/web-e2e-results.json",
+          "testIds": [
+            "M7-E10"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T05",
+      "status": "PASS",
+      "scope": "Fake-clock active315min/same QR/no guest idle; not actual video315min.",
+      "evidence": [
+        {
+          "path": "docs/evidence/M8/room-integration-results.json",
+          "testIds": [
+            "M2-T05 >4h activity keeps same QR/code; guests have no idle TTL"
+          ]
+        },
+        {
+          "path": "docs/evidence/M8/web-integration-results.json",
+          "testIds": [
+            "M7-I06"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T06",
+      "status": "PASS",
+      "scope": "Exact idle boundary and delayed alarm local.",
+      "evidence": [
+        {
+          "path": "docs/evidence/M8/room-integration-results.json",
+          "testIds": [
+            "M2-T06 59:59 vs 60:00 with delayed alarm and read-time expiry"
+          ]
+        },
+        {
+          "path": "docs/evidence/M8/web-e2e-results.json",
+          "testIds": [
+            "M7-E10"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T07",
+      "status": "BLOCKED",
+      "scope": "Actual progressing playback >60min unavailable; fake progress is partial evidence.",
+      "evidence": [
+        {
+          "path": "docs/evidence/M8/playback-integration-results.json",
+          "testIds": [
+            "M4-T07 actual HTTP host progress fixtures keep room >60min; duplicate and implausible progress do not",
+            "M4-T07-HEARTBEAT same position/WS ping/blocked do not extend idle"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T08",
+      "status": "PASS",
+      "scope": "Close/new/replay/WS invalidation local.",
+      "evidence": [
+        {
+          "path": "docs/evidence/M8/room-integration-results.json",
+          "testIds": [
+            "M2-T08 close/new removes secrets/queue/tickets, rejects old QR and WS"
+          ]
+        },
+        {
+          "path": "docs/evidence/M8/playback-integration-results.json",
+          "testIds": [
+            "M4-T25 close while sockets and metadata request open cannot resurrect room"
+          ]
+        },
+        {
+          "path": "docs/evidence/M8/web-e2e-results.json",
+          "testIds": [
+            "M7-E08"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T09",
+      "status": "PASS",
+      "scope": "Revoke locks admissions, terminal/no automatic join.",
+      "evidence": [
+        {
+          "path": "docs/evidence/M8/room-integration-results.json",
+          "testIds": [
+            "M2-T09 revoke locks admissions, invalidates WS and preserves immutable QR"
+          ]
+        },
+        {
+          "path": "docs/evidence/M8/web-integration-results.json",
+          "testIds": [
+            "M7-I04"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T10",
+      "status": "PASS",
+      "scope": "Server role/cross-room isolation.",
+      "evidence": [
+        {
+          "path": "docs/evidence/M8/room-integration-results.json",
+          "testIds": [
+            "M2-T10 host-only admin/report, cross-room and unauthenticated commands"
+          ]
+        },
+        {
+          "path": "docs/evidence/M8/web-e2e-results.json",
+          "testIds": [
+            "M7-E09"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T11",
+      "status": "PASS",
+      "scope": "Catalog/IME/bounds/no upstream while typing local.",
+      "evidence": [
+        {
+          "path": "docs/evidence/M8/search-integration-results.json",
+          "testIds": [
+            "M3-T11 catalog empty default, accents/artist/fuzzy suggestions bounded and zero upstream",
+            "M3-T11-FALLBACK persisted prefix/token/gram path after eviction"
+          ]
+        },
+        {
+          "path": "docs/evidence/M8/web-e2e-results.json",
+          "testIds": [
+            "M7-E04"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T12",
+      "status": "BLOCKED",
+      "scope": "Validation PASS; actual approved corpus/coverage missing.",
+      "evidence": [
+        {
+          "path": "docs/evidence/M8/search-integration-results.json",
+          "testIds": [
+            "M3-T12 validation rejects missing provenance/duplicate, atomic version invalidation and sample quarantine"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T13",
+      "status": "PASS",
+      "scope": "Five concurrent normal calls ->1 fixture search,50->10 render.",
+      "evidence": [
+        {
+          "path": "docs/evidence/M8/search-integration-results.json",
+          "testIds": [
+            "M3-T13 five identical concurrent queries use one search and preserve 50 originals/order"
+          ]
+        },
+        {
+          "path": "docs/evidence/M8/web-e2e-results.json",
+          "testIds": [
+            "M7-E04"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T14",
+      "status": "PASS",
+      "scope": "Filters/paging use loaded results, no upstream.",
+      "evidence": [
+        {
+          "path": "docs/evidence/M8/search-integration-results.json",
+          "testIds": [
+            "M3-T14 accent query keys differ, explicit next page/variant only, no arbitrary cursor or pasted URL"
+          ]
+        },
+        {
+          "path": "docs/evidence/M8/web-e2e-results.json",
+          "testIds": [
+            "M7-E04"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T15",
+      "status": "PASS",
+      "scope": "Day19 restart/cache hardTTL fake clock.",
+      "evidence": [
+        {
+          "path": "docs/evidence/M8/search-integration-results.json",
+          "testIds": [
+            "M3-T15 day19 cache survives eviction/restart without TTL sliding"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T16",
+      "status": "PASS",
+      "scope": "20-day/L1 boundaries, metadata cannot extend membership.",
+      "evidence": [
+        {
+          "path": "docs/evidence/M8/search-integration-results.json",
+          "testIds": [
+            "M3-T16 metadata refresh never extends membership; exact20d query expires",
+            "M3-T16-L1 fixed15m memory expiry, no extension from intervening reads"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T17",
+      "status": "BLOCKED",
+      "scope": "Playlist implementation local PASS; real owner playlist selection/coverage missing.",
+      "evidence": [
+        {
+          "path": "docs/evidence/M8/search-integration-results.json",
+          "testIds": [
+            "M3-T17 selected playlists only, on-demand5page cap and local filtering use ordinary bucket"
+          ]
+        },
+        {
+          "path": "docs/evidence/M8/search-integration-results.json",
+          "testIds": [
+            "M3-PLAYLIST-TTL exact20d, ordinary quotaExceeded and removal cleanup"
+          ]
+        },
+        {
+          "path": "docs/evidence/M8/web-e2e-results.json",
+          "testIds": [
+            "M7-E04"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T18",
+      "status": "PASS",
+      "scope": "100/101/resetPT/DST/80-90-100 fixture evidence.",
+      "evidence": [
+        {
+          "path": "docs/evidence/M8/search-integration-results.json",
+          "testIds": [
+            "M3-T18 100 misses then101st blocked; cache/suggest/playlist remain available",
+            "M3-T18-UPSTREAM quotaExceeded blocks until next PT midnight and cache survives"
+          ]
+        },
+        {
+          "path": "docs/evidence/M8/search-integration-results.json",
+          "testIds": [
+            "M3-THRESHOLDS modes80/90/100 require explicit confirmation for new upstream"
+          ]
+        },
+        {
+          "path": "docs/evidence/M8/web-e2e-results.json",
+          "testIds": [
+            "M7-E04"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T19",
+      "status": "PASS",
+      "scope": "Failed attempts charged, rate/lease/no blind retry.",
+      "evidence": [
+        {
+          "path": "docs/evidence/M8/search-integration-results.json",
+          "testIds": [
+            "M3-T19 failed HTTP/schema/network-like/timeout attempts counted, no negative caching or implicit retries"
+          ]
+        },
+        {
+          "path": "docs/evidence/M8/search-integration-results.json",
+          "testIds": [
+            "M3-LEASE restart uncertainty waits, expiry reserves a new charged attempt"
+          ]
+        },
+        {
+          "path": "docs/evidence/M8/search-integration-results.json",
+          "testIds": [
+            "M3-RATE suggestions refill4perSecond/burst8, search6actor/20room bounds"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T20",
+      "status": "PASS",
+      "scope": "All guest song commands and snapshots actual local HTTP/WS.",
+      "evidence": [
+        {
+          "path": "docs/evidence/M8/playback-integration-results.json",
+          "testIds": [
+            "M4-T20 first add, duplicate video items and Web remove/reorder/priority converge on all sockets",
+            "M4-T20-VERSION stale remove/move includes fresh safe snapshot and never removes current",
+            "M4-T20-LIMIT 100 waiting plus current; concurrent final-slot adds atomic"
+          ]
+        },
+        {
+          "path": "docs/evidence/M8/web-e2e-results.json",
+          "testIds": [
+            "M7-E05"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T21",
+      "status": "PASS",
+      "scope": "Skip+ENDED/stale confirmation advances once.",
+      "evidence": [
+        {
+          "path": "docs/evidence/M8/playback-integration-results.json",
+          "testIds": [
+            "M4-T21 simultaneous skip and ENDED advance once; stale and duplicate report cannot skip next",
+            "M4-T21-DUPLICATE repeated skip ACK and concurrent reorder expectedVersion"
+          ]
+        },
+        {
+          "path": "docs/evidence/M8/web-e2e-results.json",
+          "testIds": [
+            "M7-E06"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T22",
+      "status": "PASS",
+      "scope": "ACK versus observed/generation, fixture host witness.",
+      "evidence": [
+        {
+          "path": "docs/evidence/M8/playback-integration-results.json",
+          "testIds": [
+            "M4-T22 desired pause/resume separate observed, old instruction and generation rejected"
+          ]
+        },
+        {
+          "path": "docs/evidence/M8/web-e2e-results.json",
+          "testIds": [
+            "M7-E05"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T23",
+      "status": "BLOCKED",
+      "scope": "100/101/150/153/blocked/network no drain fixture; actual native policy/playback pending.",
+      "evidence": [
+        {
+          "path": "docs/evidence/M8/playback-integration-results.json",
+          "testIds": [
+            "M4-T23 definite100/101/150 only two auto advances; third stops and invalidates metadata",
+            "M4-T23 transient5/153/network/autoplay never advance; invalid report mapping rejected"
+          ]
+        },
+        {
+          "path": "docs/evidence/M8/playback-e2e-results.json",
+          "testIds": [
+            "M4-E03 error153 and network failure preserve current/queue; explicit retry only"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T24",
+      "status": "PASS",
+      "scope": "120s host grace, actual local reconnect, no replay.",
+      "evidence": [
+        {
+          "path": "docs/evidence/M8/room-integration-results.json",
+          "testIds": [
+            "M2-T24 host grace boundary blocks join/mutation, retains queue and resumes"
+          ]
+        },
+        {
+          "path": "docs/evidence/M8/playback-integration-results.json",
+          "testIds": [
+            "M4-T24 hibernation ping and offline grace preserve queue; reconnect takes fresh snapshot"
+          ]
+        },
+        {
+          "path": "docs/evidence/M8/web-e2e-results.json",
+          "testIds": [
+            "M7-E07"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T25",
+      "status": "PASS",
+      "scope": "Real local certificate-verified WSS/Origin/replay/revoke, public not tested.",
+      "evidence": [
+        {
+          "path": "docs/evidence/M8/room-integration-results.json",
+          "testIds": [
+            "M2-T25 one-use ticket replay, expiry, Origin and WS mutation rejected"
+          ]
+        },
+        {
+          "path": "docs/evidence/M8/web-integration-results.json",
+          "testIds": [
+            "M7-I03"
+          ]
+        },
+        {
+          "path": "docs/evidence/M8/web-integration-results.json",
+          "testIds": [
+            "M7-I04"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T26",
+      "status": "BLOCKED",
+      "scope": "TV browser remote/focus/IME layout only; actual remote/engine pending.",
+      "evidence": [
+        {
+          "path": "docs/evidence/M8/tv-e2e-results.json",
+          "testIds": [
+            "M5-E01",
+            "M5-E02",
+            "M5-E03",
+            "M5-E04",
+            "M5-E05",
+            "M5-E06",
+            "M5-E07"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T27",
+      "status": "BLOCKED",
+      "scope": "No signed WGT/SDK/TV/video/audio/native identity proof.",
+      "evidence": []
+    },
+    {
+      "id": "T28",
+      "status": "BLOCKED",
+      "scope": "No actual TV installed or laptop-off cloud test.",
+      "evidence": []
+    },
+    {
+      "id": "T29",
+      "status": "BLOCKED",
+      "scope": "No Electron binary/EXE/clean no-Node install/uninstall/video proof.",
+      "evidence": [
+        {
+          "path": "docs/evidence/M8/desktop-package-tests.json",
+          "testIds": [
+            "M6-P01",
+            "M6-P02",
+            "M6-P03",
+            "M6-P04",
+            "M6-P05"
+          ]
+        },
+        {
+          "path": "docs/evidence/M8/desktop-e2e-results.json",
+          "testIds": [
+            "M6-E01",
+            "M6-E02",
+            "M6-E03",
+            "M6-E04",
+            "M6-E05",
+            "M6-E06"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T30",
+      "status": "BLOCKED",
+      "scope": "Local room/cache/quota isolation PASS, actual TV+EXE simultaneous unavailable.",
+      "evidence": [
+        {
+          "path": "docs/evidence/M8/desktop-integration-results.json",
+          "testIds": [
+            "M6-I01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T31",
+      "status": "BLOCKED",
+      "scope": "Chrome390/768/1440/key/touch local PASS; public endpoint/physical QR acceptance missing.",
+      "evidence": [
+        {
+          "path": "docs/evidence/M8/web-e2e-results.json",
+          "testIds": [
+            "M7-E01",
+            "M7-E02",
+            "M7-E03",
+            "M7-E04",
+            "M7-E05",
+            "M7-E06",
+            "M7-E07",
+            "M7-E08",
+            "M7-E09",
+            "M7-E10"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T32",
+      "status": "PASS",
+      "scope": "Quota/full/locked/terminal/offline/error/help local fixture states.",
+      "evidence": [
+        {
+          "path": "docs/evidence/M8/web-e2e-results.json",
+          "testIds": [
+            "M7-E04"
+          ]
+        },
+        {
+          "path": "docs/evidence/M8/web-e2e-results.json",
+          "testIds": [
+            "M7-E07"
+          ]
+        },
+        {
+          "path": "docs/evidence/M8/web-e2e-results.json",
+          "testIds": [
+            "M7-E08"
+          ]
+        },
+        {
+          "path": "docs/evidence/M8/web-e2e-results.json",
+          "testIds": [
+            "M7-E10"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T33",
+      "status": "BLOCKED",
+      "scope": "Source policy scan PASS; native identity/player policy proof missing.",
+      "evidence": [
+        {
+          "path": "docs/evidence/M8/playback-e2e-results.json",
+          "testIds": [
+            "M4-E01 official adapter creation, autoplay blocked and actual browser OK gesture"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T34",
+      "status": "BLOCKED",
+      "scope": "Local auth/CSRF/secret/source checks; remaining dev advisories/native/cloud runtime validation pending.",
+      "evidence": [
+        {
+          "path": "docs/evidence/M8/web-e2e-results.json",
+          "testIds": [
+            "M7-E09"
+          ]
+        },
+        {
+          "path": "docs/evidence/M8/web-integration-results.json",
+          "testIds": [
+            "M7-I03"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T35",
+      "status": "BLOCKED",
+      "scope": "Measured local cache/storage/cleanup only; actual Free account/billing/production benchmark absent.",
+      "evidence": [
+        {
+          "path": "docs/evidence/M8/release-checks.json",
+          "testIds": [
+            "M8-B01",
+            "M8-B02"
+          ]
+        },
+        {
+          "path": "docs/evidence/M8/search-integration-results.json",
+          "testIds": [
+            "M3-T35 cache caps/usage accounting/cleanup use real SQLite DO and bounded memory",
+            "M3-T35-METRICS measured local cache hit ratio and readonly status disclose no queries/keys"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T36",
+      "status": "BLOCKED",
+      "scope": "Browser recovery only; actual TV reboot/update and EXE restart/update missing.",
+      "evidence": [
+        {
+          "path": "docs/evidence/M8/desktop-e2e-results.json",
+          "testIds": [
+            "M6-E02"
+          ]
+        },
+        {
+          "path": "docs/evidence/M8/tv-e2e-results.json",
+          "testIds": [
+            "M5-E01"
+          ]
+        }
+      ]
+    }
+  ]
+}

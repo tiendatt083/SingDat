@@ -1,0 +1,49 @@
+{
+  "atUTC": "2026-12-08T02:58:27.279Z",
+  "environment": "local Wrangler/workerd, synthetic compatibility fixtures only",
+  "results": [
+    {
+      "id": "M0-DO-01 separate-reference-schemas",
+      "status": "FAIL",
+      "error": "GET /probe/directory/state: HTTP 500 Internal Server Error"
+    },
+    {
+      "id": "M0-DO-02 atomic-concurrency-rollback",
+      "status": "FAIL",
+      "error": "GET /probe/room/state: HTTP 500 Internal Server Error"
+    },
+    {
+      "id": "M0-DO-03 fts-and-forced-indexed-fallback",
+      "status": "FAIL",
+      "error": "POST /probe/search/fts: HTTP 500 Internal Server Error"
+    },
+    {
+      "id": "M0-DO-04 real-local-alarm",
+      "status": "FAIL",
+      "error": "GET /probe/room/state: HTTP 500 Internal Server Error"
+    },
+    {
+      "id": "M0-WS-01 hibernation-api-attachment-auto-response-reconnect",
+      "status": "FAIL",
+      "error": "GET /probe/room/state: HTTP 500 Internal Server Error"
+    },
+    {
+      "id": "M0-SEC-01 local-origin-and-diagnostic-guards",
+      "status": "PASS",
+      "observed": {
+        "denied": [
+          403,
+          403,
+          403,
+          403
+        ],
+        "productionAuthTested": false
+      }
+    },
+    {
+      "id": "M0-DO-05 process-restart-persists-sql-and-migration",
+      "status": "FAIL",
+      "error": "The expression evaluated to a falsy value:\n\n  assert.ok(counterBeforeRestart !== undefined)\n"
+    }
+  ]
+}

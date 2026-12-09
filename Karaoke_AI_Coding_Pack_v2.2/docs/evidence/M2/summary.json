@@ -1,0 +1,50 @@
+{
+  "atUTC": "2026-12-08T05:40:11.454Z",
+  "clientDate": "2026-12-08",
+  "clientTimezone": "Asia/Saigon",
+  "milestone": "M2 only, M3 NOT STARTED",
+  "gateM2": "PARTIAL product acceptance; local backend/auth checks PASS, T07 actual player/UI still pending",
+  "gateG0": "BLOCKED physical/native/provider/cloud",
+  "gateG1": "PARTIAL remote CI NOT RUN",
+  "gateG2": "PARTIAL search/queue/player milestones not implemented",
+  "gitSHA": null,
+  "changedSourceFiles": 40,
+  "sourceHashCount": 147,
+  "buildArtifactHashCount": 16,
+  "referenceSpecificationsUnchanged": true,
+  "unit": {
+    "passed": 21,
+    "failed": 0
+  },
+  "integration": {
+    "passed": 39,
+    "roomAuthority": 28,
+    "schemaAndUpgradeRegression": 11,
+    "failed": 0,
+    "runtime": "local SQLite-backed Durable Objects in workerd",
+    "clock": "explicit test-only fixture",
+    "actualVideoPlaybackVerified": false
+  },
+  "browser": {
+    "passed": 4,
+    "scope": "M1 shell regression with real health2.2.0-m2, no native UI proof"
+  },
+  "secretScan": "PASS",
+  "localDev": "PASS",
+  "localPort8877Free": true,
+  "localDocumentationLinksVerified": 89,
+  "completedCommandRecords": 28,
+  "ownerCli": "help PASS, HTTP-origin guard exit2 expected; actual cloud CLI NOT RUN",
+  "deployment": "NOT PERFORMED",
+  "pushUpgradeOrDeviceRegistration": "NOT PERFORMED",
+  "evidence": {
+    "commands": "docs/evidence/M2/commands.jsonl",
+    "room": "docs/evidence/M2/room-integration-results.json",
+    "schema": "docs/evidence/M2/scaffold-regression-results.json",
+    "unit": "docs/evidence/M2/unit-results.json",
+    "browser": "docs/evidence/M2/e2e-results.json",
+    "inventory": "docs/evidence/M2/inventory.json",
+    "changed": "docs/evidence/M2/changed-files.json"
+  },
+  "nextPrompt": "prompts/03_M3_SMART_SEARCH.md only on separate owner request"
+}

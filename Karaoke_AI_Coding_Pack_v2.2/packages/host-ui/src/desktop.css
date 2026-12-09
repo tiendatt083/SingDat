@@ -1,0 +1,18 @@
+.desktop-app { padding:24px 32px;font-size:18px; }
+.desktop-app h1 { font-size:32px; }.desktop-app h2{font-size:24px}.desktop-app small{font-size:15px}
+.desktop-app nav button,.desktop-app .tv-queue-row .tv-actions button{font-size:16px;min-height:40px}
+.desktop-app button,.desktop-app input{font-size:18px;min-height:44px}
+.desktop-app .tv-code{font-size:48px}.desktop-app .tv-search{grid-template-columns:145px minmax(0,1fr) auto}
+.desktop-app .tv-results{grid-template-columns:repeat(4,minmax(0,1fr))}.desktop-app .tv-video strong{font-size:18px;height:48px}.desktop-app .tv-video small{font-size:14px}.desktop-app .tv-video img{height:85px!important}
+.desktop-app .tv-modal h1{font-size:28px}.desktop-app .tv-suggestions{max-height:210px}.desktop-app .tv-messages{max-height:120px}
+.desktop-app.tv-playing .host-playback{display:grid;grid-template-columns:minmax(0,3fr) minmax(260px,1fr);grid-template-areas:'strip strip' 'video controls';grid-gap:20px;padding:0;font-size:18px}
+.desktop-app.tv-playing .playback-strip{grid-area:strip;font-size:20px}.desktop-app.tv-playing .playback-viewport{grid-area:video;width:100%;align-self:start}
+.desktop-app.tv-playing .playback-controls{grid-area:controls;margin:0;padding:14px;background:#17223b;border:1px solid #405473;border-radius:12px}
+.desktop-app.tv-playing .playback-controls p{display:block;font-size:16px;margin-bottom:10px}.desktop-app.tv-playing .playback-controls button{display:block;width:100%;font-size:18px;margin-bottom:10px}
+.desktop-app .tv-player-nav button{font-size:18px}
+.desktop-app[data-screen="search"] .tv-columns{grid-template-columns:1fr}
+html[data-native-fullscreen="true"] .desktop-app.tv-playing .host-playback{display:block}
+html[data-native-fullscreen="true"] .desktop-app.tv-playing .playback-viewport{width:calc((100vh - 300px)*16/9);max-width:100%}
+html[data-native-fullscreen="true"] .desktop-app.tv-playing .playback-controls{background:none;border:0;padding:0;display:flex;flex-wrap:wrap}
+html[data-native-fullscreen="true"] .desktop-app.tv-playing .playback-controls button{display:inline-block;width:auto;margin-right:12px}
+@media(max-width:1100px){.desktop-app .tv-results{grid-template-columns:repeat(3,minmax(0,1fr))}.desktop-app .tv-queue-layout{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}}

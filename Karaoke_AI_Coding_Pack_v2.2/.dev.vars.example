@@ -1,0 +1,7 @@
+# Chỉ ví dụ. Copy sang .dev.vars cục bộ; không commit giá trị thật.
+# /health hoạt động không cần key. Enrollment/auth cần secrets; search cần key thật.
+# Giá trị thật chỉ ở local secret store hoặc Wrangler secrets theo environment đã được owner cho phép.
+YOUTUBE_API_KEY=""
+HOST_OPERATOR_SECRET=""
+QR_ENCRYPTION_KEY=""
+RATE_KEY_SECRET=""

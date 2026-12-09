@@ -1,0 +1,279 @@
+{
+  "atUTC": "2026-12-08T20:13:26.100Z",
+  "environment": "Windows/local workerd SQLite-backed DO; fake clock, explicit action/playback fixtures, no cloud or upstream",
+  "gitSHA": null,
+  "persistence": ".state/m2-integration-1796760793731",
+  "results": [
+    {
+      "id": "M2-T01 home/active lookup does not create a room",
+      "status": "PASS",
+      "observed": {
+        "active": null,
+        "roomCount": 0,
+        "upstreamCalls": 0
+      }
+    },
+    {
+      "id": "M2-ENROLL one-use, platform, expiry and operator access",
+      "status": "PASS",
+      "observed": {
+        "concurrentConsumeStatuses": [
+          200,
+          401
+        ],
+        "expiredAt10Minutes": true,
+        "platformBound": true,
+        "noPublicHostMint": true
+      }
+    },
+    {
+      "id": "M2-T02 leading zero, concurrent retries, collision and one-room-per-host",
+      "status": "PASS",
+      "observed": {
+        "retryCount": 5,
+        "uniqueRoomCount": 1,
+        "leadingZeroPreserved": true,
+        "collisionRetried": true,
+        "independentHostRoom": true
+      }
+    },
+    {
+      "id": "M2-T02-SAGA crash after Room init reconciles on retry",
+      "status": "PASS",
+      "observed": {
+        "injectedFailureBoundary": "after durable Room init/before Directory active",
+        "sameReservationAfterEviction": true
+      }
+    },
+    {
+      "id": "M2-T03 six concurrent joins reserve exactly five slots",
+      "status": "PASS",
+      "observed": {
+        "successes": 5,
+        "roomFull": 1,
+        "validStoredSessions": 5
+      }
+    },
+    {
+      "id": "M2-T04 manual/real QR decode, cookie reuse and lost-response retry",
+      "status": "PASS",
+      "observed": {
+        "realQrLibraries": "qrcode + jsqr, generated/decoded in memory; secret not written",
+        "decodedUrlMatches": true,
+        "cookieFlags": true,
+        "reusedSlot": true,
+        "idempotentLostResponse": true
+      }
+    },
+    {
+      "id": "M2-CSRF cross-origin, missing custom header, media type and body cap",
+      "status": "PASS",
+      "observed": {
+        "foreignOriginDenied": true,
+        "customHeaderRequired": true,
+        "jsonRequired": true,
+        "maxBodyBytes": 8192
+      }
+    },
+    {
+      "id": "M2-T10 host-only admin/report, cross-room and unauthenticated commands",
+      "status": "PASS",
+      "observed": {
+        "hostOnlyDenied": true,
+        "crossRoomDenied": true,
+        "unauthenticatedCommandsDenied": true,
+        "authorizedStalePlayback409": true
+      }
+    },
+    {
+      "id": "M2-T09 revoke locks admissions, invalidates WS and preserves immutable QR",
+      "status": "PASS",
+      "observed": {
+        "revokedSocketClosed": true,
+        "admissionLocked": true,
+        "oldSessionNotReused": true,
+        "explicitUnlockAllowsNewSession": true,
+        "qrStable": true
+      }
+    },
+    {
+      "id": "M2-LEAVE self leave frees slot without changing other guests",
+      "status": "PASS",
+      "observed": {
+        "validSessionsAfterLeave": 1,
+        "cookieCleared": true,
+        "otherGuestUnaffected": true
+      }
+    },
+    {
+      "id": "M2-T24 host grace boundary blocks join/mutation, retains queue and resumes",
+      "status": "PASS",
+      "observed": {
+        "onlineAt119999": true,
+        "offlineAt120000": true,
+        "webMutationDenied": true,
+        "queueRetained": true,
+        "resumeDoesNotExtendIdle": true
+      }
+    },
+    {
+      "id": "M2-T25 one-use ticket replay, expiry, Origin and WS mutation rejected",
+      "status": "PASS",
+      "observed": {
+        "ticketReplay401": true,
+        "expiryAt30Seconds": true,
+        "foreignOrigin403": true,
+        "wsMutationRejected": true
+      }
+    },
+    {
+      "id": "M2-T05 >4h activity keeps same QR/code; guests have no idle TTL",
+      "status": "PASS",
+      "observed": {
+        "elapsedHours": 5,
+        "sameQr": true,
+        "sameCode": true,
+        "guestSlotStillValid": true,
+        "activitySource": "test-only accepted-business-action witness; real search/queue belongs to M3/M4"
+      }
+    },
+    {
+      "id": "M2-T06 59:59 vs 60:00 with delayed alarm and read-time expiry",
+      "status": "PASS",
+      "observed": {
+        "activeAt3599000": true,
+        "closedAt3600000": true,
+        "alarmDeliveryRequired": false,
+        "sensitiveRowsDeleted": true
+      }
+    },
+    {
+      "id": "M2-T07 activity witness rejects stale/paused/hidden/implausible reports",
+      "status": "PASS",
+      "observed": {
+        "rejectedStaleOrNoProgress": 6,
+        "validWitnessExtendsIdle": true,
+        "scope": "lifecycle primitive + synthetic playback row; actual official player T07 remains NOT TESTED"
+      }
+    },
+    {
+      "id": "M2-T08 close/new removes secrets/queue/tickets, rejects old QR and WS",
+      "status": "PASS",
+      "observed": {
+        "oldQrRejected": true,
+        "oldSocketClosed": true,
+        "newRoomIndependent": true,
+        "nonEmptyQueueAndPlayerDeleted": true,
+        "noSensitiveOldRows": true
+      }
+    },
+    {
+      "id": "M2-HOST-REVOKE credential revoke closes authority and rejects subsequent use",
+      "status": "PASS",
+      "observed": {
+        "oldBearer401": true,
+        "guestRoomClosed": true,
+        "newCreateDenied": true
+      }
+    },
+    {
+      "id": "M2-RATE public invalid join rate cap and typed Retry-After",
+      "status": "PASS",
+      "observed": {
+        "invalidAttempts": 10,
+        "nextStatus": 429,
+        "retryAfterPresent": true,
+        "noRawIpStored": true
+      }
+    },
+    {
+      "id": "M2-RESTART persistent session/QR and same WS across hibernation",
+      "status": "PASS",
+      "observed": {
+        "sameSocketAfterForcedHibernate": true,
+        "sessionAfterRuntimeRestart": true,
+        "stableEncryptedQr": true,
+        "deadlineStillEnforced": true
+      }
+    },
+    {
+      "id": "M2-CLEANUP stale index/tombstone deletion never resurrects Room",
+      "status": "PASS",
+      "observed": {
+        "directoryReleased": true,
+        "tombstoneRemovedAt7Days": true,
+        "terminalMarkerPreventsReinit": true
+      }
+    },
+    {
+      "id": "M2-IDEMPOTENCY admin/close/leave retries and changed-payload rejection",
+      "status": "PASS",
+      "observed": {
+        "sameAckVersions": true,
+        "changedPayload409": true,
+        "leaveRetry": true,
+        "closeRetryAfterDeletion": true
+      }
+    },
+    {
+      "id": "M2-JOIN-RETRY concurrent same request reserves one encrypted receipt/session",
+      "status": "PASS",
+      "observed": {
+        "concurrentRetries": 5,
+        "validSlots": 1,
+        "noPlaintextQrOrBearerInSql": true
+      }
+    },
+    {
+      "id": "M2-WS-GENERATION simultaneous ticket consume and stale host takeover",
+      "status": "PASS",
+      "observed": {
+        "oneConcurrentUpgrade": true,
+        "replay401": true,
+        "staleGeneration409": true
+      }
+    },
+    {
+      "id": "M2-HEARTBEAT snapshot/pings never extend idle or accept expired room",
+      "status": "PASS",
+      "observed": {
+        "pingAndReadDoNotExtend": true,
+        "expiredSocketClosed": true
+      }
+    },
+    {
+      "id": "M2-ALARM actual local alarm delivery closes without client access",
+      "status": "PASS",
+      "observed": {
+        "alarmDeliveredByLocalWorkerd": true,
+        "noReadEndpointTriggeredExpiry": true,
+        "fakeClock": true
+      }
+    },
+    {
+      "id": "M2-REVOKEALL frees every guest and preserves host-only controls",
+      "status": "PASS",
+      "observed": {
+        "remainingGuests": 0,
+        "allCookiesInvalidated": true,
+        "admissionsLocked": true
+      }
+    },
+    {
+      "id": "M2-OUTBOUND no provider request from room/auth/lifecycle operations",
+      "status": "PASS",
+      "observed": {
+        "observedExternalFetches": 0,
+        "externalNetworkDeniedByTestBinding": true
+      }
+    },
+    {
+      "id": "M2-SAGA-TERMINAL compensation before init cannot create orphan room",
+      "status": "PASS",
+      "observed": {
+        "closeBeforeInitTerminal": true,
+        "noOrphanCredentialsOrRoom": true
+      }
+    }
+  ]
+}

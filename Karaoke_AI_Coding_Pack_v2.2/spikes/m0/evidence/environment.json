@@ -1,0 +1,78 @@
+﻿{
+    "atUTC":  "2026-12-08T03:28:29.5782347+00:00",
+    "clientTimezone":  "Asia/Saigon",
+    "os":  {
+               "Caption":  "Microsoft Windows 11 Home Single Language",
+               "Version":  "10.0.26300",
+               "OSArchitecture":  "64-bit"
+           },
+    "cpu":  {
+                "Name":  "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+                "AddressWidth":  64
+            },
+    "node":  "v24.18.0",
+    "npm":  "11.16.0",
+    "tools":  [
+                  {
+                      "Name":  "node.exe",
+                      "Source":  "C:\\nvm4w\\nodejs\\node.exe"
+                  },
+                  {
+                      "Name":  "npm.ps1",
+                      "Source":  "C:\\nvm4w\\nodejs\\npm.ps1"
+                  },
+                  {
+                      "Name":  "git.exe",
+                      "Source":  "C:\\Program Files\\Git\\cmd\\git.exe"
+                  },
+                  {
+                      "Name":  "python.exe",
+                      "Source":  "C:\\Users\\nguye\\AppData\\Local\\Programs\\Python\\Python313\\python.exe"
+                  },
+                  {
+                      "Name":  "java.exe",
+                      "Source":  "C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.19.10-hotspot\\bin\\java.exe"
+                  }
+              ],
+    "sdkCandidates":  [
+                          {
+                              "exists":  false,
+                              "path":  "C:\\tizen-studio"
+                          },
+                          {
+                              "exists":  false,
+                              "path":  "C:\\Users\\nguye\\tizen-studio"
+                          },
+                          {
+                              "exists":  false,
+                              "path":  "C:\\tizen-sdk"
+                          },
+                          {
+                              "exists":  false,
+                              "path":  "C:\\Users\\nguye\\tizen-sdk"
+                          }
+                      ],
+    "cloudConfigurationEnvironmentVariableNames":  [
+
+                                                   ],
+    "cloudConfigurationValuesRead":  false,
+    "wranglerDefaultConfigPresent":  {
+                                         "userConfig":  false,
+                                         "appDataConfig":  false
+                                     },
+    "gitDirectoryPresent":  false,
+    "gitSHA":  null,
+    "gitReason":  "Spec pack has no Git repository; use inventory SHA256 manifest",
+    "tv":  {
+               "firmwareObserved":  null,
+               "actualRuntimeVerified":  false,
+               "expectedChromium":  69,
+               "tizenCliDetectedOnPATH":  false,
+               "expectedTizen":  "5.5",
+               "expectedModelYear":  2020,
+               "firmwareOwnerReported":  "T-NKLUABC-2743.0, A2811712/011300, BT-S",
+               "model":  "UA55TU8100KXXV",
+               "sdbDetectedOnPATH":  false,
+               "sdkSelection":  "Studio 6.1 Windows x64 / TV Extension 10.0.0 / Certificate Extension \u003e=2.0.73"
+           }
+}

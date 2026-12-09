@@ -1,0 +1,324 @@
+{
+  "atUTC": "2026-12-08T06:44:27.309Z",
+  "comparison": "SHA256 against preserved M2 inventory, no Git commit available",
+  "changes": [
+    {
+      "path": "./.github/workflows/ci.yml",
+      "change": "modified",
+      "beforeSHA256": "9fd986cde07766f96ec56a7b5ab1d2e8a7b32bff9970e603457b31e126fb5cea",
+      "afterSHA256": "83f4433100947d44d0de3d263d8d21e05fdf423dfa343c18746cba0943a476a8",
+      "reason": "Collect isolated M3 evidence in CI; remote workflow not run."
+    },
+    {
+      "path": "./apps/worker/migrations/manifest.json",
+      "change": "modified",
+      "beforeSHA256": "37a3f97cd8e471a47a99a76105a9a4608e366b3f774a4aa655fa802bbac727e4",
+      "afterSHA256": "5ed1bb34aebcb5396161b4db5a2a1d3955eafdf5bbfc6e88fe55b2ef6d2c7087",
+      "reason": "Register additive Search v3 checksum."
+    },
+    {
+      "path": "./apps/worker/migrations/search/0003_search_service.sql",
+      "change": "created",
+      "beforeSHA256": null,
+      "afterSHA256": "20f173405f021f97679a15739361cacbb5376d8ee8a03b0b23a6662c5a1374f3",
+      "reason": "Search catalog, cache refs/usage, quota, lease receipts and cleanup schema."
+    },
+    {
+      "path": "./apps/worker/package.json",
+      "change": "modified",
+      "beforeSHA256": "fb75001a57035f005c92cca38f3f520b0d96390279465c650a4d1fd7515c513e",
+      "afterSHA256": "0b4fe8ebcf23f3e6969ef66c818336363dfa7a2c82740f316887575410565b7f",
+      "reason": "Pin Fuse.js 7.5.0 for bounded catalog ranking."
+    },
+    {
+      "path": "./apps/worker/src/authority/room.ts",
+      "change": "modified",
+      "beforeSHA256": "e67e0504d3bc97450ee116dd9c33688b74f5171cc106ad6c6857df6639af30bc",
+      "afterSHA256": "39f579c60f920dcd710b553a79bfe53751c7106a2b22dc7d2dd0f12bd5e27cd2",
+      "reason": "Authenticate search handoff and recheck lifecycle after await; activity once."
+    },
+    {
+      "path": "./apps/worker/src/authority/search.ts",
+      "change": "created",
+      "beforeSHA256": null,
+      "afterSHA256": "56e3b217c632cb362480bf75c6c562139d8e275ec90f00c84caeba15de6b3b72",
+      "reason": "Implement SearchQuotaDO authority and operator endpoints."
+    },
+    {
+      "path": "./apps/worker/src/durable-objects.ts",
+      "change": "modified",
+      "beforeSHA256": "6a1ee435da7ef917040a9575b76e83ca3e1af256cfd68d2130cf952706d9a083",
+      "afterSHA256": "cff1c25386b2260a35560076d794df817c1d620a65358cbde3be38dd702b662d",
+      "reason": "Export real SearchQuotaDO instead of schema-only authority."
+    },
+    {
+      "path": "./apps/worker/src/index.ts",
+      "change": "modified",
+      "beforeSHA256": "fa4096581e7b381e036cff080d6f5ed5af6dda07e4c8ad94d6133811dc1f01d5",
+      "afterSHA256": "b392e43418add8a5e8d7cb31656e488055ef3221c04f423ab01b00283316ac3f",
+      "reason": "Wire authenticated search and operator routes, preserving idempotency header."
+    },
+    {
+      "path": "./apps/worker/src/providers/types.ts",
+      "change": "modified",
+      "beforeSHA256": "2d0493e6ee4911ab469ef4c6a64141e1dde98a5663eea91f0b9a7b1b7d90c6d3",
+      "afterSHA256": "9a0cb5647c549d958f846b527744ae715abd2632f661a8030bb396f0787d39da",
+      "reason": "Typed search, metadata and selected playlist provider interface."
+    },
+    {
+      "path": "./apps/worker/src/providers/youtube.ts",
+      "change": "created",
+      "beforeSHA256": null,
+      "afterSHA256": "44506fd217956cb7c338e09fcc213978625791419b2ea9c6b9080bb5d3f63889",
+      "reason": "Official fixed HTTPS adapter with bounded parser and sanitized errors."
+    },
+    {
+      "path": "./apps/worker/src/search/cache.ts",
+      "change": "created",
+      "beforeSHA256": null,
+      "afterSHA256": "ff0b3ef8f2c913c34263564066244c01cddad89c4f7921df36cc0c45f73bf7b5",
+      "reason": "Persistent TTL/cache membership/ref invalidation, caps, cleanup and L1."
+    },
+    {
+      "path": "./apps/worker/src/search/catalog.ts",
+      "change": "created",
+      "beforeSHA256": null,
+      "afterSHA256": "d2159d884237422a335407e7774a5fc975a26c1b607108a4d340892761a698d3",
+      "reason": "Atomic provenance catalog import and bounded FTS/fuzzy suggestions."
+    },
+    {
+      "path": "./apps/worker/src/search/lru.ts",
+      "change": "created",
+      "beforeSHA256": null,
+      "afterSHA256": "ccdf9727ed1482fecee9508828907aec38ddbcce925a2b924f6487eff226685b",
+      "reason": "Byte-bounded non-sliding expiring LRU."
+    },
+    {
+      "path": "./apps/worker/src/search/quota.ts",
+      "change": "created",
+      "beforeSHA256": null,
+      "afterSHA256": "06864491a7b47a0690c096a91d06918bdf22b0746bf474a94f9c900acfc271d0",
+      "reason": "PT daily separate quota buckets and atomic reservation helpers."
+    },
+    {
+      "path": "./apps/worker/src/security/rate.ts",
+      "change": "modified",
+      "beforeSHA256": "ca53fb4c146eb3f6b225d0ed5aab7ac1026aff49bfa37ce9f4b81e133e951039",
+      "afterSHA256": "eddfc36a71c160c3f630542690e198c4bff7e156224fa5bd95b1aaf12327c9b5",
+      "reason": "Support Search authority rate bucket table."
+    },
+    {
+      "path": "./apps/worker/src/service.ts",
+      "change": "modified",
+      "beforeSHA256": "b5e4d48538922c49713a592ba842a081972b84169ddd6731250173ddbd0b246a",
+      "afterSHA256": "8ebc395da82929f515b7c06418c6e143a56d13df1cbe2aea53781557fb8ec86e",
+      "reason": "Private singleton search authority and safe public error message forwarding."
+    },
+    {
+      "path": "./apps/worker/src/storage/migrations.ts",
+      "change": "modified",
+      "beforeSHA256": "3526935f8c6972cff3a8a469c87873ad3d01db760e8aac5d20f7cb569bc28cd7",
+      "afterSHA256": "e5352ee089cf219cd74b73d0005252862329c44b11c52eee5fdf5a35a0aa2652",
+      "reason": "Bundle Search v3 SQL migration."
+    },
+    {
+      "path": "./docs/09_TRACEABILITY.md",
+      "change": "modified",
+      "beforeSHA256": "c791f945c6a1c70ae5856790cea0a88675994ca5faa6c1cbec5e326f4c8050ff",
+      "afterSHA256": "216f08ef6bd5dc6b78691746460fb9433a8ef3b382211bdba65b4bbb43ee84c8",
+      "reason": "Append actual M3 FR/module/API/evidence mappings and limits."
+    },
+    {
+      "path": "./docs/ADR-0004-M3-SEARCH.md",
+      "change": "created",
+      "beforeSHA256": null,
+      "afterSHA256": "cad2aa394434a9f5c8da2d9499eeb6e0cce4cb1fa50d55e96e07accec6ef24fc",
+      "reason": "Record search/cache/quota choices, official sources and limits."
+    },
+    {
+      "path": "./docs/IMPLEMENTATION_STATUS.md",
+      "change": "modified",
+      "beforeSHA256": "766d2f648ae09d51e20f37af1738923263883af97c1b6a73bc4e4d4eb339a6bd",
+      "afterSHA256": "21130542283f729ccd2709498fd03711647653618784dfa5b69e61339e595d7a",
+      "reason": "Record M3 backend completion, evidence and partial acceptance blockers."
+    },
+    {
+      "path": "./docs/M3_REPORT.md",
+      "change": "created",
+      "beforeSHA256": null,
+      "afterSHA256": "bc8abd04a6f007eda7786f3a3affe761bb61bfd247482f246a68ea57f59c7d2c",
+      "reason": "Mandatory milestone report, changes, commands, test IDs, screenshots and blockers."
+    },
+    {
+      "path": "./docs/M3_SETUP.md",
+      "change": "created",
+      "beforeSHA256": null,
+      "afterSHA256": "9c793091e2348b8bffee2f543ee99dcf2c925bb06b479dbf245c0d5597f7f4d6",
+      "reason": "Reproduction and owner import/config/recovery runbook."
+    },
+    {
+      "path": "./package-lock.json",
+      "change": "modified",
+      "beforeSHA256": "ad91914cc83460bd04e0d21d7630b25b23fdeb87d439a153e050fb420c60402e",
+      "afterSHA256": "3c6e3ef4d2042937bb4ab982aa5e88f52226c77cf9892a4d4069f15594b70eb0",
+      "reason": "Reproducible M3 package metadata and Fuse.js pinned resolution."
+    },
+    {
+      "path": "./package.json",
+      "change": "modified",
+      "beforeSHA256": "c1764487f36d78cf3bf0b4c163ba2d58bf77866c9e15d0f08a58db5015037710",
+      "afterSHA256": "ec8b08d88efb9144ea5b1878daaa6badeeb17e5a4fc6b72249c6bb888900890f",
+      "reason": "Mark backend milestone version 2.2.0-m3."
+    },
+    {
+      "path": "./packages/contracts/src/index.ts",
+      "change": "modified",
+      "beforeSHA256": "1a7b659d7e9e763adf7dd8d923221de5fc812f48436245061bc71381099c2a64",
+      "afterSHA256": "6cb234b8386418b170f3fbb7be0c29da7b001ac43aa918a6ed4d98274ae9b3a5",
+      "reason": "Runtime validation for confirmation, partial/ordinary quota and owner playlists."
+    },
+    {
+      "path": "./packages/core/src/catalog.ts",
+      "change": "created",
+      "beforeSHA256": null,
+      "afterSHA256": "c457897284e042a621de639f73cbd76ea444547ff2924dd2b6ca2a68fd171d37",
+      "reason": "CSV parsing/validation, provenance and bounded catalog token helpers."
+    },
+    {
+      "path": "./packages/core/src/index.ts",
+      "change": "modified",
+      "beforeSHA256": "fa1d245a4b08bf896ae055a8d538f90f1d682141158d24e805437160d83c0796",
+      "afterSHA256": "62d6f489c3bfe688c6e90266faf67ff973d009a8beec1bb58794134de171375e",
+      "reason": "Export search/catalog helpers and M3 health version."
+    },
+    {
+      "path": "./packages/core/src/search.ts",
+      "change": "created",
+      "beforeSHA256": null,
+      "afterSHA256": "1af9ca26e23ba64fe833701c9d8fffd93bfd5d2d6ca6de5591aeff0bd1be526a",
+      "reason": "Canonical query, accent fold and local filter/page helpers."
+    },
+    {
+      "path": "./README.md",
+      "change": "modified",
+      "beforeSHA256": "b1176efd64c8b1bdf0373162075534106aa38d838b56722bb321966664620b33",
+      "afterSHA256": "90328b434e5031b8a668e5b7adbaff92c49583881a518e1bfadb726eb4e481ab",
+      "reason": "Describe implemented M3 backend and remaining shell/data/provider limits."
+    },
+    {
+      "path": "./scripts/dev-smoke.mjs",
+      "change": "modified",
+      "beforeSHA256": "4d3b8c30a81b5d660e2e248f6e7d44125038c282883e45c947bbb25d44a6a7c7",
+      "afterSHA256": "75b9b3369ae3b74e5b8838112611ad32fc7a5f61ab7191e2333a725fdf583956",
+      "reason": "Record actual M3 dev health/assets smoke evidence."
+    },
+    {
+      "path": "./scripts/e2e.mjs",
+      "change": "modified",
+      "beforeSHA256": "2e87b9e2bbf7cb9f487f358409eddfda2770a0f467036fb5659738543439cea1",
+      "afterSHA256": "ba41187de648aefd03da1f2003192dbd5a7c08e917d1fa442b92e21820145bf1",
+      "reason": "Record built M3 shell regressions/screenshots; retain explicit scaffold scope."
+    },
+    {
+      "path": "./scripts/integration.mjs",
+      "change": "modified",
+      "beforeSHA256": "44b555d67469098b776f586f215e237441c8f5f02cbb70cbc8eb18ec62d54172",
+      "afterSHA256": "749f5b7652b1c4742a4e45b985e8b111799f66b941f784899ba5c0f1225d2b86",
+      "reason": "Run schema, room and search DO suites."
+    },
+    {
+      "path": "./scripts/inventory.mjs",
+      "change": "modified",
+      "beforeSHA256": "f3bf0ebb48096c1cecf85b744a7978cef8ca1419d1089ac87c40f74286697e27",
+      "afterSHA256": "7f5f616ac8491b403e800bef57442bc9e90cdf6d472aaf7b6797cdcfda00fe02",
+      "reason": "Capture M3 source/build hashes and actual Fuse.js version."
+    },
+    {
+      "path": "./scripts/local-worker.mjs",
+      "change": "modified",
+      "beforeSHA256": "9700069782307a85bd4793df9d795d7d1fb21ef14852408636157f912f47a2e2",
+      "afterSHA256": "1f955e3d8806d5ddab3183493884692bf3e5aee1a05273049f9ab79e4e5ed30b",
+      "reason": "Recognize M3 health version for local runner readiness."
+    },
+    {
+      "path": "./scripts/record.ps1",
+      "change": "modified",
+      "beforeSHA256": "0233b203b9715840b3d931030e09325f34808648a227efc3560983b983d1de01",
+      "afterSHA256": "443a240f810570db1571f2ae11aeae59c4075a70c66cc55f5a48e3ddae320348",
+      "reason": "Record commands and exit codes in M3 evidence without changing M2 logs."
+    },
+    {
+      "path": "./scripts/room-integration.mjs",
+      "change": "modified",
+      "beforeSHA256": "afae8d5e8936b2de38ca9a3d50be9f0bd86e346965a7e5092451e59036af2b9a",
+      "afterSHA256": "43f24fbe2aabfb1fcea5ba52b0cee52b90c0db0cbdd9a1e2328c971d3504878c",
+      "reason": "Preserve M2 regression evidence separately in M3."
+    },
+    {
+      "path": "./scripts/scaffold-integration.mjs",
+      "change": "modified",
+      "beforeSHA256": "0c369197063d047a306e5210f906b800634d3ff4d98953c61b50932958769035",
+      "afterSHA256": "b7d084c818b4f07a93da1ac7ad92d050d95852203669b6cb8cba0e6c77cf4600",
+      "reason": "Add Search v2-to-v3 upgrade and backfill assertions."
+    },
+    {
+      "path": "./scripts/search-admin.mjs",
+      "change": "created",
+      "beforeSHA256": null,
+      "afterSHA256": "c148e66db3ba3ff793dbda32f332b899adb7db652bc23752964b58e9564dd6b6",
+      "reason": "Offline CSV validation and explicitly approved operator import/config CLI."
+    },
+    {
+      "path": "./scripts/search-integration.mjs",
+      "change": "created",
+      "beforeSHA256": null,
+      "afterSHA256": "a97b05cea22f5128ef26d84d53fe8445fff4758746161a791312f6461ec57086",
+      "reason": "26 Search DO scenarios with explicit fixture call counts and clock/restart evidence."
+    },
+    {
+      "path": "./scripts/security.mjs",
+      "change": "modified",
+      "beforeSHA256": "47c2d1280ed2657ab51292cc997260fb4de1a2d7034df7dac2858e5837bf7bbc",
+      "afterSHA256": "12cbe2da9ff004ce011fcd67c12f8be265c11cd42a2dcfb6730e95c9cc883115",
+      "reason": "Scan M3 and assert production excludes search fixtures and native SQLite drivers."
+    },
+    {
+      "path": "./tests/fixtures/youtube.ts",
+      "change": "modified",
+      "beforeSHA256": "e0d63c51cd766541cf47131e673857963ba96f23399612a2f1443003bf41a809",
+      "afterSHA256": "1f230fcd4a8a6cd8db9769203b2b5b6370d798e8cdddfc0064c956b5a9ec6f70",
+      "reason": "Adapt explicit M1 test provider to typed extended interface."
+    },
+    {
+      "path": "./tests/integration/m3-worker.ts",
+      "change": "created",
+      "beforeSHA256": null,
+      "afterSHA256": "12df26b9a2003db8e19c3b526721a80591025f7f682715f90767de830c14380e",
+      "reason": "Isolated test subclasses/fetcher with fake clock and lower caps; no production import."
+    },
+    {
+      "path": "./tests/integration/worker.ts",
+      "change": "modified",
+      "beforeSHA256": "eed19f965b0ccd83a4f7ddaab7a41be52c5807d5d066f74200e716ebbbf22f93",
+      "afterSHA256": "b8a22d74078c95aee622052f8f6bc6400f39ee1aaab00412948b98bee8203ddb",
+      "reason": "Provide explicit pre-v3 cached records for migration tests."
+    },
+    {
+      "path": "./tests/unit/search.test.ts",
+      "change": "created",
+      "beforeSHA256": null,
+      "afterSHA256": "6a4bb750112a185f659e603d6a64d89a55c2edd708b8587742a5abc0780f7415",
+      "reason": "Seven normalization/cache/CSV/PT/provider contract unit cases."
+    },
+    {
+      "path": "./vitest.config.ts",
+      "change": "modified",
+      "beforeSHA256": "5ea22c06788e14c9a1815376d0c4becb188b6ea1e7e2dc735f07a406b7ce83c4",
+      "afterSHA256": "a318e5545eb693c0b72f1c0c8a5bbbf04527f581aedcfe657f505704e417f1f8",
+      "reason": "Keep current milestone unit evidence in M3."
+    }
+  ],
+  "removed": [],
+  "protectedSourceFilesVerified": 53,
+  "evidence": "docs/evidence/M3/** generated separately; prior milestone evidence not regenerated"
+}

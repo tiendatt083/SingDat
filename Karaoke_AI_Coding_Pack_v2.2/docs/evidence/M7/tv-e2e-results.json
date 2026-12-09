@@ -1,0 +1,102 @@
+{
+  "atUTC": "2026-12-08T20:14:19.236Z",
+  "scope": "Actual built TV UI + local SQLite DO business routes. HTTPS and WS browser interception, synthetic catalog/metadata/player only; NOT Tizen engine/hardware/media/TLS proof.",
+  "browserVersion": "158.0.8127.108",
+  "results": [
+    {
+      "id": "M5-E01",
+      "status": "PASS",
+      "observed": {
+        "noAutomaticRoomOrSearch": true,
+        "legacyPolyfillsExercised": [
+          "globalThis",
+          "Object.fromEntries",
+          "Promise.allSettled"
+        ],
+        "realQrDecodedAndJoined": true,
+        "leadingZero": true,
+        "credentialRecoveredAfterReload": true,
+        "roomCreated": true
+      }
+    },
+    {
+      "id": "M5-E02",
+      "status": "PASS",
+      "observed": {
+        "typingUpstreamSearches": 0,
+        "imeNoPrematureRequest": true,
+        "staleSuggestionsDiscarded": true,
+        "suggestionsMax8": true,
+        "rendered10of50": true,
+        "filterAndPaginationUpstreamCalls": 0,
+        "modalTrapCancelAndFocusRestore": true
+      }
+    },
+    {
+      "id": "M5-E03",
+      "status": "PASS",
+      "observed": {
+        "roomAuthority": "actual local SQLite RoomDO and ticket-auth WS bridged by test runner",
+        "roomIdPresent": true,
+        "oneIframeAcrossNavigation": true,
+        "trustedKeyboardGesture": true,
+        "queueAddMovePriorityPlayNowConfirmRemove": true,
+        "hiddenPauses": true,
+        "controlsOutsideIframeAndFit7201080": true,
+        "actualYouTubePlayback": false
+      }
+    },
+    {
+      "id": "M5-E04",
+      "status": "PASS",
+      "observed": {
+        "deviceListFromDo": true,
+        "revokeLocksAdmissions": true,
+        "unlockWarningAndCancel": true,
+        "quotaHelpPrivacy": true,
+        "closeWithSocketOpenClearsUi": true,
+        "noAutoJoin": true,
+        "roomIdPresent": true
+      }
+    },
+    {
+      "id": "M5-E05",
+      "status": "PASS",
+      "observed": {
+        "playlistOnDemandNoSearch": true,
+        "offlineVisibleErrorAndRetry": true,
+        "actualProvider": false
+      }
+    },
+    {
+      "id": "M5-E06",
+      "status": "PASS",
+      "observed": {
+        "directionalKeysAndEnter": true,
+        "backReturnsScreen": true,
+        "imeDoneDoesNotNavigateAway": true,
+        "virtualKeyboard": true,
+        "closeThenNewRoomUsesFreshQr": true,
+        "lateOldRoomErrorIgnored": true
+      }
+    },
+    {
+      "id": "M5-E07",
+      "status": "PASS",
+      "observed": {
+        "error153VisibleAndQueuePreserved": true,
+        "offlineDisablesCommands": true,
+        "ticketReconnectSnapshotResync": true,
+        "noQueuedMutationReplay": true,
+        "actualNetworkWss": false
+      }
+    }
+  ],
+  "fixtureUpstreamCounts": {
+    "search": 2,
+    "videos": 5,
+    "playlistItems": 1,
+    "unexpected": 0
+  },
+  "actualUpstreamCalls": 0
+}
