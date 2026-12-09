@@ -1,0 +1,32 @@
+{
+  "atUTC": "2026-12-08T03:05:13.972Z",
+  "scope": "Public endpoints only; HEAD only, no account credentials or API search quota",
+  "results": [
+    {
+      "name": "npm-registry",
+      "host": "registry.npmjs.org",
+      "status": 200,
+      "tlsVerification": "default enabled"
+    },
+    {
+      "name": "electron-official-github",
+      "host": "github.com",
+      "status": "BLOCKED",
+      "cause": "ECONNRESET",
+      "tlsVerification": "default enabled"
+    },
+    {
+      "name": "youtube-iframe-api",
+      "host": "www.youtube.com",
+      "status": "BLOCKED",
+      "cause": "ECONNRESET",
+      "tlsVerification": "default enabled"
+    },
+    {
+      "name": "tizen-official-installer",
+      "host": "download.tizen.org",
+      "status": 200,
+      "tlsVerification": "default enabled"
+    }
+  ]
+}

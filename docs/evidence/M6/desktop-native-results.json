@@ -1,0 +1,8 @@
+{
+  "atUTC": "2026-12-08T19:01:35.594Z",
+  "scope": "Actual Electron development runtime only; not clean installation without Node, not native playback",
+  "status": "BLOCKED",
+  "actualInstaller": false,
+  "actualPlayback": false,
+  "reason": "MISSING_OFFICIAL_ELECTRON_BINARY; no native screenshot or runtime PASS"
+}

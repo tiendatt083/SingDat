@@ -1,0 +1,366 @@
+{
+  "atUTC": "2026-12-08T08:15:41.928Z",
+  "comparison": "SHA256 against preserved M3 inventory; source pack has no Git commit",
+  "changes": [
+    {
+      "path": "./.github/workflows/ci.yml",
+      "change": "modified",
+      "beforeSHA256": "83f4433100947d44d0de3d263d8d21e05fdf423dfa343c18746cba0943a476a8",
+      "afterSHA256": "b59f8e7755db3924e9598a0730cabd021da5c0dee1a9111d87f2af9b5c04cd71",
+      "reason": "Collect M4 validation evidence; root runners now include playback suites. Remote CI not run."
+    },
+    {
+      "path": "./apps/worker/migrations/manifest.json",
+      "change": "modified",
+      "beforeSHA256": "5ed1bb34aebcb5396161b4db5a2a1d3955eafdf5bbfc6e88fe55b2ef6d2c7087",
+      "afterSHA256": "52571a3dff89cd83f1a210e3d64c3853971590ce1e87946a4db7d65defa1cad8",
+      "reason": "Register checksum of additive Room v4 queue/player migration."
+    },
+    {
+      "path": "./apps/worker/migrations/room/0004_queue_player.sql",
+      "change": "created",
+      "beforeSHA256": null,
+      "afterSHA256": "5456e14ee2bdfe0ce9e9fee98c3e35b31564003b7faf08dc8fa2a3c5da412807",
+      "reason": "Queue metadata status, playback runtime and bounded command/report dedupe tables/indexes."
+    },
+    {
+      "path": "./apps/worker/src/authority/room.ts",
+      "change": "modified",
+      "beforeSHA256": "39f579c60f920dcd710b553a79bfe53751c7106a2b22dc7d2dd0f12bd5e27cd2",
+      "afterSHA256": "cb8a74eb31d341d322746000825a1eaebbb8d2efc23766855f8e900a25838979",
+      "reason": "Authoritative HTTP commands, atomic advance/reorder, actual host report validation, progress/error/TTL/idempotency/rechecks."
+    },
+    {
+      "path": "./apps/worker/src/authority/search.ts",
+      "change": "modified",
+      "beforeSHA256": "56e3b217c632cb362480bf75c6c562139d8e275ec90f00c84caeba15de6b3b72",
+      "afterSHA256": "7ca6b52cdba6125c75fc29cd50e30bb08794792d55b1bda472215ee18b2fb43a",
+      "reason": "Private official metadata verification and definitive video invalidation before queue advance."
+    },
+    {
+      "path": "./apps/worker/src/http.ts",
+      "change": "modified",
+      "beforeSHA256": "94e0b96e8cc2f051a223961024f54ba202c5032a0ea1a3d518cfa9e779875e3c",
+      "afterSHA256": "d9847046c910056d0dfaaba7ee5ac59709bb393fa9c94f8675d646b3f843db89",
+      "reason": "Validate optional safe conflict snapshot in the error envelope."
+    },
+    {
+      "path": "./apps/worker/src/index.ts",
+      "change": "modified",
+      "beforeSHA256": "b392e43418add8a5e8d7cb31656e488055ef3221c04f423ab01b00283316ac3f",
+      "afterSHA256": "0c9ea4b24bedaec1d97a31284d0dcd7c5d6da87485b79c343b64b59e8f9b64e2",
+      "reason": "Command header UUID consistency and explicit host-only player CSP/connect policy."
+    },
+    {
+      "path": "./apps/worker/src/service.ts",
+      "change": "modified",
+      "beforeSHA256": "8ebc395da82929f515b7c06418c6e143a56d13df1cbe2aea53781557fb8ec86e",
+      "afterSHA256": "03d5f6c7f3f6c8f4bce7cd045dc5ed10dbae3f052caa5dcdf7dbaa1d3026ae00",
+      "reason": "Forward safe error snapshots and Vietnamese queue/player diagnostics."
+    },
+    {
+      "path": "./apps/worker/src/storage/migrations.ts",
+      "change": "modified",
+      "beforeSHA256": "e5352ee089cf219cd74b73d0005252862329c44b11c52eee5fdf5a35a0aa2652",
+      "afterSHA256": "3f7e2b6a2309d1647f559469fdfc1ea9e0a46f88239b3a99a7e6673ec2b4354e",
+      "reason": "Bundle Room v4 SQL without changing prior migrations."
+    },
+    {
+      "path": "./docs/09_TRACEABILITY.md",
+      "change": "modified",
+      "beforeSHA256": "216f08ef6bd5dc6b78691746460fb9433a8ef3b382211bdba65b4bbb43ee84c8",
+      "afterSHA256": "0a51ba7df5e91c67e71785ebfa818c1c0850c78df31f99fa68a9fa9e0ceaec01",
+      "reason": "Append actual M4 FR/module/API/test evidence with scope limits."
+    },
+    {
+      "path": "./docs/ADR-0005-M4-PLAYBACK.md",
+      "change": "created",
+      "beforeSHA256": null,
+      "afterSHA256": "ac2f469e3566a3e2e1b66dc0b3f876fb3c64ac0cb3240f6f53ea8f511af9fe39",
+      "reason": "Record authority, receipts, progress, transport, player policy and native limits."
+    },
+    {
+      "path": "./docs/IMPLEMENTATION_STATUS.md",
+      "change": "modified",
+      "beforeSHA256": "21130542283f729ccd2709498fd03711647653618784dfa5b69e61339e595d7a",
+      "afterSHA256": "340ddf2e5c8964126c4fed031b176b3cbcfc4aa1bb4577be14f0abbe4a117660",
+      "reason": "Record M4 completion/local results and remaining partial native/provider/cloud gates."
+    },
+    {
+      "path": "./docs/M4_REPORT.md",
+      "change": "created",
+      "beforeSHA256": null,
+      "afterSHA256": "af23a7e0ec2b7765b1145265fa4c65717ea2c25b654d887fb64397d4e4a3cd25",
+      "reason": "Mandatory milestone report with changes, commands/exits, failures, test IDs, screenshots and blockers."
+    },
+    {
+      "path": "./docs/M4_SETUP.md",
+      "change": "created",
+      "beforeSHA256": null,
+      "afterSHA256": "cb7693c50dfe7badb012ba98c5d1b74aa9fc72742bee0160f3205aea77b238f8",
+      "reason": "Local reproduction and HTTP/client/native integration instructions, no credentials."
+    },
+    {
+      "path": "./package-lock.json",
+      "change": "modified",
+      "beforeSHA256": "3c6e3ef4d2042937bb4ab982aa5e88f52226c77cf9892a4d4069f15594b70eb0",
+      "afterSHA256": "d84547eb2eb879bd6e04796bc2d143fd2fcd9a5d6d581649e4ad71c710d43e67",
+      "reason": "Pin root M4 metadata and existing workspace dependency edges; no external version changes."
+    },
+    {
+      "path": "./package.json",
+      "change": "modified",
+      "beforeSHA256": "ec8b08d88efb9144ea5b1878daaa6badeeb17e5a4fc6b72249c6bb888900890f",
+      "afterSHA256": "b657b1b0bfdfa7d84bb787237b3886cbf9c300702ee8b8cdf0c2b45461c3cc49",
+      "reason": "Mark backend milestone version 2.2.0-m4."
+    },
+    {
+      "path": "./packages/api-client/src/index.ts",
+      "change": "modified",
+      "beforeSHA256": "9c8616564210dd7b7d8187b222485341139f187decc843fa3300fce735dd7d6f",
+      "afterSHA256": "16c8ccabdc2b96e9001bd38d5b57fd1f662d8a5d590cefdd45aa973f77a46a2a",
+      "reason": "Export room/realtime transport and CSPRNG UUID helper; carry typed conflict snapshots."
+    },
+    {
+      "path": "./packages/api-client/src/realtime.ts",
+      "change": "created",
+      "beforeSHA256": null,
+      "afterSHA256": "cbf24e9e66ab871e93a5aff9439ebc5deb27f9aa5d1c73107812d77373b65ddc",
+      "reason": "Ticket/WS reconnect, heartbeat, timeout, merge/resync/terminal and no offline command replay."
+    },
+    {
+      "path": "./packages/api-client/src/room.ts",
+      "change": "created",
+      "beforeSHA256": null,
+      "afterSHA256": "4ab37f39ea162175f97647f709ca6cb14864f41d6d62c723da56e0f5d2395f74",
+      "reason": "Typed authenticated HTTP snapshot/ticket/command/report with bounded streaming response and timeout."
+    },
+    {
+      "path": "./packages/contracts/src/index.ts",
+      "change": "modified",
+      "beforeSHA256": "6cb234b8386418b170f3fbb7be0c29da7b001ac43aa918a6ed4d98274ae9b3a5",
+      "afterSHA256": "04f2f33cbc847733addf5e1e7782ea281d8c0033ec65e50922b6d59d20808207",
+      "reason": "Desired type, optional conflict snapshot and strict instruction/IFrame report error mapping."
+    },
+    {
+      "path": "./packages/core/src/index.ts",
+      "change": "modified",
+      "beforeSHA256": "62d6f489c3bfe688c6e90266faf67ff973d009a8beec1bb58794134de171375e",
+      "afterSHA256": "25528e94da604aa7ca1add8729b51e782bd7fc03c7a5238a860dc5a095916853",
+      "reason": "Export queue reducer/types and M4 build version."
+    },
+    {
+      "path": "./packages/core/src/queue.ts",
+      "change": "created",
+      "beforeSHA256": null,
+      "afterSHA256": "0cd2ab23cd9804792e5b19474af528935e9bed68499c2eec63ca870d248ff02d",
+      "reason": "Pure first/FIFO/reorder/remove/priority/playNow/skip/pause/resume queue transitions."
+    },
+    {
+      "path": "./packages/host-ui/package.json",
+      "change": "modified",
+      "beforeSHA256": "20d9af38e0d1505a4f4c24ed6c5fa0be0acaacaa83c1f9878cfac44d031efdb9",
+      "afterSHA256": "cb1b1ab15eccc2e78bb745a1cfc0a46f36f43e988513e39d915c988d4d138c17",
+      "reason": "Add host-only playback subpath and player workspace dependency."
+    },
+    {
+      "path": "./packages/host-ui/src/playback.css",
+      "change": "created",
+      "beforeSHA256": null,
+      "afterSHA256": "62ab8f383a38d851b3c78569abd1fe04e2ac937a14313f2a567ef9558e9d17df",
+      "reason": "Shared host ticker/player/controls layout with visible focus, no overlays."
+    },
+    {
+      "path": "./packages/host-ui/src/playback.tsx",
+      "change": "created",
+      "beforeSHA256": null,
+      "afterSHA256": "28a7e600db818abbb5f6aa1c07db7f242f040ea0653b162ab3f8211f35ef5631",
+      "reason": "Actual host playback controls/status/errors connected to official session and canonical commands."
+    },
+    {
+      "path": "./packages/player/package.json",
+      "change": "modified",
+      "beforeSHA256": "1a11926a5c9b5e006030d50f3448f08cef0eef67d6b161e9022006548706a926",
+      "afterSHA256": "f675ce26da2771633a70f3dfb9a2c8605c1d03b367f1b6b1a7a9a67a72bf7a6c",
+      "reason": "Declare api-client workspace integration dependency."
+    },
+    {
+      "path": "./packages/player/src/index.ts",
+      "change": "modified",
+      "beforeSHA256": "4075360f2d5a0ae9a6a18af92e181d13fa25d6e5219ad366bcb30aa4b400b5ef",
+      "afterSHA256": "b0fe2e52dda7519fe9010f6e87639de3e5c24a89d7ccb26bf42024d4ff79af73",
+      "reason": "Typed production adapter observations/control API and official/session exports, no fake adapter."
+    },
+    {
+      "path": "./packages/player/src/official.ts",
+      "change": "created",
+      "beforeSHA256": null,
+      "afterSHA256": "2767addac57e18b6e1e51766e0d664b4b853da6bf78fae911f4875d41b3a07f2",
+      "reason": "Single official IFrame, real-origin/referrer, bounded autoplay/gesture, visibility/network/error and actual observation adapter."
+    },
+    {
+      "path": "./packages/player/src/session.ts",
+      "change": "created",
+      "beforeSHA256": null,
+      "afterSHA256": "b8c7f15011c3e4c0cd74463e28e8b3da6eaafe118fb5fb080dbe02b565b53d0c",
+      "reason": "Reconcile authoritative snapshot and forward matching observations; coalesce without dropping recovered playing."
+    },
+    {
+      "path": "./README.md",
+      "change": "modified",
+      "beforeSHA256": "90328b434e5031b8a668e5b7adbaff92c49583881a518e1bfadb726eb4e481ab",
+      "afterSHA256": "10f5390977ce3759c4aee9b8d148decbf31a4634d95bcf3dc19abe73be2e8b0c",
+      "reason": "Describe M4 backend/shared surface and remaining launcher/provider/native/cloud scope."
+    },
+    {
+      "path": "./scripts/dev-smoke.mjs",
+      "change": "modified",
+      "beforeSHA256": "75b9b3369ae3b74e5b8838112611ad32fc7a5f61ab7191e2333a725fdf583956",
+      "afterSHA256": "2510ea582ccb2ee63d63bf8cb47aacdfb74c2f05ee5d2e04943097eeb1fd8991",
+      "reason": "Record current M4 actual dev health/assets and stop owned process."
+    },
+    {
+      "path": "./scripts/e2e.mjs",
+      "change": "modified",
+      "beforeSHA256": "ba41187de648aefd03da1f2003192dbd5a7c08e917d1fa442b92e21820145bf1",
+      "afterSHA256": "a0d328ba9369aff999c81328d1e668f0c8ec7675cfa21d2a7921a1f4379345c4",
+      "reason": "Record M4 shell regressions then run production playback browser fixture suite."
+    },
+    {
+      "path": "./scripts/integration.mjs",
+      "change": "modified",
+      "beforeSHA256": "749f5b7652b1c4742a4e45b985e8b111799f66b941f784899ba5c0f1225d2b86",
+      "afterSHA256": "2665da5829ce87d4c1874b78b079b8ca901091b8868a7837e03a5ab8b3377bb8",
+      "reason": "Run schema/room/search/playback suites in dependency order."
+    },
+    {
+      "path": "./scripts/inventory.mjs",
+      "change": "modified",
+      "beforeSHA256": "7f5f616ac8491b403e800bef57442bc9e90cdf6d472aaf7b6797cdcfda00fe02",
+      "afterSHA256": "a0f365684225bdde198584b0ad3a00902f6536e7ca0b4ca07635ecc00b11af97",
+      "reason": "Write current source/build/version hashes to M4 evidence."
+    },
+    {
+      "path": "./scripts/local-worker.mjs",
+      "change": "modified",
+      "beforeSHA256": "1f955e3d8806d5ddab3183493884692bf3e5aee1a05273049f9ab79e4e5ed30b",
+      "afterSHA256": "dddd3afa2ed8ddecd639d4bcc53f2b8979b44e3a695bbff64d1a8dd5cd84a536",
+      "reason": "Recognize M4 health version and keep local runtime evidence separate."
+    },
+    {
+      "path": "./scripts/playback-e2e.mjs",
+      "change": "created",
+      "beforeSHA256": null,
+      "afterSHA256": "b5423adfee2ce1911e252e8f8319bf8102addf649dc51130f11451a86bb217f0",
+      "reason": "Four meaningful browser flows with intercepted official script/embed/API/WS and trusted mouse/keyboard events."
+    },
+    {
+      "path": "./scripts/playback-integration.mjs",
+      "change": "created",
+      "beforeSHA256": null,
+      "afterSHA256": "a9ba3af83d5b60c9c2b1bf79e45d6ba3a3e385e8f28faddc8c96f288b3eaf387",
+      "reason": "22 real local DO scenarios with explicit provider counts, clocks, concurrency, auth, restart and fault evidence."
+    },
+    {
+      "path": "./scripts/record.ps1",
+      "change": "modified",
+      "beforeSHA256": "443a240f810570db1571f2ae11aeae59c4075a70c66cc55f5a48e3ddae320348",
+      "afterSHA256": "ae756ec405e257960c7a1af1d514adf897d8f93dd7095d23cf835919f6c2efa1",
+      "reason": "Record exact current milestone commands, timestamps and exit codes without overwriting M3 logs."
+    },
+    {
+      "path": "./scripts/room-integration.mjs",
+      "change": "modified",
+      "beforeSHA256": "43f24fbe2aabfb1fcea5ba52b0cee52b90c0db0cbdd9a1e2328c971d3504878c",
+      "afterSHA256": "ce10668e1f6390db4498248322b2c7bc74a9d1ef4071b2536e6e2604a62b9028",
+      "reason": "Keep M2 regressions in M4 evidence, account for additive queue column and implemented stale409 instead of deferred503."
+    },
+    {
+      "path": "./scripts/scaffold-integration.mjs",
+      "change": "modified",
+      "beforeSHA256": "b7d084c818b4f07a93da1ac7ad92d050d95852203669b6cb8cba0e6c77cf4600",
+      "afterSHA256": "6140f43173f52ae8238ed8a7bb22ec171cc0131de995d9bd536385975fd0cee9",
+      "reason": "Expect actual Room v4 and prove v3-to-v4 queue/playback/receipt preservation."
+    },
+    {
+      "path": "./scripts/search-integration.mjs",
+      "change": "modified",
+      "beforeSHA256": "a97b05cea22f5128ef26d84d53fe8445fff4758746161a791312f6461ec57086",
+      "afterSHA256": "5e9f8f04e02aed1f2e7a951d7773df9cdaff3e2ba3008adc5d8bc0fd3503281d",
+      "reason": "Record unchanged M3 search regressions separately under M4."
+    },
+    {
+      "path": "./scripts/security.mjs",
+      "change": "modified",
+      "beforeSHA256": "12cbe2da9ff004ce011fcd67c12f8be265c11cd42a2dcfb6730e95c9cc883115",
+      "afterSHA256": "ecf220b1fb73740de9932dd0900b769ff8d4aa39ae3978f980835908df20a11b",
+      "reason": "Scan current text/production bundles, assert fixture isolation, official player APIs and strict host-only CSP."
+    },
+    {
+      "path": "./scripts/vite-shared.ts",
+      "change": "modified",
+      "beforeSHA256": "f9b4c9d61d61a9f5fd597772f387ff86043a58ceec06c315ce72c66899aec903",
+      "afterSHA256": "b024b1b58652ff1ec993b3816a707b2a24b7e170e64d8b767985f764e15f9cad",
+      "reason": "Allow official player domains only for host HTML; keep Web without player frame permissions."
+    },
+    {
+      "path": "./tests/browser/m4-harness.css",
+      "change": "created",
+      "beforeSHA256": null,
+      "afterSHA256": "aade099efaa50937a6e58afd9be5dc7eaf4811aae266512fc4e55257a832b4d9",
+      "reason": "External stylesheet for the explicitly labeled test harness under strict CSP."
+    },
+    {
+      "path": "./tests/browser/m4-harness.tsx",
+      "change": "created",
+      "beforeSHA256": null,
+      "afterSHA256": "dfa1face550c7a0d19a1bfb1e182357d7c482146918442ed5b31887b7c408cbf",
+      "reason": "Test-only renderer of actual host component/client; not a production route."
+    },
+    {
+      "path": "./tests/fixtures/player.ts",
+      "change": "created",
+      "beforeSHA256": null,
+      "afterSHA256": "697ccf17548a26910aaa1b27cc39c0f386898f7eb4c483ccbc7a19e17989dcdf",
+      "reason": "Explicit synthetic player adapter for unit tests only."
+    },
+    {
+      "path": "./tests/integration/m2-worker.ts",
+      "change": "modified",
+      "beforeSHA256": "d18fe93af0fb9269c1678b6b8130b8c025b623005c877d87ef114cbd3c22ff46",
+      "afterSHA256": "356fce73b2a6c2ae703674553eadc8e07069dab08ee3560f82a3db2d2a855418",
+      "reason": "Avoid noisy expected Zod logs in isolated regression fixture, preserve unexpected error diagnostics."
+    },
+    {
+      "path": "./tests/integration/m4-worker.ts",
+      "change": "created",
+      "beforeSHA256": null,
+      "afterSHA256": "a78d556739f920db69b3ffb825a71775e8084479a806559ef5eecf2878d83981",
+      "reason": "Test-only native socket instrumentation and shared-invalidation fault injection."
+    },
+    {
+      "path": "./tests/integration/worker.ts",
+      "change": "modified",
+      "beforeSHA256": "b8a22d74078c95aee622052f8f6bc6400f39ee1aaab00412948b98bee8203ddb",
+      "afterSHA256": "62d58ea1c9489a1df7b654400ebb0bc785818d741a92e09324bb399147d3bbee",
+      "reason": "Add actual SQLite DO Room v3-to-v4 upgrade preservation fixture."
+    },
+    {
+      "path": "./tests/unit/playback.test.ts",
+      "change": "created",
+      "beforeSHA256": null,
+      "afterSHA256": "4691aa3e6d0d572b3ed24411139fd89ab2b126680d3ef352d03ce1975da7046c",
+      "reason": "18 meaningful reducer/HTTP/merge/reconnect/session/error/cookie/coalescing cases."
+    },
+    {
+      "path": "./vitest.config.ts",
+      "change": "modified",
+      "beforeSHA256": "a318e5545eb693c0b72f1c0c8a5bbbf04527f581aedcfe657f505704e417f1f8",
+      "afterSHA256": "6d60250a8b032cca4d36b0a07c86316c6ac11094de01a65b51a62b2b764482e3",
+      "reason": "Write current milestone unit evidence to M4."
+    }
+  ],
+  "removed": [],
+  "protectedSourceFilesVerified": 57,
+  "evidence": "docs/evidence/M4/** is generated separately; M0-M3 evidence not regenerated"
+}

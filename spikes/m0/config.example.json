@@ -1,0 +1,7 @@
+{
+  "videoId": null,
+  "ownerApproved": false,
+  "registeredAppId": null,
+  "trustedHostedOrigin": null,
+  "note": "Chỉ cấu hình video được owner duyệt; không đặt secret vào file public này."
+}

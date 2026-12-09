@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.youtube.com https://s.ytimg.com; style-src 'self'; frame-src https://www.youtube.com; connect-src 'self'; img-src 'self'; object-src 'none'; base-uri 'none'">
+  <title>Karaoke V2.2 — M0 compatibility</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="config.js" defer></script>
+  <script src="player.js" defer></script>
+</head>
+<body>
+  <header><h1>M0 · Kiểm tra tương thích</h1><p>Trang thử kỹ thuật. Chưa triển khai sản phẩm karaoke.</p></header>
+  <section aria-labelledby="setup"><h2 id="setup">Điều kiện phát video</h2><p id="configuration" role="status"></p>
+    <p id="identity"></p>
+    <div class="actions">
+      <button id="load" disabled>Nạp IFrame chính thức</button>
+      <button id="play" disabled>Phát / OK</button>
+      <button id="pause" disabled>Tạm dừng</button>
+      <button id="socket">Thử WebSocket cùng origin</button>
+      <button id="export">Tải nhật ký M0</button>
+    </div>
+  </section>
+  <main><div id="viewport"><div id="player"></div></div></main>
+  <section aria-labelledby="events"><h2 id="events">Sự kiện quan sát</h2><p>ready/playing/ended/blocked/error là sự kiện IFrame thực. Âm thanh, quảng cáo và remote cần người kiểm tra trên thiết bị; chưa xác nhận.</p><pre id="log" aria-live="polite"></pre></section>
+</body>
+</html>

@@ -1,0 +1,53 @@
+{
+  "atUTC": "2026-12-08T20:36:06.229Z",
+  "scope": "Local actual SQLite DO and normal production cache caps; provider/clock fixtures, no cloud account metrics",
+  "requests": 20,
+  "rooms": 2,
+  "guestsPerRoom": 5,
+  "fixtureUpstreamCalls": {
+    "search": 6,
+    "videos": 0,
+    "playlistItems": 0,
+    "unexpected": 0
+  },
+  "actualProviderCalls": 0,
+  "measuredSearchAttempts": 6,
+  "metrics": {
+    "cache_hits": 10,
+    "cache_misses": 10,
+    "single_flight_followers": 4
+  },
+  "cacheHitRate": 0.5,
+  "upstreamAvoidanceRatio": 0.7,
+  "latencyMs": {
+    "samples": 20,
+    "p50": 19.936899999999696,
+    "p95": 67.53319999999985,
+    "max": 67.59180000000015
+  },
+  "before": {
+    "cache": {
+      "bytes": 0,
+      "videos": 0,
+      "queries": 0
+    },
+    "databaseBytes": 307200
+  },
+  "after": {
+    "cache": {
+      "bytes": 73551,
+      "videos": 50,
+      "queries": 6
+    },
+    "databaseBytes": 434176,
+    "memory": {
+      "bytes": 0,
+      "entries": 0
+    }
+  },
+  "actualCloudRowsRead": null,
+  "actualCloudRowsWritten": null,
+  "actualCloudGbSeconds": null,
+  "actualAccountPlan": null,
+  "freePlanAcceptance": "BLOCKED account access/deployment deferred; not a cost or production p95 claim"
+}

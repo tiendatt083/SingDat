@@ -1,0 +1,53 @@
+{
+  "scope": "M0 actual observations only",
+  "soundVerified": false,
+  "model": null,
+  "firmware": null,
+  "events": [
+    {
+      "atUTC": "2026-12-08T03:06:12.420Z",
+      "type": "surface",
+      "detail": {
+        "protocol": "http:",
+        "origin": "http://127.0.0.1:8790",
+        "secureContext": true,
+        "ownerApprovedVideo": false,
+        "registeredAppIdentityVerified": false,
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        }
+      }
+    },
+    {
+      "atUTC": "2026-12-08T03:06:12.582Z",
+      "type": "socket-open",
+      "detail": "WS local, TLS NOT TESTED"
+    },
+    {
+      "atUTC": "2026-12-08T03:06:12.584Z",
+      "type": "socket-message",
+      "detail": {
+        "scope": "m0-fixture",
+        "sequence": 1,
+        "instanceId": "677b70a4-63e6-4e02-a8f3-771ed9de4d4c"
+      }
+    },
+    {
+      "atUTC": "2026-12-08T03:06:12.588Z",
+      "type": "socket-closed",
+      "detail": null
+    },
+    {
+      "atUTC": "2026-12-08T03:06:12.601Z",
+      "type": "key",
+      "detail": 39
+    },
+    {
+      "atUTC": "2026-12-08T03:06:12.608Z",
+      "type": "key",
+      "detail": 27
+    }
+  ]
+}

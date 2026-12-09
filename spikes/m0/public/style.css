@@ -1,0 +1,13 @@
+:root { color-scheme: dark; font-family: Arial, sans-serif; background: #0b1020; color: #f3f6fc; }
+body { margin: 4%; }
+h1 { font-size: 32px; margin-bottom: 12px; }
+h2 { font-size: 23px; }
+p { line-height: 1.5; color: #a5b2cc; }
+section { background: #17223b; padding: 18px; margin: 18px 0; border-radius: 10px; }
+button { margin: 6px; min-height: 48px; padding: 10px 20px; font-size: 18px; color: #f3f6fc; background: #6a49d6; border: 2px solid transparent; border-radius: 8px; }
+button:disabled { opacity: .5; }
+button:focus { outline: 4px solid #52d6e8; outline-offset: 2px; }
+#viewport { position: relative; width: 100%; padding-bottom: 56.25%; background: #060910; }
+#player, #viewport iframe { position: absolute; width: 100%; height: 100%; top: 0; left: 0; right: 0; bottom: 0; border: 0; }
+pre { white-space: pre-wrap; overflow-wrap: anywhere; max-height: 360px; overflow-y: auto; line-height: 1.5; }
+@media (max-width: 600px) { h1 { font-size: 26px; } body { margin: 16px; } button { width: calc(100% - 12px); } }

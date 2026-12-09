@@ -1,0 +1,11 @@
+{
+  "name": "@karaoke/player",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": "./src/index.ts",
+  "dependencies": {
+    "@karaoke/contracts": "0.0.0",
+    "@karaoke/api-client": "0.0.0"
+  }
+}

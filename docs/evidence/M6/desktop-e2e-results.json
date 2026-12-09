@@ -1,0 +1,77 @@
+{
+  "atUTC": "2026-12-08T19:19:29.573Z",
+  "browserVersion": "158.0.8127.108",
+  "scope": "Actual built Windows renderer + actual production main broker/local SQLite DO. Browser-injected test IPC, memory vault, provider/player/WS bridge fixtures. NOT Electron runtime, actual fullscreen/DPAPI/install/playback proof.",
+  "results": [
+    {
+      "id": "M6-E01",
+      "status": "PASS",
+      "observed": {
+        "ownerConfiguredHttpsService": true,
+        "actualBrokerHealth": true,
+        "noAutomaticRoomSearch": true,
+        "rendererOnly": true
+      }
+    },
+    {
+      "id": "M6-E02",
+      "status": "PASS",
+      "observed": {
+        "explicitCreate": true,
+        "realQrFromDo": true,
+        "rendererDoesNotGetLongLivedCredential": true,
+        "reloadRecoveryUsingFixtureMainVault": true,
+        "actualOsRestart": false
+      }
+    },
+    {
+      "id": "M6-E03",
+      "status": "PASS",
+      "observed": {
+        "typingZeroUpstream": true,
+        "rendered10of50": true,
+        "filterPagingZeroUpstream": true,
+        "windowResizesWithoutHorizontalClipping": true
+      }
+    },
+    {
+      "id": "M6-E04",
+      "status": "PASS",
+      "observed": {
+        "actualProductionAdapterUnderFixtureScript": true,
+        "mouseGesture": true,
+        "windowControlsOutsideIframe": true,
+        "fullscreenLayoutOnly": true,
+        "hiddenPauseAndQueueControl": true,
+        "actualNativePlayback": false
+      }
+    },
+    {
+      "id": "M6-E05",
+      "status": "PASS",
+      "observed": {
+        "adminViaActualBrokerAndDo": true,
+        "revokeLocksAdmissions": true,
+        "helpQuotaAndTerminal": true,
+        "noGuestNeededForHostControl": true
+      }
+    },
+    {
+      "id": "M6-E06",
+      "status": "PASS",
+      "observed": {
+        "offlineDisablesMutations": true,
+        "nativeTicketResyncViaFixtureBridge": true,
+        "noQueuedReplay": true
+      }
+    }
+  ],
+  "fixtureUpstreamCounts": {
+    "search": 1,
+    "videos": 2,
+    "playlistItems": 0,
+    "unexpected": 0
+  },
+  "actualProviderCalls": 0,
+  "actualInstaller": false
+}

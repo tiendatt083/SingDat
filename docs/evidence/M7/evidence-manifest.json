@@ -1,0 +1,540 @@
+{
+  "atUTC": "2026-12-08T20:22:48.821Z",
+  "records": [
+    {
+      "path": "docs/evidence/M7/screenshots/H00-offline-1280.png",
+      "bytes": 55088,
+      "sha256": "16d1f3df06dd615e4ba6a1c32441a222adc3bb23e35feecdbdf7f2651b83f294",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/H00-offline-1920.png",
+      "bytes": 111778,
+      "sha256": "68edc9486856c78683354c54e94a4c91f93d1091ff28856bcbf990eeca7cceaa",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/H00-setup-1280.png",
+      "bytes": 38591,
+      "sha256": "bbf8000b9cc5a453eb8e9374db90d7e0e963a5f56337de63c6aa1e5253ad603b",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/H00-setup-1920.png",
+      "bytes": 81307,
+      "sha256": "1846abc862f45458a84acc6dfa5a0bd27179d760460faa6ca7f8d812eba7c836",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/H01-home-1280.png",
+      "bytes": 32118,
+      "sha256": "30c419266729b0d05da8bd4095178c94141c48b80a78c5e7aaeaae5522f7589e",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/H01-home-1920.png",
+      "bytes": 62528,
+      "sha256": "53b6023830911270db1af90e82739ec34bd6cd48d9fbde06429384af9af498cc",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/H02-room-1280.png",
+      "bytes": 65016,
+      "sha256": "b7529196a2a336849709d4b9baa9649d87597de7c57dd3e09a9e8a035e560c37",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/H02-room-1920.png",
+      "bytes": 116736,
+      "sha256": "f2a910bfafb8ee8e0915f34319d5a7ada43f83983151fbeeeb08bc34c35044aa",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/H03-waiting-1280.png",
+      "bytes": 64374,
+      "sha256": "bdacbce16340be2f19be90eb6e1a74e48adf7940e62c93e102097d9eb6b3363d",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/H03-waiting-1920.png",
+      "bytes": 106017,
+      "sha256": "5f569ee7b0e7c3975042d8e5694865f9eb64661f4606b5f178d05709900a13c6",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/H04-search-1280.png",
+      "bytes": 63662,
+      "sha256": "1a3e95e6666c1d1c7ac365a048620e67b7278faca3c72b27b354dd73bd595957",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/H04-search-1920.png",
+      "bytes": 132843,
+      "sha256": "6793a60786a3cb25c31fdb89b405f96398d687a1daded10cec8d3334b7d7b87d",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/H05-playlist-1280.png",
+      "bytes": 58340,
+      "sha256": "01f96d74ba87c554f17a2f00bf707d937f6c6336e83314a10586dce60bd58efc",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/H05-playlist-1920.png",
+      "bytes": 159688,
+      "sha256": "abbc801135481a84e7f5afae837957c449d73cea098a28f5f2e9de3180cd4c43",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/H05-results-1280.png",
+      "bytes": 54747,
+      "sha256": "8e7a9a6ac7a992b0eebc7e81bc73392c3995014e47ef6254fc75a513bed66f3f",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/H05-results-1920.png",
+      "bytes": 155001,
+      "sha256": "92ad99c06e7fc46501ec01e2425d3f167044589905e519083bc844f4e4571928",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/H06-identity-error-1280.png",
+      "bytes": 37998,
+      "sha256": "9987e1a1e086718c42d34fd873142d3368c44cf0db046943808b7ee12b086388",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/H06-player-fixture-1280.png",
+      "bytes": 34093,
+      "sha256": "0552eb6cc10d20ba175b3b5916c0fcb4911e237208d351704a9c341f3d580a4f",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/H06-player-fixture-1920.png",
+      "bytes": 57103,
+      "sha256": "067c451faca4b7dd4422962265f914f563d6f9c0c4d42d194a3c0d7cb5e058e6",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/H07-devices-1280.png",
+      "bytes": 38744,
+      "sha256": "ec6cf797c5e67fa9522271a22fba287433e9e56d76b7fb8e49658dc14f1870cb",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/H07-devices-1920.png",
+      "bytes": 80084,
+      "sha256": "92d9b23cb221ba1bff55dad9c7ac594bd892da5a4dade165ecd1ae33ced0255e",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/H07-queue-1280.png",
+      "bytes": 60256,
+      "sha256": "294d7f2fdddc4a3754bdc305f6fb13410994a40010f22943cfa85ee198636b50",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/H07-queue-1920.png",
+      "bytes": 132208,
+      "sha256": "3c9b5cea961552b8fce49a250bd625cd39ae48f71b45baf97878fb26c45b045d",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/H08-privacy-1280.png",
+      "bytes": 56578,
+      "sha256": "5653f9c00c689f7e10655a4679aef5c6d7afb2f1517f20df4593ec8d8c12b288",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/H08-privacy-1920.png",
+      "bytes": 124055,
+      "sha256": "3c4f254e4cff5eb75e4cd9fe59957935e101546a6d3d5d36c520f274789a3221",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/H08-settings-1280.png",
+      "bytes": 46349,
+      "sha256": "f78b1dc7f22c66a31a8b5bbed5f6139717de2433ffc6566b4b43185f52c8cfe9",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/H08-settings-1920.png",
+      "bytes": 95163,
+      "sha256": "910972ec5b3d5408fd983ff2222e6f56a6626981bcbf26a21187912fd4dad1ad",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/H08-terminal-1280.png",
+      "bytes": 37792,
+      "sha256": "d2788fe2c83225618d90073ae20d9f35568081e75d257a35250fcdaa2eed572b",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/H08-terminal-1920.png",
+      "bytes": 75356,
+      "sha256": "6af29d06da99ec88a16afa64f7993299809ee14f5cea76ab00c743461d99706d",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/player-fixture-1280.png",
+      "bytes": 28194,
+      "sha256": "a4ed5bbe19b8a911ff8bae70323354c269836a5a9af65d1a01b1857fbcfa5273",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/player-fixture-153.png",
+      "bytes": 38916,
+      "sha256": "1cc4c00a5dc58a99313bfb8df8b7074d749169060c722cbb70ed35ce050ca649",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/player-fixture-1920.png",
+      "bytes": 41919,
+      "sha256": "87e9814cf9307787a0baabaf7f77a63fb83ee1a623517435bc4b645e3641edf1",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/player-fixture-offline.png",
+      "bytes": 34322,
+      "sha256": "b52c2e7937d3a5fa5f47edf11941583fe5cc1ef926d491fe00057a03269f39a6",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/W01-join-1440.png",
+      "bytes": 30457,
+      "sha256": "441186a8f15e473a9d001f577bd580cd9a36361c2d8d62760e7c8027ecad505a",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/W01-join-390.png",
+      "bytes": 24272,
+      "sha256": "294afd54775c8995f356530cda913f7242d2310c90cc51944cd11a08bd8ff220",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/W01-join-768.png",
+      "bytes": 26088,
+      "sha256": "983dc89b8fc25b211f3b599558deb6a5d000eb3f1fe8a297b0a53a53499b82ee",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/W02-empty-1440.png",
+      "bytes": 59639,
+      "sha256": "f3863ce66b5458985f72db7eadca8a007147d6cf94c4e813838af990e77f03bc",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/W02-empty-390.png",
+      "bytes": 31861,
+      "sha256": "51b39380b841e2c781a4c48ab74e7050c53bce299ce20b430b37f6b9b7b919ae",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/W02-empty-768.png",
+      "bytes": 34314,
+      "sha256": "ab0a94d6df372310900e9d1e0f65a8e41c42fa3182a216b3445684668ed580f0",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/W02-playlist-390.png",
+      "bytes": 43643,
+      "sha256": "36094791eb281a37a2867922eda67955e861be7f83c6f66cc07e7b88d442ec73",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/W02-results-390.png",
+      "bytes": 39960,
+      "sha256": "162ef7b806e5605aa84671185b98282eb7a00e3a7c27e20d46599f1b3a559eef",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/W02-suggestions-390.png",
+      "bytes": 41758,
+      "sha256": "2488d1d1429c8cb26bf0e80b74d02a8c6c2a49ba6551d73f6eb26662a21c1580",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/W03-controls-390.png",
+      "bytes": 40096,
+      "sha256": "6a1ae048983f5fb04753da0e56ed38b7d4af3f1c2727b5cfa192cca49e48f7ba",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/W03-controls-768.png",
+      "bytes": 51774,
+      "sha256": "d8199ba7670d3c85a76caa41507e9ff0c2e52b466189ebb12d33c8daaaa97851",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/W04-desktop-1440.png",
+      "bytes": 89653,
+      "sha256": "dc41de6727adba44707e52f32b8d60eff1596537153b9a0269c24b5f62ae0051",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/W05-closed-390.png",
+      "bytes": 18591,
+      "sha256": "d14b3a30adb3393a1fb04f142378cf5d2efb527f5588738cc39ac1d4527bd441",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/W05-expired-390.png",
+      "bytes": 18591,
+      "sha256": "d14b3a30adb3393a1fb04f142378cf5d2efb527f5588738cc39ac1d4527bd441",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/W05-full-390.png",
+      "bytes": 30736,
+      "sha256": "c49352d024705f478499a44319e8c47ed5493cdb27883b897a48a96147931f76",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/W05-locked-390.png",
+      "bytes": 29212,
+      "sha256": "30ca79dfc6c2d51c81d3dcd934f64dc92a4cfeb91ff495a28434b9f803a8d0d9",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/W05-offline-390.png",
+      "bytes": 38434,
+      "sha256": "6518d9f490006d7fc239c58143cacb99bfc894cf49fb24e1bcbc9cb603ab89a9",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/W05-quota100-390.png",
+      "bytes": 45977,
+      "sha256": "854086121af88eac367aeb2d4359767e4fd32d2f417334d46c936271ea6f1d53",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/W05-quota80-390.png",
+      "bytes": 43133,
+      "sha256": "294eafa13e15e6c389e56a1ea494ba3689bf1f455e4da4d9079144b5d8b0eb5c",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/W05-quota90-confirm-390.png",
+      "bytes": 41869,
+      "sha256": "8e955665136e58c8b4bb8feb410128b2cbfe43f0f424bfd0cabab0e80fade151",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/W05-revoked-390.png",
+      "bytes": 17992,
+      "sha256": "46a698d7563f1a1c9d4b841abb8f48b4a140e36a39389a877a89609fde631d4c",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/windows-devices-1280.png",
+      "bytes": 52153,
+      "sha256": "881ea6e0c097c21dbf105d953bf298d892aae60edbef158bc0b6a016e30f23f0",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/windows-enrollment-1280.png",
+      "bytes": 54421,
+      "sha256": "e9fd441efd2e8147573678fb429463f8106a8d8de7bfe314a0fdda1608d35304",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/windows-home-1280.png",
+      "bytes": 43566,
+      "sha256": "870b2a254e59d8440815f01a63ab63da2b5b9f8db98363de40169c6df6135145",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/windows-offline-1280.png",
+      "bytes": 52483,
+      "sha256": "3d3a4f40d5a45009aac9290bb394dc594cbdc7476ee8d6a4e29419db9809610b",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/windows-player-fullscreen-layout-fixture.png",
+      "bytes": 47522,
+      "sha256": "8e1fbd5c0c57ea2850b87b2e35a9b47b66283f4d24916bc69842111140ce2948",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/windows-player-window-fixture.png",
+      "bytes": 44477,
+      "sha256": "841ee8874f688ab766d5f9854a1cbce99a239a45ca883039031fa6cf886f5fdb",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/windows-queue-1920.png",
+      "bytes": 84696,
+      "sha256": "96a321d902ac39d00dbfdeeb2d4053cd4812685fca2c79b841582288aa3d018e",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/windows-results-1000.png",
+      "bytes": 64954,
+      "sha256": "5c680eacbbbfa248d9b6f66196b3dd3f09cf90941bb15f7ef47e8a1cb107751e",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/windows-results-1280.png",
+      "bytes": 73367,
+      "sha256": "175dc117e28ccb9ab31815d76275ca2e377e6117c93044ad46de4a1c4997b97c",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/windows-room-1280.png",
+      "bytes": 73540,
+      "sha256": "ef23995db957f5d497e7264286fc50094e335deffee59bc0497d76176e032baf",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/windows-search-1280.png",
+      "bytes": 49678,
+      "sha256": "f2fb6cf075fa64a4b7b32be366c6d7cee0ec8cdd86596b35423429c56f03c557",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/windows-service-1280.png",
+      "bytes": 40577,
+      "sha256": "1222af2748072f63c941dcbcb9df8ff8f1ae0fd5f6f0aef1f98b5e808574e166",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/windows-settings-1280.png",
+      "bytes": 61840,
+      "sha256": "e308f338a7f54a07871d55a8ea6829f9f1854cdd57a2a84d65a5ba552953ea1e",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/windows-terminal-1280.png",
+      "bytes": 46672,
+      "sha256": "7d6e3b4cd9b5eab72f4bd2b56f55e1a897b59a4a87921b80a19af713ff5f64ca",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/screenshots/windows-waiting-1280.png",
+      "bytes": 73195,
+      "sha256": "f22cb2b8cc6b84faa2e72aaf4da6ae3257eab2a586b1dae42b06f082f15d493a",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/scaffold-regression-results.json",
+      "bytes": 14409,
+      "sha256": "1b6b0508cabc7cb3432977fe07fc4c6b577fb703c50c2fd0cbad9e7c70b74e6b",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/room-integration-results.json",
+      "bytes": 8142,
+      "sha256": "a30d5b02365c7c38bfa337ca6993bc96eabe9d3af438e0e2cfac525ad1bef976",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/search-integration-results.json",
+      "bytes": 11850,
+      "sha256": "ac9e2827b6f9de265b4d00a5e957153adfebaecfe5acd4a2dfb2bf363c31933b",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/playback-integration-results.json",
+      "bytes": 9296,
+      "sha256": "744cd1ef4ade4190362e649025f9a2b17788addce73cc54e9456a4b5a348dc72",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/desktop-integration-results.json",
+      "bytes": 1463,
+      "sha256": "2e0a4b4c35b8fa96c96b22241deb0d566b048a68ae38e966c806206a6b735534",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/web-integration-results.json",
+      "bytes": 2087,
+      "sha256": "ef751f3e5b2b6f5ced3c05e6065d7ed2ee0b081116335ab34a423a4aebe13200",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/web-e2e-results.json",
+      "bytes": 3605,
+      "sha256": "f95d412299be44ba9b804eb8a430786ea15469fbf0ddce510c4de73923ff0659",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/playback-e2e-results.json",
+      "bytes": 1607,
+      "sha256": "e34f3843956adb9606e8f488158d5e2b75fa4edeb98f0285096595dc2adb16d3",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/tv-e2e-results.json",
+      "bytes": 2842,
+      "sha256": "7c21ed0cb706ff9d70f2ec1ea1ff8dc6226efa70b6a1d5e23f19c50fb594592c",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/desktop-e2e-results.json",
+      "bytes": 2088,
+      "sha256": "cf59c1f93019d6a34544c533045b1fd90edfbd7bdbec3c70367ae18b66fec9b6",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/package-tests.json",
+      "bytes": 484,
+      "sha256": "ca547878275093301051c69b88a92defa21cccec8735ada6b260d48333253dfe",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/desktop-package-tests.json",
+      "bytes": 575,
+      "sha256": "53bf6dc9f912517fefdfa90f6b44fbbb6d0ed27d5d31a1a2a803409eda751086",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/unit-results.json",
+      "bytes": 24940,
+      "sha256": "0102e80b5e4496850333c42ca787fcb51fc6e59924c9d3208090cbfd0e4d413a",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/security-results.json",
+      "bytes": 527,
+      "sha256": "d6b1597fde00c7243ac99c25aefd89e842c3bd36c41d5eda7c2ace66b82c3b87",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/dev-smoke.json",
+      "bytes": 176,
+      "sha256": "d039b55c7c0a0e435ef306a69e5cad6c25b9cd8ecc657f3c168ad91ddf20107c",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/dependency-audit-summary.json",
+      "bytes": 696,
+      "sha256": "41f5dac382b30e14e5679b07fb675254ffbc3ff3fda9c40d170435ae3212f41a",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/audit-all.json",
+      "bytes": 7581,
+      "sha256": "9e594abe34dda8b63bd5dad0e9bfa9b365093b330f2a6b0219e157cddd6c51e4",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": "docs/evidence/M7/audit-runtime.json",
+      "bytes": 522,
+      "sha256": "42026181f21cf70ce27567c2633532ef61816c1a58df4b8d19af3688c2e31ed5",
+      "scope": "Final local evidence; synthetic metadata/clock/host observations labeled, not live cloud/physical media"
+    },
+    {
+      "path": ".test-dist/m7-browser-worker.mjs",
+      "bytes": 1036356,
+      "sha256": "16551b55eae3fecbb3396ef71db20d1e2aaba11bb7508f238e3608b92525d570",
+      "scope": "Test-only compiled fixture, not product"
+    },
+    {
+      "path": ".test-dist/m7-network-worker.mjs",
+      "bytes": 1035697,
+      "sha256": "d7254f504260e843e0312226c5a9ff9536fce724fb69f3c45c6273efc06dfca5",
+      "scope": "Test-only compiled fixture, not product"
+    }
+  ],
+  "note": "Failure screenshots/logs retained, excluded from final screenshot count. Source/product hashes separately in inventory. No private ephemeral TLS key included."
+}

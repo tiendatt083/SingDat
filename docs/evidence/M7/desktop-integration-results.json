@@ -1,0 +1,63 @@
+{
+  "atUTC": "2026-12-08T20:14:57.848Z",
+  "scope": "Actual local SQLite DO/production DesktopBroker; fixture upstream and memory vault only. Not hardware/DPAPI/cloud.",
+  "results": [
+    {
+      "id": "M6-I01",
+      "status": "PASS",
+      "observed": {
+        "platforms": [
+          "windows",
+          "tv"
+        ],
+        "independentRooms": true,
+        "crossRoomDenied": true,
+        "globalQueryCacheOneUpstream": true,
+        "sharedQuota": true,
+        "noQueueLeak": true
+      }
+    },
+    {
+      "id": "M6-I02",
+      "status": "PASS",
+      "observed": {
+        "actualNativeOriginBound": true,
+        "wrongOriginCannotConsume": true,
+        "oneUse": true
+      }
+    },
+    {
+      "id": "M6-I03",
+      "status": "PASS",
+      "observed": {
+        "guestCannotMintNativeTicket": true,
+        "guestHttpsTicketCannotUpgradeNative": true,
+        "legitimateGuestStillWorks": true
+      }
+    },
+    {
+      "id": "M6-I04",
+      "status": "PASS",
+      "observed": {
+        "foreignOriginsRejected": true,
+        "nativeOriginDoesNotBypassHttpCors": true
+      }
+    },
+    {
+      "id": "M6-I05",
+      "status": "PASS",
+      "observed": {
+        "actualMainBrokerToLocalDo": true,
+        "nativeBoundTicket": true,
+        "noRendererLongLivedCredential": true
+      }
+    }
+  ],
+  "fixtureUpstreamCounts": {
+    "search": 1,
+    "videos": 1,
+    "playlistItems": 0,
+    "unexpected": 0
+  },
+  "actualProviderCalls": 0
+}

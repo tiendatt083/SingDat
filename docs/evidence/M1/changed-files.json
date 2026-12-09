@@ -1,0 +1,419 @@
+{
+  "atUTC": "2026-12-08T04:07:40.410Z",
+  "provenance": "Scope inventory from this M1 task, not a Git diff; source pack has no .git",
+  "files": [
+    {
+      "path": ".dev.vars.example",
+      "operation": "created",
+      "reason": "Pinned reproducible workspace configuration, security boundary, strict validation or CI pipeline"
+    },
+    {
+      "path": ".github/workflows/ci.yml",
+      "operation": "created",
+      "reason": "Pinned reproducible workspace configuration, security boundary, strict validation or CI pipeline"
+    },
+    {
+      "path": ".gitignore",
+      "operation": "modified",
+      "reason": "Document actual M1 setup/evidence/status/FR paths or ignore generated assets and local secrets"
+    },
+    {
+      "path": ".node-version",
+      "operation": "created",
+      "reason": "Pinned reproducible workspace configuration, security boundary, strict validation or CI pipeline"
+    },
+    {
+      "path": ".npmrc",
+      "operation": "created",
+      "reason": "Pinned reproducible workspace configuration, security boundary, strict validation or CI pipeline"
+    },
+    {
+      "path": "apps/desktop/index.html",
+      "operation": "created",
+      "reason": "App scaffold, secure runtime boundary, Worker routes/bindings or versioned DO storage; no business success stubs"
+    },
+    {
+      "path": "apps/desktop/package.json",
+      "operation": "created",
+      "reason": "App scaffold, secure runtime boundary, Worker routes/bindings or versioned DO storage; no business success stubs"
+    },
+    {
+      "path": "apps/desktop/src/electron-main.ts",
+      "operation": "created",
+      "reason": "App scaffold, secure runtime boundary, Worker routes/bindings or versioned DO storage; no business success stubs"
+    },
+    {
+      "path": "apps/desktop/src/main.tsx",
+      "operation": "created",
+      "reason": "App scaffold, secure runtime boundary, Worker routes/bindings or versioned DO storage; no business success stubs"
+    },
+    {
+      "path": "apps/desktop/src/preload.ts",
+      "operation": "created",
+      "reason": "App scaffold, secure runtime boundary, Worker routes/bindings or versioned DO storage; no business success stubs"
+    },
+    {
+      "path": "apps/desktop/vite.config.ts",
+      "operation": "created",
+      "reason": "App scaffold, secure runtime boundary, Worker routes/bindings or versioned DO storage; no business success stubs"
+    },
+    {
+      "path": "apps/tv/index.html",
+      "operation": "created",
+      "reason": "App scaffold, secure runtime boundary, Worker routes/bindings or versioned DO storage; no business success stubs"
+    },
+    {
+      "path": "apps/tv/package.json",
+      "operation": "created",
+      "reason": "App scaffold, secure runtime boundary, Worker routes/bindings or versioned DO storage; no business success stubs"
+    },
+    {
+      "path": "apps/tv/src/main.tsx",
+      "operation": "created",
+      "reason": "App scaffold, secure runtime boundary, Worker routes/bindings or versioned DO storage; no business success stubs"
+    },
+    {
+      "path": "apps/tv/vite.config.ts",
+      "operation": "created",
+      "reason": "App scaffold, secure runtime boundary, Worker routes/bindings or versioned DO storage; no business success stubs"
+    },
+    {
+      "path": "apps/web/index.html",
+      "operation": "created",
+      "reason": "App scaffold, secure runtime boundary, Worker routes/bindings or versioned DO storage; no business success stubs"
+    },
+    {
+      "path": "apps/web/package.json",
+      "operation": "created",
+      "reason": "App scaffold, secure runtime boundary, Worker routes/bindings or versioned DO storage; no business success stubs"
+    },
+    {
+      "path": "apps/web/src/main.tsx",
+      "operation": "created",
+      "reason": "App scaffold, secure runtime boundary, Worker routes/bindings or versioned DO storage; no business success stubs"
+    },
+    {
+      "path": "apps/web/vite.config.ts",
+      "operation": "created",
+      "reason": "App scaffold, secure runtime boundary, Worker routes/bindings or versioned DO storage; no business success stubs"
+    },
+    {
+      "path": "apps/worker/migrations/directory/0001_initial.sql",
+      "operation": "created",
+      "reason": "App scaffold, secure runtime boundary, Worker routes/bindings or versioned DO storage; no business success stubs"
+    },
+    {
+      "path": "apps/worker/migrations/directory/0002_cleanup_indexes.sql",
+      "operation": "created",
+      "reason": "App scaffold, secure runtime boundary, Worker routes/bindings or versioned DO storage; no business success stubs"
+    },
+    {
+      "path": "apps/worker/migrations/manifest.json",
+      "operation": "created",
+      "reason": "App scaffold, secure runtime boundary, Worker routes/bindings or versioned DO storage; no business success stubs"
+    },
+    {
+      "path": "apps/worker/migrations/room/0001_initial.sql",
+      "operation": "created",
+      "reason": "App scaffold, secure runtime boundary, Worker routes/bindings or versioned DO storage; no business success stubs"
+    },
+    {
+      "path": "apps/worker/migrations/room/0002_cleanup_indexes.sql",
+      "operation": "created",
+      "reason": "App scaffold, secure runtime boundary, Worker routes/bindings or versioned DO storage; no business success stubs"
+    },
+    {
+      "path": "apps/worker/migrations/search/0001_initial.sql",
+      "operation": "created",
+      "reason": "App scaffold, secure runtime boundary, Worker routes/bindings or versioned DO storage; no business success stubs"
+    },
+    {
+      "path": "apps/worker/migrations/search/0002_cleanup_indexes.sql",
+      "operation": "created",
+      "reason": "App scaffold, secure runtime boundary, Worker routes/bindings or versioned DO storage; no business success stubs"
+    },
+    {
+      "path": "apps/worker/migrations/search/catalog_fts.sql",
+      "operation": "created",
+      "reason": "App scaffold, secure runtime boundary, Worker routes/bindings or versioned DO storage; no business success stubs"
+    },
+    {
+      "path": "apps/worker/package.json",
+      "operation": "created",
+      "reason": "App scaffold, secure runtime boundary, Worker routes/bindings or versioned DO storage; no business success stubs"
+    },
+    {
+      "path": "apps/worker/src/durable-objects.ts",
+      "operation": "created",
+      "reason": "App scaffold, secure runtime boundary, Worker routes/bindings or versioned DO storage; no business success stubs"
+    },
+    {
+      "path": "apps/worker/src/env.ts",
+      "operation": "created",
+      "reason": "App scaffold, secure runtime boundary, Worker routes/bindings or versioned DO storage; no business success stubs"
+    },
+    {
+      "path": "apps/worker/src/http.ts",
+      "operation": "created",
+      "reason": "App scaffold, secure runtime boundary, Worker routes/bindings or versioned DO storage; no business success stubs"
+    },
+    {
+      "path": "apps/worker/src/index.ts",
+      "operation": "created",
+      "reason": "App scaffold, secure runtime boundary, Worker routes/bindings or versioned DO storage; no business success stubs"
+    },
+    {
+      "path": "apps/worker/src/providers/types.ts",
+      "operation": "created",
+      "reason": "App scaffold, secure runtime boundary, Worker routes/bindings or versioned DO storage; no business success stubs"
+    },
+    {
+      "path": "apps/worker/src/storage/catalog-index.ts",
+      "operation": "created",
+      "reason": "App scaffold, secure runtime boundary, Worker routes/bindings or versioned DO storage; no business success stubs"
+    },
+    {
+      "path": "apps/worker/src/storage/migrations.ts",
+      "operation": "created",
+      "reason": "App scaffold, secure runtime boundary, Worker routes/bindings or versioned DO storage; no business success stubs"
+    },
+    {
+      "path": "docs/09_TRACEABILITY.md",
+      "operation": "modified",
+      "reason": "Document actual M1 setup/evidence/status/FR paths or ignore generated assets and local secrets"
+    },
+    {
+      "path": "docs/ADR-0002-M1-CONTRACTS.md",
+      "operation": "created",
+      "reason": "M1 setup, decisions, commands/test evidence, blockers and gate report"
+    },
+    {
+      "path": "docs/IMPLEMENTATION_STATUS.md",
+      "operation": "modified",
+      "reason": "Document actual M1 setup/evidence/status/FR paths or ignore generated assets and local secrets"
+    },
+    {
+      "path": "docs/M1_REPORT.md",
+      "operation": "created",
+      "reason": "M1 setup, decisions, commands/test evidence, blockers and gate report"
+    },
+    {
+      "path": "docs/M1_SETUP.md",
+      "operation": "created",
+      "reason": "M1 setup, decisions, commands/test evidence, blockers and gate report"
+    },
+    {
+      "path": "eslint.config.mjs",
+      "operation": "created",
+      "reason": "Pinned reproducible workspace configuration, security boundary, strict validation or CI pipeline"
+    },
+    {
+      "path": "package-lock.json",
+      "operation": "created",
+      "reason": "Pinned reproducible workspace configuration, security boundary, strict validation or CI pipeline"
+    },
+    {
+      "path": "package.json",
+      "operation": "created",
+      "reason": "Pinned reproducible workspace configuration, security boundary, strict validation or CI pipeline"
+    },
+    {
+      "path": "packages/api-client/package.json",
+      "operation": "created",
+      "reason": "Shared runtime contracts/config, transport/UI or future platform/player interfaces"
+    },
+    {
+      "path": "packages/api-client/src/index.ts",
+      "operation": "created",
+      "reason": "Shared runtime contracts/config, transport/UI or future platform/player interfaces"
+    },
+    {
+      "path": "packages/contracts/package.json",
+      "operation": "created",
+      "reason": "Shared runtime contracts/config, transport/UI or future platform/player interfaces"
+    },
+    {
+      "path": "packages/contracts/src/config.ts",
+      "operation": "created",
+      "reason": "Shared runtime contracts/config, transport/UI or future platform/player interfaces"
+    },
+    {
+      "path": "packages/contracts/src/index.ts",
+      "operation": "created",
+      "reason": "Shared runtime contracts/config, transport/UI or future platform/player interfaces"
+    },
+    {
+      "path": "packages/core/package.json",
+      "operation": "created",
+      "reason": "Shared runtime contracts/config, transport/UI or future platform/player interfaces"
+    },
+    {
+      "path": "packages/core/src/index.ts",
+      "operation": "created",
+      "reason": "Shared runtime contracts/config, transport/UI or future platform/player interfaces"
+    },
+    {
+      "path": "packages/host-ui/package.json",
+      "operation": "created",
+      "reason": "Shared runtime contracts/config, transport/UI or future platform/player interfaces"
+    },
+    {
+      "path": "packages/host-ui/src/index.tsx",
+      "operation": "created",
+      "reason": "Shared runtime contracts/config, transport/UI or future platform/player interfaces"
+    },
+    {
+      "path": "packages/host-ui/src/style.css",
+      "operation": "created",
+      "reason": "Shared runtime contracts/config, transport/UI or future platform/player interfaces"
+    },
+    {
+      "path": "packages/platform/package.json",
+      "operation": "created",
+      "reason": "Shared runtime contracts/config, transport/UI or future platform/player interfaces"
+    },
+    {
+      "path": "packages/platform/src/index.ts",
+      "operation": "created",
+      "reason": "Shared runtime contracts/config, transport/UI or future platform/player interfaces"
+    },
+    {
+      "path": "packages/player/package.json",
+      "operation": "created",
+      "reason": "Shared runtime contracts/config, transport/UI or future platform/player interfaces"
+    },
+    {
+      "path": "packages/player/src/index.ts",
+      "operation": "created",
+      "reason": "Shared runtime contracts/config, transport/UI or future platform/player interfaces"
+    },
+    {
+      "path": "README.md",
+      "operation": "modified",
+      "reason": "Document actual M1 setup/evidence/status/FR paths or ignore generated assets and local secrets"
+    },
+    {
+      "path": "scripts/build.mjs",
+      "operation": "created",
+      "reason": "Reproducible local build/dev/testing/provenance or explicit future-platform/deploy gate"
+    },
+    {
+      "path": "scripts/deploy.mjs",
+      "operation": "created",
+      "reason": "Reproducible local build/dev/testing/provenance or explicit future-platform/deploy gate"
+    },
+    {
+      "path": "scripts/dev-smoke.mjs",
+      "operation": "created",
+      "reason": "Reproducible local build/dev/testing/provenance or explicit future-platform/deploy gate"
+    },
+    {
+      "path": "scripts/dev.mjs",
+      "operation": "created",
+      "reason": "Reproducible local build/dev/testing/provenance or explicit future-platform/deploy gate"
+    },
+    {
+      "path": "scripts/e2e.mjs",
+      "operation": "created",
+      "reason": "Reproducible local build/dev/testing/provenance or explicit future-platform/deploy gate"
+    },
+    {
+      "path": "scripts/integration.mjs",
+      "operation": "created",
+      "reason": "Reproducible local build/dev/testing/provenance or explicit future-platform/deploy gate"
+    },
+    {
+      "path": "scripts/inventory.mjs",
+      "operation": "created",
+      "reason": "Reproducible local build/dev/testing/provenance or explicit future-platform/deploy gate"
+    },
+    {
+      "path": "scripts/local-worker.mjs",
+      "operation": "created",
+      "reason": "Reproducible local build/dev/testing/provenance or explicit future-platform/deploy gate"
+    },
+    {
+      "path": "scripts/migrations.mjs",
+      "operation": "created",
+      "reason": "Reproducible local build/dev/testing/provenance or explicit future-platform/deploy gate"
+    },
+    {
+      "path": "scripts/platform-gate.mjs",
+      "operation": "created",
+      "reason": "Reproducible local build/dev/testing/provenance or explicit future-platform/deploy gate"
+    },
+    {
+      "path": "scripts/record.ps1",
+      "operation": "created",
+      "reason": "Reproducible local build/dev/testing/provenance or explicit future-platform/deploy gate"
+    },
+    {
+      "path": "scripts/security.mjs",
+      "operation": "created",
+      "reason": "Reproducible local build/dev/testing/provenance or explicit future-platform/deploy gate"
+    },
+    {
+      "path": "scripts/vite-shared.ts",
+      "operation": "created",
+      "reason": "Reproducible local build/dev/testing/provenance or explicit future-platform/deploy gate"
+    },
+    {
+      "path": "tests/fixtures/data.ts",
+      "operation": "created",
+      "reason": "Explicit test-only fixtures and meaningful DTO/transport/DO regression verification"
+    },
+    {
+      "path": "tests/fixtures/youtube.ts",
+      "operation": "created",
+      "reason": "Explicit test-only fixtures and meaningful DTO/transport/DO regression verification"
+    },
+    {
+      "path": "tests/integration/worker.ts",
+      "operation": "created",
+      "reason": "Explicit test-only fixtures and meaningful DTO/transport/DO regression verification"
+    },
+    {
+      "path": "tests/unit/api-client.test.ts",
+      "operation": "created",
+      "reason": "Explicit test-only fixtures and meaningful DTO/transport/DO regression verification"
+    },
+    {
+      "path": "tests/unit/contracts.test.ts",
+      "operation": "created",
+      "reason": "Explicit test-only fixtures and meaningful DTO/transport/DO regression verification"
+    },
+    {
+      "path": "tsconfig.base.json",
+      "operation": "created",
+      "reason": "Pinned reproducible workspace configuration, security boundary, strict validation or CI pipeline"
+    },
+    {
+      "path": "tsconfig.json",
+      "operation": "created",
+      "reason": "Pinned reproducible workspace configuration, security boundary, strict validation or CI pipeline"
+    },
+    {
+      "path": "types/assets.d.ts",
+      "operation": "created",
+      "reason": "Type declaration for SQL text imports"
+    },
+    {
+      "path": "vitest.config.ts",
+      "operation": "created",
+      "reason": "Pinned reproducible workspace configuration, security boundary, strict validation or CI pipeline"
+    },
+    {
+      "path": "wrangler.jsonc",
+      "operation": "created",
+      "reason": "Pinned reproducible workspace configuration, security boundary, strict validation or CI pipeline"
+    }
+  ],
+  "generatedEvidence": "docs/evidence/M1/** (command logs, JSON reports and browser screenshots)",
+  "ignoredBuildArtifacts": "dist/** and apps/*/dist/**, SHA256 recorded separately in inventory.json",
+  "unchangedReferences": [
+    "contracts/schema-reference.sql",
+    "contracts/config.example.json",
+    "seed/**",
+    "spikes/m0/**"
+  ]
+}

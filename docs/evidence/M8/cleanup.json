@@ -1,0 +1,17 @@
+{
+  "atUTC": "2026-12-08T20:36:06.297Z",
+  "scope": "Explicit fake20-day boundary + actual local SQLite DO alarm cleanup; no production time elapsed",
+  "before": {
+    "bytes": 73551,
+    "videos": 50,
+    "queries": 6
+  },
+  "after": {
+    "bytes": 0,
+    "videos": 0,
+    "queries": 0
+  },
+  "localDatabaseBytesAfter": 315392,
+  "physicalDiskShrunkClaim": false,
+  "actualCloudBillingMeasured": false
+}

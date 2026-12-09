@@ -1,0 +1,363 @@
+{
+  "atUTC": "2026-12-08T20:22:48.053Z",
+  "comparison": "SHA256 against preserved M6 inventory; source pack has no Git commit",
+  "changes": [
+    {
+      "path": "./.github/workflows/ci.yml",
+      "change": "modified",
+      "beforeSha256": "ae00d90477880080b99f40462e0f3bcdee3476834b373e136aaead06e252ebb5",
+      "afterSha256": "19c5b12f94fb24cb0167ff95afb32053c684291dffd197298a9bec009f9ba2e8",
+      "reason": "Route current CI evidence/artifact name to M7; full integration/e2e entrypoints now include M7. Remote CI not run."
+    },
+    {
+      "path": "./.github/workflows/windows.yml",
+      "change": "modified",
+      "beforeSha256": "c55e3a4f6a0255268774bff877d90ba509bcf174d100dbac4286061371deeb71",
+      "afterSha256": "a15d5d5ad5a6d829b9a75f8c14e930e655225a0a16d43399da6ed4d401232f7c",
+      "reason": "Route current native-runner evidence upload to M7; existing M6 installer workflow not dispatched or treated as PASS."
+    },
+    {
+      "path": "./apps/web/index.html",
+      "change": "modified",
+      "beforeSha256": "ee5af2b8ba2ea1ec2c04af5330e2e656674b6504494d462f1d78c7556018cb8d",
+      "afterSha256": "1f942a24ad877f009c2d46f0aa7cf131cc740a25019a7ae181a847f980cff242",
+      "reason": "Controller title replacing M1 scaffold, retain Vietnamese viewport/referrer and build CSP."
+    },
+    {
+      "path": "./apps/web/package.json",
+      "change": "modified",
+      "beforeSha256": "48704963f6bd524515baa7f0cea6887f68aa745dc068845f42a21ee5cdb7a65d",
+      "afterSha256": "b10a43be2dd47f327fcf7ace3bec02dbe18bcb3c3479bdaeed2901fc7f553b75",
+      "reason": "Use contracts/core/api-client directly; remove host-ui dependency to separate Controller from host/player."
+    },
+    {
+      "path": "./apps/web/src/main.tsx",
+      "change": "modified",
+      "beforeSha256": "9836ed745048f1130885321eb640ce66bfc557f4f69fe8ed336af0fd22023934",
+      "afterSha256": "2e68b7d999dbf409b903e2e79ab2f0fb932000086c79d17477ec34f9ae6405c7",
+      "reason": "Consume and strip fragment/query once before network, launch actual Web Controller instead of scaffold."
+    },
+    {
+      "path": "./apps/web/src/session.ts",
+      "change": "created",
+      "beforeSha256": null,
+      "afterSha256": "82dc40762ae4dc3d9c3de1251d22ae8723f97835b75eec0b40158ea3f39925bd",
+      "reason": "Validated QR/room entry and snapshot/version-bound move helper; no credential persistence."
+    },
+    {
+      "path": "./apps/web/src/web.css",
+      "change": "created",
+      "beforeSha256": null,
+      "afterSha256": "fb68a7d8bd085c233334525710d75ed57cb3919a7414be52f2df815e7dcdec38",
+      "reason": "W01-W05 dark responsive mobile/tablet tabs and desktop split,44px controls, scroll/focus/dialog/pointer handles."
+    },
+    {
+      "path": "./apps/web/src/web.tsx",
+      "change": "created",
+      "beforeSha256": null,
+      "afterSha256": "a53afb28f27b3b41795aa95c6a6c18020644b265520499f8adf24eeb6b8be581",
+      "reason": "Full real join/cookie/refresh/terminal/search/quota/queue controls, ACK versus observed, cancellation/offline/no replay and pointer drag."
+    },
+    {
+      "path": "./apps/worker/src/index.ts",
+      "change": "modified",
+      "beforeSha256": "5b22e8fe829c3c951a72da8af323db1fb981f3ebc9416fe4a720ffaebd39e6fe",
+      "afterSha256": "c11f4f9fe7e7182df5851ae91472f7d30572f4774ccd699f6ffcf0994e701f17",
+      "reason": "Allow official Web thumbnail images and explicitly forbid Web frames/media. No API auth/CORS/CSRF/authority changes."
+    },
+    {
+      "path": "./docs/09_TRACEABILITY.md",
+      "change": "modified",
+      "beforeSha256": "88209f0d0366c2bb979f3ed3d178685e031654e8a1cf684923b3723573ed2f2c",
+      "afterSha256": "8ef90500c1f5f06996db4daf295b59bd540579ea8807c2563dbcaa8079a39dbd",
+      "reason": "Append actual M7 module/API/test paths, local TLS/browser evidence and public/native limits."
+    },
+    {
+      "path": "./docs/ADR-0008-M7-WEB.md",
+      "change": "created",
+      "beforeSha256": null,
+      "afterSha256": "d719f84b27864bbe33927cbb601d297721101d85c7e02079e1b5c7c87e2dbce8",
+      "reason": "Record cookie/same-origin/QR/transport/UI decisions and honest test versus live boundaries."
+    },
+    {
+      "path": "./docs/IMPLEMENTATION_STATUS.md",
+      "change": "modified",
+      "beforeSha256": "ebe3a18c0444e42cd0d8cc537f6645af4f221f07fdcd15d0e0985d57bd8562d8",
+      "afterSha256": "edb13953f0ee95a7b3a284cfbe82b660ac5af7e84c5a3d5d2b1d51ee9c645836",
+      "reason": "Record M7 local checks and partial acceptance, preserve older snapshots and native/cloud blockers."
+    },
+    {
+      "path": "./docs/M7_REPORT.md",
+      "change": "created",
+      "beforeSha256": null,
+      "afterSha256": "c8f437ccf05327d78bdc84e7f2714db303ca220672c5d09816705b8f053ecd2b",
+      "reason": "Mandatory files/reasons/commands/exits/tests/screenshots/failures/blockers report; stop before M8."
+    },
+    {
+      "path": "./docs/M7_SETUP.md",
+      "change": "created",
+      "beforeSha256": null,
+      "afterSha256": "fa68c42663da2a19cabb66869cae53763b9a544404ee867bfcc32e6b0834d5c7",
+      "reason": "Exact local/test commands, actual TLS verification prerequisites, user flows and pending owner acceptance protocol."
+    },
+    {
+      "path": "./package-lock.json",
+      "change": "modified",
+      "beforeSha256": "8d5891d56161a65c9444a37146e6964f2e52a029b975a7fb8515a08d287752f8",
+      "afterSha256": "16d23c4382802c27d5b714f04a71f690e466a71646335cb0790322d831681e90",
+      "reason": "Update version/workspace dependency edges and explicit existing ws8.23.1 dev pin; preserve prior external pins."
+    },
+    {
+      "path": "./package.json",
+      "change": "modified",
+      "beforeSha256": "d0bbb1c8c73447328acb2194bdb89f92b8adaa7367baa0eab78541f371fc59e8",
+      "afterSha256": "a7aa48b6842bee1a0e1a702a559a9fd6ad152753dd6923a3d330e652aa6cd913",
+      "reason": "M7 version/test:web command and pinned test-only ws8.23.1 client, no production WS replacement."
+    },
+    {
+      "path": "./packages/api-client/src/index.ts",
+      "change": "modified",
+      "beforeSha256": "1b3323fbec1e0f3885bb805726a265e3623044b14c22cc6ebef5079aac793059",
+      "afterSha256": "ef219670bb9a03d664098334524cc0eecc20410fc6fd627c9918f7cd0383befa",
+      "reason": "Export dedicated Web facade."
+    },
+    {
+      "path": "./packages/api-client/src/web.ts",
+      "change": "created",
+      "beforeSha256": null,
+      "afterSha256": "5655218f3ef97ed255eb8aa56fc24d0bf22eea5f9a9ae7d005ceac130476598e",
+      "reason": "Runtime-validated cookie-only same-origin join/leave/search/playlist/quota facade with bounds, cancellation and no blind retry."
+    },
+    {
+      "path": "./packages/core/src/index.ts",
+      "change": "modified",
+      "beforeSha256": "c09c9c8d4189e4f59d56d924a3d85e9923a4caf30f2acd48f8c31a209cff708f",
+      "afterSha256": "99f502f113e9404e0aa4cafc2c8014232e876dc8638a668f2542eb9e0110fbcb",
+      "reason": "Current health/build version2.2.0-m7."
+    },
+    {
+      "path": "./README.md",
+      "change": "modified",
+      "beforeSha256": "491d151f904188c08f1bf37dae661e2e025b9ef4a7a7794878b0b7251211fbc9",
+      "afterSha256": "7b20d7d4703544845f489366a163e1ad68c2257556592b2d198cf3bc6b4e216d",
+      "reason": "Current Web implementation, exact commands/local proof and outstanding native/cloud/physical/account gates."
+    },
+    {
+      "path": "./scripts/build.mjs",
+      "change": "modified",
+      "beforeSha256": "6269153e3113fd182a86a632f847a4886df6dd650dd0a77a8c3beb577a089a8c",
+      "afterSha256": "ce3ff27869ef60ff981bed7773dd27140528168eee6bde38062c0d8cae972e3e",
+      "reason": "Correctly identify Web Controller implementation in build output; native/media acceptance separate."
+    },
+    {
+      "path": "./scripts/desktop-audit.mjs",
+      "change": "modified",
+      "beforeSha256": "f93b0bb6d2b0215d6b995426d0935525c873afa0d7a7b43bfef40a123a44d5ed",
+      "afterSha256": "3edc444bd3e4523c116f9c4adcabaf3b4ac9276f3e0dd640fad0e2901dc3e23c",
+      "reason": "Route current desktop-audit.mjs evidence to M7; original behavior/assertions/native limits retained, older M0-M6 evidence preserved."
+    },
+    {
+      "path": "./scripts/desktop-e2e.mjs",
+      "change": "modified",
+      "beforeSha256": "aad01614a8c99a223db2a4d634e470b09688be05477ab700c0b6d84ce08dcc1b",
+      "afterSha256": "67b8b69faf41118084ebeac7881829297da559bbf8ccf0a255fa47edcdd21d6e",
+      "reason": "Route current desktop-e2e.mjs evidence to M7; original behavior/assertions/native limits retained, older M0-M6 evidence preserved."
+    },
+    {
+      "path": "./scripts/desktop-integration.mjs",
+      "change": "modified",
+      "beforeSha256": "2124a6cd73fbc32595ba544534982c2846596f34899b2d8be631e57e99bf6fd4",
+      "afterSha256": "76262517a353e801872ca381623026a23f30e8a03c9655a08c934d59eb22742c",
+      "reason": "Route current desktop-integration.mjs evidence to M7; original behavior/assertions/native limits retained, older M0-M6 evidence preserved."
+    },
+    {
+      "path": "./scripts/desktop-native.mjs",
+      "change": "modified",
+      "beforeSha256": "b7f48f5add5e2bf4d00b9f156db1bb7acb9bce3d1c04807f712ff9b2d1d934c8",
+      "afterSha256": "127deb2abf6f3ac1a4777bc6a7a348cc1747d1232918dca8d47cfaeb712880a9",
+      "reason": "Route current desktop-native.mjs evidence to M7; original behavior/assertions/native limits retained, older M0-M6 evidence preserved."
+    },
+    {
+      "path": "./scripts/desktop-package-test.mjs",
+      "change": "modified",
+      "beforeSha256": "59bdf433dc22f26b3f14ff92b72628a8da5e08640be9ca3741e933670ec00bb0",
+      "afterSha256": "b05f01ca47adf9fa71bcb73f7526f6cb4c3772ec2790fe6416b105daea05e8c3",
+      "reason": "Route current desktop-package-test.mjs evidence to M7; original behavior/assertions/native limits retained, older M0-M6 evidence preserved."
+    },
+    {
+      "path": "./scripts/desktop-preflight.ps1",
+      "change": "modified",
+      "beforeSha256": "2e594c623cd7decb117e44e17a1270cc2ac12904cb309fc6767320a24d5caf23",
+      "afterSha256": "b367323f61b12b497e5dcf5b3aaf95d1d04623efc1406e35208086848ddfca79",
+      "reason": "Route current desktop-preflight.ps1 evidence to M7; original behavior/assertions/native limits retained, older M0-M6 evidence preserved."
+    },
+    {
+      "path": "./scripts/dev-smoke.mjs",
+      "change": "modified",
+      "beforeSha256": "e374fe9d36f10d28e8e9e06a924e8be3f455f44dfdd3495caac7524f4820e13b",
+      "afterSha256": "f0e8c1f799fe652bcafdcd7908fb7cc2b38f2a589f5db8fb097843da4933eea4",
+      "reason": "Route current dev-smoke.mjs evidence to M7; original behavior/assertions/native limits retained, older M0-M6 evidence preserved."
+    },
+    {
+      "path": "./scripts/e2e.mjs",
+      "change": "modified",
+      "beforeSha256": "d897da026df188da8db07401293cc3870f6c770cb7d1d77b3bb0f47e5f7eb7df",
+      "afterSha256": "fd651fcdace4cb6f312ab549c0e92066751f2cfee12caf348afd9f2e0fcc103d",
+      "reason": "Replace obsolete two Web shell cases with ten full actual-network Web scenarios; retain seventeen host/player regressions."
+    },
+    {
+      "path": "./scripts/integration.mjs",
+      "change": "modified",
+      "beforeSha256": "ee3d63c6e1c416fb12ba841fc7dec36cd1785fd9bfdbf88244b00fc7f3cdb2f6",
+      "afterSha256": "4cbd3949353ac1df51339cf4bda72df1a27f7fbf2f89025ca791db91d875f4b9",
+      "reason": "Append six verified HTTPS/WSS network cases after94 existing actual SQLite DO scenarios."
+    },
+    {
+      "path": "./scripts/inventory.mjs",
+      "change": "modified",
+      "beforeSha256": "87f4d497a043c0c94c5206fd794e2ff6a3269a865b17282622ad613ba2f4d538",
+      "afterSha256": "a590361a36d037fa860576f7aca4bd24577b541d93289a70b019423cc652cbcb",
+      "reason": "M7 source/build hashes and actual installed ws version alongside retained pins."
+    },
+    {
+      "path": "./scripts/local-worker.mjs",
+      "change": "modified",
+      "beforeSha256": "e545acb185194910c9eb63d4c85c05961b4438a20f4033771feac6337f8c55e5",
+      "afterSha256": "6f28d70a1aeb8ca99164a8efecc698c417d79ae09fa45bb3774cd57109dc1a11",
+      "reason": "Current M7 readiness version and owned-worker evidence destination."
+    },
+    {
+      "path": "./scripts/m7-test-runtime.mjs",
+      "change": "created",
+      "beforeSha256": null,
+      "afterSha256": "f96b77f28549e7fc37bd25dca757675cfb5b4a3c1fed99c947269cd218a03e4c",
+      "reason": "Private fixture owner/provider/clock/assets setup with actual local Miniflare network and isolated ephemeral TLS certificate."
+    },
+    {
+      "path": "./scripts/package-win.mjs",
+      "change": "modified",
+      "beforeSha256": "ac4dc965fd7921b42133c2ad86cb3698287ae041273918516ccec2ce75a8ecce",
+      "afterSha256": "1f188ff61704d9485c1bd07aaf8ad8673649bcba6412129a23066369d42dcba2",
+      "reason": "Route current package-win.mjs evidence to M7; original behavior/assertions/native limits retained, older M0-M6 evidence preserved."
+    },
+    {
+      "path": "./scripts/playback-e2e.mjs",
+      "change": "modified",
+      "beforeSha256": "563eac3b857e29ad4bd2dd00ceecce4a304cf34544d927fec8e062602af40853",
+      "afterSha256": "d60cfd5224f5ac4263131d919e70706ba61e3173c22726b2a43f886654698e43",
+      "reason": "Route current playback-e2e.mjs evidence to M7; original behavior/assertions/native limits retained, older M0-M6 evidence preserved."
+    },
+    {
+      "path": "./scripts/playback-integration.mjs",
+      "change": "modified",
+      "beforeSha256": "2263525406cb79a0817230f25b1a6f09f084a02f952de74d41805c211a8e196d",
+      "afterSha256": "493cc290117872a85a855d2b18a180ce185a3c2986ac757e9ffa091eddd1ace8",
+      "reason": "Route current playback-integration.mjs evidence to M7; original behavior/assertions/native limits retained, older M0-M6 evidence preserved."
+    },
+    {
+      "path": "./scripts/record.ps1",
+      "change": "modified",
+      "beforeSha256": "bb232f23503d6ec4803383865c2d1c031cce4a826104e97d16a07d36fc325f8f",
+      "afterSha256": "2a3bbf08f91c6f607be1051b96b256a4a6d134081f535b1aa9d87b52f4da394a",
+      "reason": "Record command UTC/arguments/cwd/child exits/logs under M7, preserving all older evidence."
+    },
+    {
+      "path": "./scripts/room-integration.mjs",
+      "change": "modified",
+      "beforeSha256": "c24a8f4cae3f4f38acdb6f3937e19f7013085789fd80b49b01a7ba2624a768f3",
+      "afterSha256": "0d331a2387210ab39db2a4308decf3174599af1578eba3e4cdff5a24703ce9db",
+      "reason": "Route current room-integration.mjs evidence to M7; original behavior/assertions/native limits retained, older M0-M6 evidence preserved."
+    },
+    {
+      "path": "./scripts/scaffold-integration.mjs",
+      "change": "modified",
+      "beforeSha256": "e12e93d14d8677f3ea403b4910591dd8c9403d66c39f1133b6abaec5a34853dd",
+      "afterSha256": "eae92953513aff7b256737fce88e34ed6f29e2e66f7ced0f5304c18b45f71eb4",
+      "reason": "Keep thirteen schema/FTS/auth regressions, expect current health version and output M7."
+    },
+    {
+      "path": "./scripts/search-integration.mjs",
+      "change": "modified",
+      "beforeSha256": "5d370d38689e6506ed3ce2953efae70de9062ae133365cffb0702696216fe11b",
+      "afterSha256": "6ea3cda0b3f4e2e15dea80d2932ae280f5598bca745ba6aa308ff5974a196576",
+      "reason": "Route current search-integration.mjs evidence to M7; original behavior/assertions/native limits retained, older M0-M6 evidence preserved."
+    },
+    {
+      "path": "./scripts/security.mjs",
+      "change": "modified",
+      "beforeSha256": "f0f5b62cd1fb7dd9b67f82a7cdd90c5352efc9371dbc48d4bebc9b8428b400e2",
+      "afterSha256": "e8c0a923555d9fb98399519ed4c143c69f52d82a8ed728fb543d18a810f869bf",
+      "reason": "M7 text/bundle/secret scan, Web frame/media policy and no browser secret-storage/host-player import assertions."
+    },
+    {
+      "path": "./scripts/tv-e2e.mjs",
+      "change": "modified",
+      "beforeSha256": "da438a328900d9b08248fe49528f01d772618de23b430e366146abb336fc821e",
+      "afterSha256": "927fae731f7f9b6c960c77a83841b944638562a73a385a2e9892517117701561",
+      "reason": "Route current tv-e2e.mjs evidence to M7; original behavior/assertions/native limits retained, older M0-M6 evidence preserved."
+    },
+    {
+      "path": "./scripts/tv-package-test.mjs",
+      "change": "modified",
+      "beforeSha256": "a6fd4be778d1fae8b2b103f80897cfd3105e5063a372aee9a3d12ba2caa9cfff",
+      "afterSha256": "3edfdec158655e84e1c2c8528e9aeb60f26b616abe474164f1416e824c744446",
+      "reason": "Route current tv-package-test.mjs evidence to M7; original behavior/assertions/native limits retained, older M0-M6 evidence preserved."
+    },
+    {
+      "path": "./scripts/tv-preflight.ps1",
+      "change": "modified",
+      "beforeSha256": "70a45bc772285c927bdc205701446729daa7fc2890af4c7f9077f2a2c8741325",
+      "afterSha256": "a02095545117b229acdf13c9d41cabc7f6834bc958ed05870293a8aa118b43f0",
+      "reason": "Route current tv-preflight.ps1 evidence to M7; original behavior/assertions/native limits retained, older M0-M6 evidence preserved."
+    },
+    {
+      "path": "./scripts/vite-shared.ts",
+      "change": "modified",
+      "beforeSha256": "a37fdf859b2aa3d78558c6c998c0e56db4cb9202a102d3372fd5e6404e3c6743",
+      "afterSha256": "efd041c48c0ad209e8f187442221993025cfde05b79dd7e15cb53f44b02e582a",
+      "reason": "Web official-thumbnail CSP and explicit frame/media none while retaining host player allowlist."
+    },
+    {
+      "path": "./scripts/web-e2e.mjs",
+      "change": "created",
+      "beforeSha256": null,
+      "afterSha256": "eef27113e85c80f59aa53ec6dbce4f45eab24a811475c63863aaa383b70c14b9",
+      "reason": "Ten actual built-browser HTTP/WS scenarios: responsive/key/touch/joins/slots/search/quota/controls/drag/races/offline/terminal/security."
+    },
+    {
+      "path": "./scripts/web-integration.mjs",
+      "change": "created",
+      "beforeSha256": null,
+      "afterSha256": "a8f65b9ac11ec07fc5badb3989a20608069285f2a983eb2a76d27905ad0b81eb",
+      "reason": "Six actual certificate-verified HTTPS/WSS cases, CA rejection, auth/origin/replay/concurrency/315-minute fake-clock lifetime; no TLS bypass."
+    },
+    {
+      "path": "./tests/integration/m7-worker.ts",
+      "change": "created",
+      "beforeSha256": null,
+      "afterSha256": "06437afaf2c746df8136fb8ad33bf74c7e1df552d371fb41ec87cadb842c75b6",
+      "reason": "Test-only wall-clock subclasses avoid frozen rate windows in browser tests; explicit fake-clock boundary remains isolated."
+    },
+    {
+      "path": "./tests/unit/web.test.ts",
+      "change": "created",
+      "beforeSha256": null,
+      "afterSha256": "6a4c7b0f1af6fa715c16cb30ee87f04c0e5af015a497db2aba2e0d9f41f66f10",
+      "reason": "Six meaningful QR/path/origin/cookie/strict response/nonce/move version tests."
+    },
+    {
+      "path": "./vitest.config.ts",
+      "change": "modified",
+      "beforeSha256": "c9f725f26d3c464c8a59f7c5c24877c03dcf73a08708232312e799f20ea82eb1",
+      "afterSha256": "19bc97cbad1bea4896a53ae5d21938751be06f9feffeddc865495b9d7ae3a82e",
+      "reason": "Write current unit evidence to M7 without rewriting history."
+    }
+  ],
+  "removed": [],
+  "sourceFiles": 237,
+  "productArtifacts": 18,
+  "unchangedBaselineSourceFilesVerified": 187,
+  "protectedCriticalSourceFilesVerified": 79,
+  "historicM6EvidenceVerified": 72,
+  "note": "Generated M7 logs/results/fixtures/screenshots/finalizer excluded from product source inventory; failure evidence retained."
+}

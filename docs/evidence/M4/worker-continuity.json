@@ -1,0 +1,8 @@
+{
+  "atUTC": "2026-12-08T08:12:36.239Z",
+  "status": "PASS",
+  "scope": "Worker byte-for-byte unchanged after client-only generation fix; 89-case backend integration remains applicable",
+  "workerSHA256": "54e7e28dbe5fa1eb9f03937e4155a3e354b6db9b45ffe7a14b3cdd30b83ffb18",
+  "baselineInventory": "docs/evidence/M4/pre-generation-inventory.json",
+  "integrationEvidence": "docs/evidence/M4/integration-final.log"
+}

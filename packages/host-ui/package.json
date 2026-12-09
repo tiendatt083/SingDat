@@ -1,0 +1,22 @@
+{
+  "name": "@karaoke/host-ui",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.tsx",
+    "./style.css": "./src/style.css",
+    "./playback": "./src/playback.tsx",
+    "./tv": "./src/tv.tsx"
+    ,"./desktop.css": "./src/desktop.css"
+  },
+  "dependencies": {
+    "@karaoke/api-client": "0.0.0",
+    "@karaoke/core": "0.0.0",
+    "@karaoke/platform": "0.0.0",
+    "react": "19.3.1",
+    "@karaoke/player": "0.0.0",
+    "@karaoke/contracts": "0.0.0",
+    "qrcode": "1.5.4"
+  }
+}

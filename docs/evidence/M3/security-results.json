@@ -1,0 +1,10 @@
+{
+  "atUTC": "2026-12-08T06:43:08.323Z",
+  "status": "PASS",
+  "scope": "M3 repository text, bundles and logs; excludes local secrets, dependencies, binary storage and isolated M0 tree",
+  "scannedFiles": 290,
+  "findings": [],
+  "productionFixtureImports": 0,
+  "nativeElectronSecurityRuntime": "NOT TESTED",
+  "acceptanceT34": "PARTIAL only"
+}

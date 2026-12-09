@@ -1,0 +1,362 @@
+{
+  "atUTC": "2026-12-08T09:26:35.913Z",
+  "comparison": "SHA256 vs preserved M4 inventory; source pack has no Git commit",
+  "changes": [
+    {
+      "path": "./.github/workflows/ci.yml",
+      "change": "modified",
+      "beforeSha256": "b59f8e7755db3924e9598a0730cabd021da5c0dee1a9111d87f2af9b5c04cd71",
+      "afterSha256": "ac1ce61306ef8c23b7725c92790cfd89c5cb2553e0ae74687f56421a294317c5",
+      "reason": "M5 evidence destination, full TV browser and packaging checks; remote CI not run."
+    },
+    {
+      "path": "./apps/tv/index.html",
+      "change": "modified",
+      "beforeSha256": "6535a11022b5e6aca9939b71bed27c6278e356bc27dc7913162d4440f025a92a",
+      "afterSha256": "4e082e6305f5cb1ede66339b4e7a8094f1fa114401143839953547e8d4003527",
+      "reason": "Replace scaffold document title, retain strict CSP/referrer."
+    },
+    {
+      "path": "./apps/tv/src/main.tsx",
+      "change": "modified",
+      "beforeSha256": "d3fc9adf0f15aa404ab7eb5ed3fe46e65dad32377a73d9e08687a6e37024fd18",
+      "afterSha256": "e866e8851dbcc163e1cfd40185e6e82f842f4473b9f4eb9e8972491b46116a50",
+      "reason": "Launch actual TV host UI and platform; polyfills first, no auto room/search."
+    },
+    {
+      "path": "./apps/tv/src/polyfills.ts",
+      "change": "created",
+      "beforeSha256": null,
+      "afterSha256": "0ac119a6302a0843e3f16945c4afdd3feb79e034215f896962144fa609b341e3",
+      "reason": "Provide globals needed by pinned dependencies on Chromium69 target."
+    },
+    {
+      "path": "./apps/tv/tizen/config.xml.template",
+      "change": "created",
+      "beforeSha256": null,
+      "afterSha256": "2c900b8c7b68b51c44f8f80b27ea1e343a1a75df9edfa30bfebb73c8708bb254",
+      "reason": "Tizen5.5 local candidate manifest, least privilege and explicit origins; identity gate pending."
+    },
+    {
+      "path": "./apps/tv/tizen/icon.png",
+      "change": "created",
+      "beforeSha256": null,
+      "afterSha256": "77de13b5522edfeca8826f7bb5492781adba7b1e8f27667e2df30e686e141efd",
+      "reason": "Original deterministic512px launcher PNG artwork."
+    },
+    {
+      "path": "./apps/tv/tizen/package.example.json",
+      "change": "created",
+      "beforeSha256": null,
+      "afterSha256": "8b411aa418a06c9ca61b03841bd1a9829f9f470ed5edd1f1bb3e99b368212dd6",
+      "reason": "Null owner origin/SDK identity; no invented registration."
+    },
+    {
+      "path": "./apps/worker/src/index.ts",
+      "change": "modified",
+      "beforeSha256": "0c9ea4b24bedaec1d97a31284d0dcd7c5d6da87485b79c343b64b59e8f9b64e2",
+      "afterSha256": "37501fa5b8c5ee0d410502e59fc990f4d5c1dd220caee68a9d3db230d26476d2",
+      "reason": "Host-only CSP QR data URL and official thumbnail origins; auth/Origin remain strict."
+    },
+    {
+      "path": "./docs/09_TRACEABILITY.md",
+      "change": "modified",
+      "beforeSha256": "0a51ba7df5e91c67e71785ebfa818c1c0850c78df31f99fa68a9fa9e0ceaec01",
+      "afterSha256": "f0586460316676c3840e2e15c1c73eaa0a019568f0086ae22ea3c466688e37cb",
+      "reason": "Append M5 actual modules/API/test paths and native limits."
+    },
+    {
+      "path": "./docs/ADR-0006-M5-TV.md",
+      "change": "created",
+      "beforeSha256": null,
+      "afterSha256": "de698def034ca213bf8eba5e016311c6ac5f71e58f96e3c1a69ffd3a0f39b393",
+      "reason": "Document TV architecture/storage/legacy strategy and unresolved native surface."
+    },
+    {
+      "path": "./docs/IMPLEMENTATION_STATUS.md",
+      "change": "modified",
+      "beforeSha256": "340ddf2e5c8964126c4fed031b176b3cbcfc4aa1bb4577be14f0abbe4a117660",
+      "afterSha256": "b7ca29635365ee2438ceb10e2b9e3a06038aff92668890d82c4f77bebc93dd0a",
+      "reason": "Record M5 local checks and physical/native BLOCKED gate, stop before M6."
+    },
+    {
+      "path": "./docs/M5_COMPATIBILITY.md",
+      "change": "created",
+      "beforeSha256": null,
+      "afterSha256": "edac3e772e6413cb049ce4ddf5e1d9f204544d948464fac62047d385fb2f3cb4",
+      "reason": "Separate browser/build evidence from T26/T27/T28/T36 device proof."
+    },
+    {
+      "path": "./docs/M5_REPORT.md",
+      "change": "created",
+      "beforeSha256": null,
+      "afterSha256": "f80f5c0672efd346d3f3344278c167196e8f461f81e4d6a297c075f6d50a5f13",
+      "reason": "Mandatory changes/commands/exits/tests/screenshots/failures/blockers report."
+    },
+    {
+      "path": "./docs/M5_SETUP.md",
+      "change": "created",
+      "beforeSha256": null,
+      "afterSha256": "08ed9eff4860d74aacd4a384daccfdaf1cb63d251beba7aad4d65359c8625902",
+      "reason": "Reproduce local checks and conditional owner packaging/device protocol."
+    },
+    {
+      "path": "./package-lock.json",
+      "change": "modified",
+      "beforeSha256": "d84547eb2eb879bd6e04796bc2d143fd2fcd9a5d6d581649e4ad71c710d43e67",
+      "afterSha256": "a556dac0d27f788165604a7aa1bd33fec2123fe12e606d507aa18ee8dcebc09c",
+      "reason": "Root version and existing workspace dependency edges; installed external version audit unchanged."
+    },
+    {
+      "path": "./package.json",
+      "change": "modified",
+      "beforeSha256": "b657b1b0bfdfa7d84bb787237b3886cbf9c300702ee8b8cdf0c2b45461c3cc49",
+      "afterSha256": "92683d186dbf56ebcbde238e1bb2809dc50f5c524feb8f5c15d8199336b56b24",
+      "reason": "Version M5 and explicit TV testing/prepare/package commands."
+    },
+    {
+      "path": "./packages/api-client/src/host.ts",
+      "change": "created",
+      "beforeSha256": null,
+      "afterSha256": "2943cbc7856afe166034c1d9743893fa04dd5b02a8bd48da46f9b7525ca668ff",
+      "reason": "Bounded typed host HTTP facade; no operator credentials/retries/fixtures."
+    },
+    {
+      "path": "./packages/api-client/src/index.ts",
+      "change": "modified",
+      "beforeSha256": "16c8ccabdc2b96e9001bd38d5b57fd1f662d8a5d590cefdd45aa973f77a46a2a",
+      "afterSha256": "1b3323fbec1e0f3885bb805726a265e3623044b14c22cc6ebef5079aac793059",
+      "reason": "Export the host facade for TV."
+    },
+    {
+      "path": "./packages/core/src/index.ts",
+      "change": "modified",
+      "beforeSha256": "25528e94da604aa7ca1add8729b51e782bd7fc03c7a5238a860dc5a095916853",
+      "afterSha256": "20482b56c4fd65316c48f6f252089a42834d090e603263ce0cd2bc08a282e954",
+      "reason": "Update service/build version to M5."
+    },
+    {
+      "path": "./packages/host-ui/package.json",
+      "change": "modified",
+      "beforeSha256": "cb1b1ab15eccc2e78bb745a1cfc0a46f36f43e988513e39d915c988d4d138c17",
+      "afterSha256": "6935687b4941a4fd8d3a7069fc806a15176f0f99900a30ab44ee40cdb774267f",
+      "reason": "Expose TV app and declare existing qrcode/contracts workspace dependencies."
+    },
+    {
+      "path": "./packages/host-ui/src/playback.tsx",
+      "change": "modified",
+      "beforeSha256": "28a7e600db818abbb5f6aa1c07db7f242f040ea0653b162ab3f8211f35ef5631",
+      "afterSha256": "948ddf4d4813f40a800eb0d3437b141af72b559c448212689730716341402676",
+      "reason": "Use latest visibility when asynchronous player creation completes."
+    },
+    {
+      "path": "./packages/host-ui/src/tv.css",
+      "change": "created",
+      "beforeSha256": null,
+      "afterSha256": "a5ae412215d6177828b45e39905c50048bc97fee7b5dbb56e446adf2d1d3f0c3",
+      "reason": "Safe TV typography/focus/layout/scroll and outside-player controls at720/1080."
+    },
+    {
+      "path": "./packages/host-ui/src/tv.tsx",
+      "change": "created",
+      "beforeSha256": null,
+      "afterSha256": "a412ffe2c58f4a7e635424c456b99e8c9f5409a1717957794bae4d823b91dcf6",
+      "reason": "H00-H08 real API/realtime/QR/search/queue/admin/settings/errors/terminal integration."
+    },
+    {
+      "path": "./packages/platform/package.json",
+      "change": "modified",
+      "beforeSha256": "15bc530bf742a07baf6682ce0a9a1fade4b7c9e4a09e067c5ad61ad78b60c7a1",
+      "afterSha256": "3a3a833ea35ec8daced65a300e7712ac7608ef2552897358b6674d74c362ef09",
+      "reason": "Export TV-specific platform adapter separately."
+    },
+    {
+      "path": "./packages/platform/src/tv.ts",
+      "change": "created",
+      "beforeSha256": null,
+      "afterSha256": "8fd6e174e708a77f8983e878a2195c062dc00b2f23c3522332025dccbae50c0f",
+      "reason": "Encrypted origin storage/lifecycle and D-pad/Back/IME/modal focus graph."
+    },
+    {
+      "path": "./README.md",
+      "change": "modified",
+      "beforeSha256": "10f5390977ce3759c4aee9b8d148decbf31a4634d95bcf3dc19abe73be2e8b0c",
+      "afterSha256": "de4906b3325e5397a562dbfeec95fc2114c4aed28de2a6e7df09b648bc0a7d04",
+      "reason": "Current TV implementation, run commands and incomplete native/cloud gates."
+    },
+    {
+      "path": "./scripts/build.mjs",
+      "change": "modified",
+      "beforeSha256": "3a3c2d4fe73fe623bddcb54da11b1da01cfa21e83509371d5876dbc516588f8a",
+      "afterSha256": "0522b74543bbae16aa99ddbaec0d944ebd38a3efaae817c49d3bb4985c78a995",
+      "reason": "Build TV host assets and accurately label scaffold/native limits."
+    },
+    {
+      "path": "./scripts/dev-smoke.mjs",
+      "change": "modified",
+      "beforeSha256": "2510ea582ccb2ee63d63bf8cb47aacdfb74c2f05ee5d2e04943097eeb1fd8991",
+      "afterSha256": "68a9ca95e12b800dbb2324ed2aad5011e15d3f423a070da675b6fd98b29d8336",
+      "reason": "Write current smoke evidence to M5."
+    },
+    {
+      "path": "./scripts/e2e.mjs",
+      "change": "modified",
+      "beforeSha256": "a0d328ba9369aff999c81328d1e668f0c8ec7675cfa21d2a7921a1f4379345c4",
+      "afterSha256": "18b31208e6c0b56db5cc336279eda8d7e04d850b90dcdab026d67daeffadd665",
+      "reason": "Keep Web/Desktop shell regressions, use full TV suite in place of obsolete TV scaffold test."
+    },
+    {
+      "path": "./scripts/inventory.mjs",
+      "change": "modified",
+      "beforeSha256": "a0f365684225bdde198584b0ad3a00902f6536e7ca0b4ca07635ecc00b11af97",
+      "afterSha256": "04985fe0513c4c74c4697b0499d1dce8d8ea94dd63d2a079f689996fdf780e7d",
+      "reason": "Write M5 source/product/version hash inventory."
+    },
+    {
+      "path": "./scripts/local-worker.mjs",
+      "change": "modified",
+      "beforeSha256": "dddd3afa2ed8ddecd639d4bcc53f2b8979b44e3a695bbff64d1a8dd5cd84a536",
+      "afterSha256": "aa9006acf239bfc084eae0e9814fc1075d80f3e25ef5b43e6855fc567112c99d",
+      "reason": "Current-version readiness and M5 owned-process logs."
+    },
+    {
+      "path": "./scripts/package-tv.ps1",
+      "change": "created",
+      "beforeSha256": null,
+      "afterSha256": "4276f22c25cb726d3c144a74db1aaf62b2aad2d7a96195ccc37ee47b119a84ac",
+      "reason": "Sign only using existing SDK/profile/config; never create account/cert/install."
+    },
+    {
+      "path": "./scripts/playback-e2e.mjs",
+      "change": "modified",
+      "beforeSha256": "b5423adfee2ce1911e252e8f8319bf8102addf649dc51130f11451a86bb217f0",
+      "afterSha256": "773d3c97243cd687deab17bd22ead48b674709162d4ff767f80195aa3bc9560f",
+      "reason": "Preserve M4 player regressions and emit current evidence under M5."
+    },
+    {
+      "path": "./scripts/playback-integration.mjs",
+      "change": "modified",
+      "beforeSha256": "a9ba3af83d5b60c9c2b1bf79e45d6ba3a3e385e8f28faddc8c96f288b3eaf387",
+      "afterSha256": "738975d7f46360ad37875f7687e55a6325ce228332e6456fa3ab1259e37129dd",
+      "reason": "Preserve M4 DO regressions and emit current evidence under M5."
+    },
+    {
+      "path": "./scripts/prepare-tv.mjs",
+      "change": "created",
+      "beforeSha256": null,
+      "afterSha256": "b9e40bdf23e222945048a74efc80d7f0fe52237fb9ba1f509eed060dd6b076d6",
+      "reason": "Validate real owner inputs/build origin and safe output before staging unsigned candidate."
+    },
+    {
+      "path": "./scripts/record.ps1",
+      "change": "modified",
+      "beforeSha256": "ae756ec405e257960c7a1af1d514adf897d8f93dd7095d23cf835919f6c2efa1",
+      "afterSha256": "cae42033292a5405e319d1bc4e6c090999bb3247927eb85fbcb2bdf0f9d5f685",
+      "reason": "Record command timestamps/arguments/exits/logs under M5 without overwriting history."
+    },
+    {
+      "path": "./scripts/room-integration.mjs",
+      "change": "modified",
+      "beforeSha256": "ce10668e1f6390db4498248322b2c7bc74a9d1ef4071b2536e6e2604a62b9028",
+      "afterSha256": "05c10a57338494b85aaf52a99e24426aec9370d46c8d1c9dae2e0e5f4356c3a2",
+      "reason": "Preserve M2 regression assertions, output under M5."
+    },
+    {
+      "path": "./scripts/scaffold-integration.mjs",
+      "change": "modified",
+      "beforeSha256": "6140f43173f52ae8238ed8a7bb22ec171cc0131de995d9bd536385975fd0cee9",
+      "afterSha256": "f65b1b3834aef22efc2eaba58382713e4a0b1c684e46c4781ff0101fb29f0f3c",
+      "reason": "Keep schema/FTS/security checks, expect current health version, output under M5."
+    },
+    {
+      "path": "./scripts/search-integration.mjs",
+      "change": "modified",
+      "beforeSha256": "5e9f8f04e02aed1f2e7a951d7773df9cdaff3e2ba3008adc5d8bc0fd3503281d",
+      "afterSha256": "783e1982a3b5cf563cd7d5f4bacdc516156d11be00f503863a3d2ee3f2c16902",
+      "reason": "Preserve M3 hardTTL/quota/catalog regressions, output under M5."
+    },
+    {
+      "path": "./scripts/security.mjs",
+      "change": "modified",
+      "beforeSha256": "ecf220b1fb73740de9932dd0900b769ff8d4aa39ae3978f980835908df20a11b",
+      "afterSha256": "75b9b94c862914514f046c2c31671208eaecd3fa84250ffe9f6293151042ea82",
+      "reason": "M5 production graph/secret/CSP/TV manifest/storage heuristic scan."
+    },
+    {
+      "path": "./scripts/tv-e2e.mjs",
+      "change": "created",
+      "beforeSha256": null,
+      "afterSha256": "2dc8c527b57b89af5606e2a0b6805d3ac58c92d590bebbeb45d750a66b66268d",
+      "reason": "Actual built TV UI against local SQLite DO routes; isolated provider/player/WS transport fixtures."
+    },
+    {
+      "path": "./scripts/tv-icon.mjs",
+      "change": "created",
+      "beforeSha256": null,
+      "afterSha256": "7096a6c39e95ef266dfa265f724ff199f5029d3dfd305c70215f8a79a40415fc",
+      "reason": "Reproduce original launcher PNG without external service."
+    },
+    {
+      "path": "./scripts/tv-package-config.mjs",
+      "change": "created",
+      "beforeSha256": null,
+      "afterSha256": "12cd2832ce4618f95c286f726ae466cc931bcdcdd3dd8ed0b083d730e6c30d63",
+      "reason": "Strict HTTPS/SDK ID/manifest validation; reject missing or unsafe identity."
+    },
+    {
+      "path": "./scripts/tv-package-test.mjs",
+      "change": "created",
+      "beforeSha256": null,
+      "afterSha256": "71ca125e4c625cf75a67eb8b7ab2fd7a7f2bd731729b36285b1a1434fa4e8f21",
+      "reason": "Source/template/PNG/polyfill/no-fixture checks, no SDK validation claim."
+    },
+    {
+      "path": "./scripts/tv-preflight.ps1",
+      "change": "created",
+      "beforeSha256": null,
+      "afterSha256": "11e09638cc1aa5ff383988b58bce36d7b8c1d55767037eafc43780351c55a28b",
+      "reason": "Read-only SDK/PATH/profile/device availability evidence, no private cert scan."
+    },
+    {
+      "path": "./scripts/vite-shared.ts",
+      "change": "modified",
+      "beforeSha256": "b024b1b58652ff1ec993b3816a707b2a24b7e170e64d8b767985f764e15f9cad",
+      "afterSha256": "a37fdf859b2aa3d78558c6c998c0e56db4cb9202a102d3372fd5e6404e3c6743",
+      "reason": "Host-only QR/official-thumbnail CSP with existing chrome69 target."
+    },
+    {
+      "path": "./tests/fixtures/tv-player.mjs",
+      "change": "created",
+      "beforeSha256": null,
+      "afterSha256": "d58239ee016b06ba39d217b581e6bb17ad07d739daf9cd247500138487b61384",
+      "reason": "Explicit TEST ONLY intercepted IFrame API; no actual media/audio."
+    },
+    {
+      "path": "./tests/unit/tv.test.ts",
+      "change": "created",
+      "beforeSha256": null,
+      "afterSha256": "a8d6ce4d4d9025f437a88598584a227024df0d72da902769dc8e3047c4e98bf9",
+      "reason": "Host facade auth/response/stream/fetch binding/suggest/search-key regression tests."
+    },
+    {
+      "path": "./types/assets.d.ts",
+      "change": "modified",
+      "beforeSha256": "597e6c4d681597552ea88750fe198def0542773c1635db7716827469d1bc60ff",
+      "afterSha256": "265038de5c1aee3dc43d567d7c0b54d8da179f2264259ea1183734b95a3ecd22",
+      "reason": "Strict minimal declaration of qrcode browser API used by TV."
+    },
+    {
+      "path": "./vitest.config.ts",
+      "change": "modified",
+      "beforeSha256": "6d60250a8b032cca4d36b0a07c86316c6ac11094de01a65b51a62b2b764482e3",
+      "afterSha256": "e4e1b3bae1fd43672e113e2cefca22b6179edb1aba92509ef7ef2973c2e86ef1",
+      "reason": "Write current unit evidence to M5."
+    }
+  ],
+  "removed": [],
+  "protectedSourceFilesVerified": 71,
+  "historicM4EvidenceVerified": 20,
+  "reasonScope": "Every changed source path listed; generated M5 evidence separately",
+  "sourceFiles": 202,
+  "productArtifacts": 16
+}

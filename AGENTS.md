@@ -1,0 +1,9 @@
+# Agent rules — Karaoke v2.2
+- Chỉ dùng spec v2.2. Đọc MASTER_PROMPT.md, docs/01–09, contracts và ảnh mới; reference-original là moodboard. PRD xác định scope, technical/API/search xác định hợp đồng, UI spec xác định hành vi giao diện. Nếu mâu thuẫn, báo rõ và sửa spec có review, không tự đoán.
+- TV Tizen WGT và Windows Electron EXE là hai host độc lập; Web Controller responsive mobile/PC, không player, tối đa 5 phiên web mỗi phòng. Không cần laptop hoặc web để host hát. Internet bắt buộc.
+- Cloudflare Workers + Hono + SQLite-backed Durable Objects + native WebSocket Hibernation + Static Assets; không Express/Socket.IO/Redis/VPS/D1 bắt buộc. HTTP mutation duy nhất, WS snapshot/events.
+- Home trước, tạo phòng chủ động; mỗi host tối đa 1 phòng. QR thật + code 6 chữ số giữ nguyên trong phòng; không hard TTL/4h/10 phút, không idle riêng guest; đóng phòng sau 60 phút không hoạt động toàn phòng. Host khóa/mở nhận khách, revoke, close/new. Không tự join lại sau bị revoke/closed.
+- Web có quyền add/remove any/reorder/priority/play now/pause/resume/skip, nhưng không có quyền host admin hay báo trạng thái player.
+- Auto-complete nội bộ theo prefix/fuzzy có dấu/không dấu, không gọi YouTube khi gõ. Cache Search/Playlist/Metadata 20 ngày tối đa từ fetchedAt, không sliding do đọc, xóa stale và index. 100 search/ngày mặc định, không phụ thuộc tăng quota. Official YouTube only, không scraping, key rotation, dán link, tải/lưu/proxy media, che quảng cáo, history/favorites.
+- Không giả nguồn dữ liệu hay kết quả test. Không ghi secret/token/log URL nhạy cảm. Không deploy production, upgrade trả phí, xin quota, đăng ký thiết bị hay push repo khi chưa được phép. Không tắt TLS, CSP, auth để test cho qua.
+- Test clock giả, mock upstream chỉ trong test/dev ghi rõ; production fail closed. Ghi status/evidence mỗi milestone. Không gọi build PASS là test hardware PASS.

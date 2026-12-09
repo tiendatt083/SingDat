@@ -1,0 +1,422 @@
+{
+  "atUTC": "2026-12-08T06:34:17.277Z",
+  "runtime": "local workerd SQLite DO, explicit synthetic fixtures/fake clock/outbound interception only",
+  "actualYouTubeApiCalled": false,
+  "gitSHA": null,
+  "persistence": ".state/m3-integration-1796711591824",
+  "results": [
+    {
+      "id": "M3-T11 catalog empty default, accents/artist/fuzzy suggestions bounded and zero upstream",
+      "status": "PASS",
+      "observed": {
+        "suggestionsMax": 8,
+        "accentAndArtist": true,
+        "fuzzy": true,
+        "source": "explicit synthetic catalog fixture, no production coverage claim",
+        "candidatesMax": 100
+      },
+      "fixtureUpstreamCounts": {
+        "search": 0,
+        "videos": 0,
+        "playlistItems": 0,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M3-T11-FALLBACK persisted prefix/token/gram path after eviction",
+      "status": "PASS",
+      "observed": {
+        "forcedCapabilityFallback": true,
+        "realIndexedSql": true,
+        "fuzzy": true
+      },
+      "fixtureUpstreamCounts": {
+        "search": 0,
+        "videos": 0,
+        "playlistItems": 0,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M3-T12 validation rejects missing provenance/duplicate, atomic version invalidation and sample quarantine",
+      "status": "PASS",
+      "observed": {
+        "missingProvenanceRejected": true,
+        "duplicateRejected": true,
+        "oldVersionPreservedOnFailure": true,
+        "sampleRejectedByProductionClass": true,
+        "suggestionCacheInvalidated": true
+      },
+      "fixtureUpstreamCounts": {
+        "search": 0,
+        "videos": 0,
+        "playlistItems": 0,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M3-T13 five identical concurrent queries use one search and preserve 50 originals/order",
+      "status": "PASS",
+      "observed": {
+        "normalConcurrentCalls": 5,
+        "searchAttempts": 1,
+        "returnedItems": 50,
+        "originalTextAndOrder": true
+      },
+      "fixtureUpstreamCounts": {
+        "search": 1,
+        "videos": 0,
+        "playlistItems": 0,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M3-T14 accent query keys differ, explicit next page/variant only, no arbitrary cursor or pasted URL",
+      "status": "PASS",
+      "observed": {
+        "accentSpecificKeys": true,
+        "explicitPageAndVariant": true,
+        "unissuedCursorRejected": true,
+        "urlInputRejected": true
+      },
+      "fixtureUpstreamCounts": {
+        "search": 4,
+        "videos": 0,
+        "playlistItems": 0,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M3-T15 day19 cache survives eviction/restart without TTL sliding",
+      "status": "PASS",
+      "observed": {
+        "day19Hit": true,
+        "actualRuntimeRestart": true,
+        "originalFetchedAtAndDeadline": true,
+        "extraSearches": 0
+      },
+      "fixtureUpstreamCounts": {
+        "search": 1,
+        "videos": 0,
+        "playlistItems": 0,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M3-T16 metadata refresh never extends membership; exact20d query expires",
+      "status": "PASS",
+      "observed": {
+        "metadataOnlyOrdinaryAttempt": 1,
+        "membershipNotExtended": true,
+        "boundary20DaysRefetch": true
+      },
+      "fixtureUpstreamCounts": {
+        "search": 2,
+        "videos": 1,
+        "playlistItems": 0,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M3-T16-L1 fixed15m memory expiry, no extension from intervening reads",
+      "status": "PASS",
+      "observed": {
+        "l1ExpiresAt15m": true,
+        "nonSlidingDespiteRead": true,
+        "unsafeSqlMutationOnlyUsedToDistinguishCacheLayers": true
+      },
+      "fixtureUpstreamCounts": {
+        "search": 1,
+        "videos": 0,
+        "playlistItems": 0,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M3-NEGATIVE legitimate empty30m only; no stale read at exact expiry",
+      "status": "PASS",
+      "observed": {
+        "emptyTtlMs": 1800000,
+        "exactBoundaryMiss": true
+      },
+      "fixtureUpstreamCounts": {
+        "search": 2,
+        "videos": 0,
+        "playlistItems": 0,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M3-T17 selected playlists only, on-demand5page cap and local filtering use ordinary bucket",
+      "status": "PASS",
+      "observed": {
+        "onDemandOnly": true,
+        "pagesFetched": 5,
+        "noSearchCalls": true,
+        "metadataCalls": 1,
+        "filterAndCacheNoUpstream": true
+      },
+      "fixtureUpstreamCounts": {
+        "search": 0,
+        "videos": 1,
+        "playlistItems": 5,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M3-T18 100 misses then101st blocked; cache/suggest/playlist remain available",
+      "status": "PASS",
+      "observed": {
+        "upstreamSearches": 100,
+        "blocked101st": true,
+        "cachedQueryAndCatalogStillWork": true,
+        "ordinaryPlaylistUnaffected": true
+      },
+      "fixtureUpstreamCounts": {
+        "search": 100,
+        "videos": 0,
+        "playlistItems": 1,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M3-THRESHOLDS modes80/90/100 require explicit confirmation for new upstream",
+      "status": "PASS",
+      "observed": {
+        "warningAt80": true,
+        "confirmAt90": true,
+        "denialDoesNotSpendAttempt": true,
+        "confirmedRetryAllowed": true
+      },
+      "fixtureUpstreamCounts": {
+        "search": 3,
+        "videos": 0,
+        "playlistItems": 0,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M3-T18-UPSTREAM quotaExceeded blocks until next PT midnight and cache survives",
+      "status": "PASS",
+      "observed": {
+        "failedAttemptCharged": true,
+        "blockedUntilPTReset": true,
+        "cacheAvailable": true,
+        "newPacificDayBudget": true
+      },
+      "fixtureUpstreamCounts": {
+        "search": 3,
+        "videos": 0,
+        "playlistItems": 0,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M3-T19 failed HTTP/schema/network-like/timeout attempts counted, no negative caching or implicit retries",
+      "status": "PASS",
+      "observed": {
+        "failedAttempts": 4,
+        "duplicateRequestDoesNotRetry": true,
+        "noNegativeCacheForFailures": true,
+        "actualLocalAbortTimeoutMs": 8000
+      },
+      "fixtureUpstreamCounts": {
+        "search": 4,
+        "videos": 0,
+        "playlistItems": 0,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M3-ORDINARY separate cap and quotaExceeded suppress stale metadata with explicit partial result",
+      "status": "PASS",
+      "observed": {
+        "otherQuotaSeparate": true,
+        "staleItemsReturned": 0,
+        "partialExplicit": true,
+        "noAttemptBeyondOrdinaryCap": true
+      },
+      "fixtureUpstreamCounts": {
+        "search": 1,
+        "videos": 0,
+        "playlistItems": 0,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M3-LEASE restart uncertainty waits, expiry reserves a new charged attempt",
+      "status": "PASS",
+      "observed": {
+        "leaseOwnerChecked": true,
+        "liveDurableLeaseDoesNotFetch": true,
+        "expiredLeaseChargesNewAttempt": true,
+        "noExactlyOnceAcrossCrashClaim": true
+      },
+      "fixtureUpstreamCounts": {
+        "search": 2,
+        "videos": 0,
+        "playlistItems": 0,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M3-RATE suggestions refill4perSecond/burst8, search6actor/20room bounds",
+      "status": "PASS",
+      "observed": {
+        "burst8": true,
+        "refillAfter250ms": true,
+        "searchActor6PerMinute": true
+      },
+      "fixtureUpstreamCounts": {
+        "search": 6,
+        "videos": 0,
+        "playlistItems": 0,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M3-T35 cache caps/usage accounting/cleanup use real SQLite DO and bounded memory",
+      "status": "PASS",
+      "observed": {
+        "testOnlyLowerCaps": true,
+        "productionLimitsUnchanged": true,
+        "logicalBytesBounded": true,
+        "expiredRowsAndRefsDeleted": true,
+        "actualLocalDatabaseBytes": 315392,
+        "cloudFreeUsageNotMeasured": true
+      },
+      "fixtureUpstreamCounts": {
+        "search": 1,
+        "videos": 0,
+        "playlistItems": 0,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M3-HTTP auth/CSRF gates, successful search once extends activity and suggestions never do",
+      "status": "PASS",
+      "observed": {
+        "unauth401": true,
+        "searchExtendsOnce": true,
+        "suggestionNoActivity": true,
+        "operatorStatusProtected": true
+      },
+      "fixtureUpstreamCounts": {
+        "search": 1,
+        "videos": 0,
+        "playlistItems": 0,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M3-ROOM-CLOSE awaited upstream cannot resurrect or deliver result after close",
+      "status": "PASS",
+      "observed": {
+        "postAwaitDeadlineAndAuthRechecked": true,
+        "closedRoomNotRevived": true,
+        "globalAttemptStillCharged": true
+      },
+      "fixtureUpstreamCounts": {
+        "search": 1,
+        "videos": 0,
+        "playlistItems": 0,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M3-IDEMPOTENCY concurrent request ID binds payload before upstream",
+      "status": "PASS",
+      "observed": {
+        "fiveSameRequestOneAttempt": true,
+        "conflictingConcurrentPayload409": true,
+        "noExtraAttemptForConflict": true
+      },
+      "fixtureUpstreamCounts": {
+        "search": 2,
+        "videos": 0,
+        "playlistItems": 0,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M3-UNAVAILABLE observed deletion suppresses fresh snippets and invalidates cached refs",
+      "status": "PASS",
+      "observed": {
+        "definitiveMissingVideoSuppressed": true,
+        "noResurrectionFromSearchSnippet": true,
+        "partialExplicit": true,
+        "originalRemainingOrder": true
+      },
+      "fixtureUpstreamCounts": {
+        "search": 2,
+        "videos": 1,
+        "playlistItems": 0,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M3-PLAYLIST-TTL exact20d, ordinary quotaExceeded and removal cleanup",
+      "status": "PASS",
+      "observed": {
+        "day19Cached": true,
+        "day20Refetched": true,
+        "ownerRemovalDropsCache": true,
+        "ordinaryUpstreamQuotaBlocksUntilPT": true
+      },
+      "fixtureUpstreamCounts": {
+        "search": 0,
+        "videos": 3,
+        "playlistItems": 3,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M3-ROOM-EXPIRY idle deadline crossed while awaiting search is terminal",
+      "status": "PASS",
+      "observed": {
+        "expiredDuringFetchRejected": true,
+        "noActivityResurrection": true,
+        "attemptCharged": true
+      },
+      "fixtureUpstreamCounts": {
+        "search": 1,
+        "videos": 0,
+        "playlistItems": 0,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M3-T35-METRICS measured local cache hit ratio and readonly status disclose no queries/keys",
+      "status": "PASS",
+      "observed": {
+        "measuredHits": 2,
+        "measuredMisses": 1,
+        "fixtureHitRate": 0.6666666666666666,
+        "localDatabaseBytes": 348160,
+        "productionHitRateOrCloudQuotaNotClaimed": true
+      },
+      "fixtureUpstreamCounts": {
+        "search": 1,
+        "videos": 0,
+        "playlistItems": 0,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M3-GUEST-GLOBAL host/web and independent rooms share query cache and quota safely",
+      "status": "PASS",
+      "observed": {
+        "hostAndWebSearchWork": true,
+        "twoRoomsOneSearch": true,
+        "globalQuotaShared": true,
+        "crossRoomGuestDenied": true
+      },
+      "fixtureUpstreamCounts": {
+        "search": 1,
+        "videos": 0,
+        "playlistItems": 0,
+        "unexpected": 0
+      }
+    }
+  ]
+}

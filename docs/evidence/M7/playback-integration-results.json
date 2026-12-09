@@ -1,0 +1,327 @@
+{
+  "atUTC": "2026-12-08T20:14:55.777Z",
+  "runtime": "local workerd SQLite DO, explicit provider fixtures/fake clock, real HTTP and native WS hibernation",
+  "actualYouTubePlayback": false,
+  "actualCloudflareDeployment": false,
+  "persistence": ".state/m4-integration-1796760878932",
+  "results": [
+    {
+      "id": "M4-T20 first add, duplicate video items and Web remove/reorder/priority converge on all sockets",
+      "status": "PASS",
+      "observed": {
+        "firstStartsLoading": true,
+        "originalMetadata": true,
+        "repeatedVideoDistinctItems": true,
+        "allGuestsFullQueueRights": true,
+        "threeSocketSnapshotsMatch": true,
+        "snapshotUtf8Bytes": 1491
+      },
+      "fixtureUpstreamCounts": {
+        "search": 0,
+        "videos": 3,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M4-T20-VERSION stale remove/move includes fresh safe snapshot and never removes current",
+      "status": "PASS",
+      "observed": {
+        "staleConflictSnapshot": true,
+        "currentProtected": true,
+        "unknownTargetRollback": true
+      },
+      "fixtureUpstreamCounts": {
+        "search": 0,
+        "videos": 3,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M4-IDEMPOTENCY parallel add same key once; changed payload rejected; replay after eviction",
+      "status": "PASS",
+      "observed": {
+        "fiveCallsOneItemOneMetadataAttempt": true,
+        "payloadBound": true,
+        "evictionReplaySameAck": true,
+        "headerMismatchRejected": true
+      },
+      "fixtureUpstreamCounts": {
+        "search": 0,
+        "videos": 1,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M4-IDEMPOTENCY-HELD pending UUID is bound before metadata and cross-route mutation",
+      "status": "PASS",
+      "observed": {
+        "differentPayload409BeforeSecondFetch": true,
+        "crossRouteKeyConflict": true
+      },
+      "fixtureUpstreamCounts": {
+        "search": 0,
+        "videos": 1,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M4-T20-LIMIT 100 waiting plus current; concurrent final-slot adds atomic",
+      "status": "PASS",
+      "observed": {
+        "waitingLimit": 100,
+        "currentSeparate": true,
+        "concurrentLastSlotOneWinner": true,
+        "snapshotUtf8Bytes": 35794
+      },
+      "fixtureUpstreamCounts": {
+        "search": 0,
+        "videos": 4,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M4-T21 simultaneous skip and ENDED advance once; stale and duplicate report cannot skip next",
+      "status": "PASS",
+      "observed": {
+        "advanceWinners": 1,
+        "staleEndedRejected": true,
+        "noPlayedHistoryRow": true
+      },
+      "fixtureUpstreamCounts": {
+        "search": 0,
+        "videos": 4,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M4-T21-DUPLICATE repeated skip ACK and concurrent reorder expectedVersion",
+      "status": "PASS",
+      "observed": {
+        "duplicateSkipOneAdvance": true,
+        "concurrentReorderOneVersionWinner": true
+      },
+      "fixtureUpstreamCounts": {
+        "search": 0,
+        "videos": 4,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M4-PLAYNOW confirmation compare-and-replace discards prior current without history",
+      "status": "PASS",
+      "observed": {
+        "interruptConfirmationRequired": true,
+        "newPlaybackAndInstruction": true,
+        "oldCurrentDeleted": true
+      },
+      "fixtureUpstreamCounts": {
+        "search": 0,
+        "videos": 3,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M4-T22 desired pause/resume separate observed, old instruction and generation rejected",
+      "status": "PASS",
+      "observed": {
+        "ackNotObserved": true,
+        "staleInstructionRejected": true,
+        "takeoverGenerationRejected": true
+      },
+      "fixtureUpstreamCounts": {
+        "search": 0,
+        "videos": 1,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M4-T07 actual HTTP host progress fixtures keep room >60min; duplicate and implausible progress do not",
+      "status": "PASS",
+      "observed": {
+        "fixtureProgressMinutes": 61,
+        "realHttpReportRoute": true,
+        "noActualVideoClaim": true,
+        "implausibleHiddenProgressRejected": true,
+        "pausedExactIdleDeadline": true
+      },
+      "fixtureUpstreamCounts": {
+        "search": 0,
+        "videos": 1,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M4-T07-HEARTBEAT same position/WS ping/blocked do not extend idle",
+      "status": "PASS",
+      "observed": {
+        "stalePlayingNoActivity": true,
+        "pingNoActivity": true,
+        "blockedNoActivity": true
+      },
+      "fixtureUpstreamCounts": {
+        "search": 0,
+        "videos": 1,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M4-T23 definite100/101/150 only two auto advances; third stops and invalidates metadata",
+      "status": "PASS",
+      "observed": {
+        "autoAdvanceMaximum": 2,
+        "thirdRequiresHostAction": true,
+        "repeatedErrorNoDrain": true,
+        "sharedMetadataInvalidated": true,
+        "manualSkipWorks": true
+      },
+      "fixtureUpstreamCounts": {
+        "search": 0,
+        "videos": 5,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M4-T23 transient5/153/network/autoplay never advance; invalid report mapping rejected",
+      "status": "PASS",
+      "observed": {
+        "transientAndIdentityPreserveEntireQueue": true,
+        "blockedRequiresGesture": true,
+        "endedAfterErrorRejected": true
+      },
+      "fixtureUpstreamCounts": {
+        "search": 0,
+        "videos": 3,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M4-PROGRESS-THROTTLE sub30s reports do not rewrite position or broadcast each tick",
+      "status": "PASS",
+      "observed": {
+        "noSub30sPositionWrite": true,
+        "noPerTickBroadcast": true,
+        "progressSameVersionNewObservedAt": true
+      },
+      "fixtureUpstreamCounts": {
+        "search": 0,
+        "videos": 1,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M4-ASYNC-REVOKE guest removed while metadata awaits cannot mutate queue",
+      "status": "PASS",
+      "observed": {
+        "recheckedSessionAfterMetadata": true,
+        "noLateGuestMutation": true
+      },
+      "fixtureUpstreamCounts": {
+        "search": 0,
+        "videos": 2,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M4-METADATA server rejects forged title/unknown/unembeddable; upstream failure preserves queue",
+      "status": "PASS",
+      "observed": {
+        "missingRejected": true,
+        "clientMetadataRejected": true,
+        "failedOutcomeReplayedNoRetry": true,
+        "queuePreserved": true
+      },
+      "fixtureUpstreamCounts": {
+        "search": 0,
+        "videos": 3,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M4-INVALIDATION shared cache failure cannot discard current or lose report retry",
+      "status": "PASS",
+      "observed": {
+        "invalidationFailurePreservesCurrent": true,
+        "noLostAcceptedReceipt": true,
+        "explicitSameReportRetryAdvancesOnce": true
+      },
+      "fixtureUpstreamCounts": {
+        "search": 0,
+        "videos": 3,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M4-AUTH host-only reports, CSRF, cross-room and WS mutation denied",
+      "status": "PASS",
+      "observed": {
+        "hostOnlyObserved": true,
+        "crossRoomAndCSRFBlocked": true,
+        "httpMutationOnly": true
+      },
+      "fixtureUpstreamCounts": {
+        "search": 0,
+        "videos": 1,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M4-T24 hibernation ping and offline grace preserve queue; reconnect takes fresh snapshot",
+      "status": "PASS",
+      "observed": {
+        "forcedHibernationSameSocket": true,
+        "graceBlocksWebMutation": true,
+        "reconnectNewGeneration": true,
+        "queueAndIdleRetained": true
+      },
+      "fixtureUpstreamCounts": {
+        "search": 0,
+        "videos": 3,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M4-T25 close while sockets and metadata request open cannot resurrect room",
+      "status": "PASS",
+      "observed": {
+        "allSocketsClosed": true,
+        "lateMetadataCannotRevive": true,
+        "queueAndCredentialAndReceiptRowsCleared": true
+      },
+      "fixtureUpstreamCounts": {
+        "search": 0,
+        "videos": 3,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M4-METADATA-TTL exact20d queue data is deleted before snapshot without auto drain",
+      "status": "PASS",
+      "observed": {
+        "expiredMetadataNotReturned": true,
+        "expiredRowDeleted": true,
+        "currentNotAdvanced": true,
+        "unsafeSqlOnlyToReachBoundary": true
+      },
+      "fixtureUpstreamCounts": {
+        "search": 0,
+        "videos": 3,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M4-RESTART durable queue/desired/receipts survive actual runtime restart",
+      "status": "PASS",
+      "observed": {
+        "runtimeRestartSamePersistence": true,
+        "desiredAndQueueRetained": true,
+        "idempotentReceiptRetained": true,
+        "noHistoryTables": true
+      },
+      "fixtureUpstreamCounts": {
+        "search": 0,
+        "videos": 3,
+        "unexpected": 0
+      }
+    }
+  ]
+}

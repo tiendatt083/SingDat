@@ -1,0 +1,80 @@
+{
+  "atUTC": "2026-12-08T20:51:25.681Z",
+  "clientDate": "2026-12-09",
+  "timezone": "Asia/Saigon",
+  "milestone": "M8 only",
+  "releaseReady": false,
+  "releaseStatus": "BLOCKED",
+  "localChecks": "PASS within explicit fixture/local runtime scope",
+  "unit": 66,
+  "integration": 100,
+  "releaseChecks": 4,
+  "browser": 27,
+  "packageSourceChecks": 10,
+  "screenshots": 69,
+  "representativeImagesOpened": [
+    "W01-join-390.png",
+    "W04-desktop-1440.png",
+    "H02-room-1280.png",
+    "windows-home-1280.png"
+  ],
+  "allScreenshotsManuallyReviewed": false,
+  "sourceFiles": 243,
+  "changedSourceFiles": 40,
+  "createdSourceFiles": 6,
+  "modifiedSourceFiles": 34,
+  "unchangedBaselineSourceFilesVerified": 203,
+  "protectedSourceFilesVerified": 82,
+  "historicM7EvidenceVerified": 87,
+  "archivedM7ProductHashesVerified": 18,
+  "productArtifacts": 18,
+  "providerReceiverDefectFixed": true,
+  "archivedM7RollbackTargetEligibility": "BLOCKED: archived M7 native provider defect; no known-good published target",
+  "actualYouTubeCalls": 0,
+  "actualVideoSound": false,
+  "cloudDeploy": false,
+  "cloudRollback": false,
+  "paidUpgrade": false,
+  "pushOrTag": false,
+  "newServiceRegistration": false,
+  "remoteCiRun": false,
+  "actualDeviceInstall": false,
+  "gitSHA": null,
+  "wgt": null,
+  "exe": null,
+  "liveUrls": null,
+  "coverage": "BLOCKED, sample only; remote data not inspected",
+  "freeAccountBenchmark": "BLOCKED; local fixture benchmark only",
+  "dependencyAudit": "PARTIAL: 11 moderate dev/build,0 high/critical/runtime",
+  "gates": [
+    {
+      "id": "G1",
+      "status": "PARTIAL",
+      "reason": "Local reproducible checks recorded; remote CI not run and source pack has no Git commit."
+    },
+    {
+      "id": "G2",
+      "status": "PARTIAL",
+      "reason": "Auth/search/queue/clock fixtures pass; T07 actual progressing media and live upstream absent."
+    },
+    {
+      "id": "G3",
+      "status": "PARTIAL",
+      "reason": "69 browser screenshots and interactions; physical/native/public UI acceptance absent."
+    },
+    {
+      "id": "G4",
+      "status": "BLOCKED",
+      "reason": "No authorized deployment/live URL/real provider/corpus/native WGT/EXE/device proof."
+    },
+    {
+      "id": "G5",
+      "status": "PARTIAL",
+      "reason": "Runbooks and bundle hashes provided; native hashes/live URL/Git commit and owner release signoff absent."
+    }
+  ],
+  "T01T36": "docs/evidence/M8/acceptance-matrix.json",
+  "ownedRuntimesDisposed": true,
+  "localDevPort8877VerifiedFree": true,
+  "next": "Stop M8; remediate M0/M5/M6 native/installer and corpus blockers, then repeat M8 after separate owner environment authorization. No M9."
+}

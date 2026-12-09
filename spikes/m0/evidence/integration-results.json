@@ -1,0 +1,157 @@
+{
+  "atUTC": "2026-12-08T03:28:12.347Z",
+  "environment": "local Wrangler/workerd, synthetic compatibility fixtures only",
+  "results": [
+    {
+      "id": "M0-DO-01 separate-reference-schemas",
+      "status": "PASS",
+      "observed": {
+        "directory": {
+          "tables": [
+            "__miniflare_do_name",
+            "directory_rate_buckets",
+            "enrollments",
+            "hosts",
+            "m0_migrations",
+            "m0_probe",
+            "rooms_index"
+          ],
+          "sqliteVersion": {
+            "supported": false,
+            "reason": "sqlite_version function restricted by workerd; runtime version recorded via npm lockfile"
+          }
+        },
+        "room": {
+          "tables": [
+            "__miniflare_do_name",
+            "_cf_METADATA",
+            "closed_room_tombstone",
+            "commands",
+            "m0_migrations",
+            "m0_probe",
+            "playback",
+            "queue_items",
+            "room",
+            "room_rate_buckets",
+            "web_sessions",
+            "ws_tickets"
+          ],
+          "sqliteVersion": {
+            "supported": false,
+            "reason": "sqlite_version function restricted by workerd; runtime version recorded via npm lockfile"
+          }
+        },
+        "search": {
+          "tables": [
+            "__miniflare_do_name",
+            "catalog_fts",
+            "catalog_fts_config",
+            "catalog_fts_content",
+            "catalog_fts_data",
+            "catalog_fts_docsize",
+            "catalog_fts_idx",
+            "catalog_songs",
+            "m0_migrations",
+            "m0_probe",
+            "playlist_cache",
+            "playlists",
+            "quota_daily",
+            "search_cache",
+            "search_rate_buckets",
+            "upstream_leases",
+            "video_metadata"
+          ],
+          "sqliteVersion": {
+            "supported": false,
+            "reason": "sqlite_version function restricted by workerd; runtime version recorded via npm lockfile"
+          }
+        }
+      }
+    },
+    {
+      "id": "M0-DO-02 atomic-concurrency-rollback",
+      "status": "PASS",
+      "observed": {
+        "concurrentCommits": 12,
+        "rolledBackRows": 0,
+        "counterBeforeRestart": 24
+      }
+    },
+    {
+      "id": "M0-DO-03 fts-and-forced-indexed-fallback",
+      "status": "PASS",
+      "observed": {
+        "fts": [
+          {
+            "song_id": "m0-fixture"
+          }
+        ],
+        "fallback": [
+          {
+            "id": "m0-fixture"
+          }
+        ],
+        "plan": [
+          {
+            "id": 4,
+            "parent": 0,
+            "notused": 164,
+            "detail": "SEARCH catalog_songs USING INDEX catalog_title_idx (normalized_title>? AND normalized_title<?)"
+          }
+        ],
+        "candidatesBound": 100,
+        "fixtureDeleted": true
+      }
+    },
+    {
+      "id": "M0-DO-04 real-local-alarm",
+      "status": "PASS",
+      "observed": {
+        "observedAlarm": true,
+        "simulatedClock": false
+      }
+    },
+    {
+      "id": "M0-WS-01 hibernation-api-attachment-auto-response-reconnect",
+      "status": "PASS",
+      "observed": {
+        "observations": [
+          {
+            "attempt": 0,
+            "autoResponse": "pong",
+            "attachmentSequence": 2
+          },
+          {
+            "attempt": 1,
+            "autoResponse": "pong",
+            "attachmentSequence": 2
+          }
+        ],
+        "transport": "local WS",
+        "realEvictionVerified": false,
+        "TLSVerified": false
+      }
+    },
+    {
+      "id": "M0-SEC-01 local-origin-and-diagnostic-guards",
+      "status": "PASS",
+      "observed": {
+        "denied": [
+          403,
+          403,
+          403,
+          403
+        ],
+        "productionAuthTested": false
+      }
+    },
+    {
+      "id": "M0-DO-05 process-restart-persists-sql-and-migration",
+      "status": "PASS",
+      "observed": {
+        "counter": 24,
+        "schemaVersion": 1
+      }
+    }
+  ]
+}

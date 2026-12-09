@@ -1,0 +1,42 @@
+{
+  "name": "karaoke-m0-compatibility",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.18.0 <25"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "check:scripts": "node scripts/check-scripts.mjs",
+    "audit:offline": "node scripts/audit.mjs",
+    "test:runner": "node --test scripts/runtime.test.mjs",
+    "test:integration": "node scripts/integration.mjs",
+    "test:hibernation": "node scripts/hibernation.mjs",
+    "test:browser": "node scripts/build.mjs --empty-config && node scripts/browser.mjs",
+    "test:youtube": "node scripts/build.mjs && node scripts/youtube.mjs",
+    "test:electron": "node scripts/build.mjs --empty-config && node scripts/electron.mjs",
+    "test:security": "node scripts/security.mjs",
+    "dev": "wrangler dev --local --ip 127.0.0.1 --port 8790 --inspector-port 0",
+    "inventory": "node scripts/inventory.mjs"
+  },
+  "dependencies": {
+    "hono": "5.0.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "5.20261207.1",
+    "@playwright/test": "1.65.2",
+    "@types/node": "24.19.4",
+    "electron": "45.6.1",
+    "esbuild": "0.28.2",
+    "miniflare": "5.20261203.0-beta",
+    "typescript": "7.0.2",
+    "wrangler": "4.171.1",
+    "ws": "8.23.1"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true,
+    "workerd@1.20261203.1": true
+  }
+}

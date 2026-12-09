@@ -1,0 +1,290 @@
+{
+  "atUTC": "2026-12-08T05:39:25.887Z",
+  "comparison": "Current source SHA256 vs preserved M1 inventory; not a Git diff",
+  "gitSHA": null,
+  "files": [
+    {
+      "path": "./.github/workflows/ci.yml",
+      "operation": "modified",
+      "reason": "Pinned dependencies, workspace version or CI/evidence configuration",
+      "beforeSha256": "8856cef1fa420ba8032b8d0e261b1a011a2f867ad8df65b250f861e51b73c146",
+      "afterSha256": "9fd986cde07766f96ec56a7b5ab1d2e8a7b32bff9970e603457b31e126fb5cea"
+    },
+    {
+      "path": "./apps/worker/migrations/directory/0003_lifecycle.sql",
+      "operation": "created",
+      "reason": "Additive versioned lifecycle migration and provenance",
+      "beforeSha256": null,
+      "afterSha256": "07dc5a4ff33c8c62a6356efab89965f43d724d14007e71df35ad410c4791481b"
+    },
+    {
+      "path": "./apps/worker/migrations/manifest.json",
+      "operation": "modified",
+      "reason": "Additive versioned lifecycle migration and provenance",
+      "beforeSha256": "9c339aee2918d73214f2d08cf6ba0992979687d5711da7977e539cad047b7bbd",
+      "afterSha256": "37a3f97cd8e471a47a99a76105a9a4608e366b3f774a4aa655fa802bbac727e4"
+    },
+    {
+      "path": "./apps/worker/migrations/room/0003_lifecycle.sql",
+      "operation": "created",
+      "reason": "Additive versioned lifecycle migration and provenance",
+      "beforeSha256": null,
+      "afterSha256": "02837a07dd36f6ad5e782afe8c40d70bd234937b656af3a399bffafe545bce7f"
+    },
+    {
+      "path": "./apps/worker/src/authority/activity.ts",
+      "operation": "created",
+      "reason": "Directory/Room/lifecycle authority and progress validation",
+      "beforeSha256": null,
+      "afterSha256": "fb85058efdf47a74ecfae8638bbe1ba6c90da52be310d2dc18c5a52d0c57a860"
+    },
+    {
+      "path": "./apps/worker/src/authority/directory.ts",
+      "operation": "created",
+      "reason": "Directory/Room/lifecycle authority and progress validation",
+      "beforeSha256": null,
+      "afterSha256": "8d2481283f44afe92a2d4f92c212db10b8e00f1e8cb7ddd91f400f796b45d676"
+    },
+    {
+      "path": "./apps/worker/src/authority/room.ts",
+      "operation": "created",
+      "reason": "Directory/Room/lifecycle authority and progress validation",
+      "beforeSha256": null,
+      "afterSha256": "e67e0504d3bc97450ee116dd9c33688b74f5171cc106ad6c6857df6639af30bc"
+    },
+    {
+      "path": "./apps/worker/src/durable-objects.ts",
+      "operation": "modified",
+      "reason": "HTTP routes, private authority dispatch and typed errors",
+      "beforeSha256": "a68fa0ed9a2a4270c4c0cc918bb35276b1b2e4e7f5db1991169dcdca08b74de7",
+      "afterSha256": "6a1ee435da7ef917040a9575b76e83ca3e1af256cfd68d2130cf952706d9a083"
+    },
+    {
+      "path": "./apps/worker/src/http.ts",
+      "operation": "modified",
+      "reason": "HTTP routes, private authority dispatch and typed errors",
+      "beforeSha256": "ae12c3dbaa5bcc6de4c8043a153a705fc331218896f92916e2631e79dace2bcd",
+      "afterSha256": "94e0b96e8cc2f051a223961024f54ba202c5032a0ea1a3d518cfa9e779875e3c"
+    },
+    {
+      "path": "./apps/worker/src/index.ts",
+      "operation": "modified",
+      "reason": "HTTP routes, private authority dispatch and typed errors",
+      "beforeSha256": "202c47e011c994fce7e0405a9291d1b01618dd0e1ba89dd13c957afb200dc23f",
+      "afterSha256": "fa4096581e7b381e036cff080d6f5ed5af6dda07e4c8ad94d6133811dc1f01d5"
+    },
+    {
+      "path": "./apps/worker/src/security/crypto.ts",
+      "operation": "created",
+      "reason": "Crypto, request/cookie/CSRF and rate guards",
+      "beforeSha256": null,
+      "afterSha256": "3da3eefcef87cedcb91b3505bcd06310a477a098b741faf8cfaa523ff8d1fded"
+    },
+    {
+      "path": "./apps/worker/src/security/rate.ts",
+      "operation": "created",
+      "reason": "Crypto, request/cookie/CSRF and rate guards",
+      "beforeSha256": null,
+      "afterSha256": "ca53fb4c146eb3f6b225d0ed5aab7ac1026aff49bfa37ce9f4b81e133e951039"
+    },
+    {
+      "path": "./apps/worker/src/security/request.ts",
+      "operation": "created",
+      "reason": "Crypto, request/cookie/CSRF and rate guards",
+      "beforeSha256": null,
+      "afterSha256": "a9b065db999cc411b14a980e0d31213bff3090debacdb94db99fe6e8a29e50bd"
+    },
+    {
+      "path": "./apps/worker/src/service.ts",
+      "operation": "created",
+      "reason": "HTTP routes, private authority dispatch and typed errors",
+      "beforeSha256": null,
+      "afterSha256": "b5e4d48538922c49713a592ba842a081972b84169ddd6731250173ddbd0b246a"
+    },
+    {
+      "path": "./apps/worker/src/storage/migrations.ts",
+      "operation": "modified",
+      "reason": "Additive versioned lifecycle migration and provenance",
+      "beforeSha256": "d5df42f94787bd06c6509cfc7d7c368af1bf2d31f16d47890bd60d3110d5d395",
+      "afterSha256": "3526935f8c6972cff3a8a469c87873ad3d01db760e8aac5d20f7cb569bc28cd7"
+    },
+    {
+      "path": "./docs/09_TRACEABILITY.md",
+      "operation": "modified",
+      "reason": "M2 runbook, report, traceability and milestone status",
+      "beforeSha256": "a67c5ed2c8e8b66bb0a277d9241889937f41b424c70f5713b824d6e1d7c334a9",
+      "afterSha256": "c791f945c6a1c70ae5856790cea0a88675994ca5faa6c1cbec5e326f4c8050ff"
+    },
+    {
+      "path": "./docs/ADR-0003-M2-AUTH-LIFECYCLE.md",
+      "operation": "created",
+      "reason": "M2 runbook, report, traceability and milestone status",
+      "beforeSha256": null,
+      "afterSha256": "defc786d163bc1bc84a59429d392cc7828a158da9f1a9e3448c097f964bd6638"
+    },
+    {
+      "path": "./docs/IMPLEMENTATION_STATUS.md",
+      "operation": "modified",
+      "reason": "M2 runbook, report, traceability and milestone status",
+      "beforeSha256": "7c19b526a30153dd8310e71ff1436c3f1c1d425614c076b30a0ccdb23d7eb629",
+      "afterSha256": "766d2f648ae09d51e20f37af1738923263883af97c1b6a73bc4e4d4eb339a6bd"
+    },
+    {
+      "path": "./docs/M2_REPORT.md",
+      "operation": "created",
+      "reason": "M2 runbook, report, traceability and milestone status",
+      "beforeSha256": null,
+      "afterSha256": "426f690624fe4b5032f592139d5be8cd3adc25cde8652a9af08f8067af322f20"
+    },
+    {
+      "path": "./docs/M2_SETUP.md",
+      "operation": "created",
+      "reason": "M2 runbook, report, traceability and milestone status",
+      "beforeSha256": null,
+      "afterSha256": "3b52408050fd5da912b2eaa2de6717edc3744d9fc21160203d9b3cc3fa812959"
+    },
+    {
+      "path": "./package-lock.json",
+      "operation": "modified",
+      "reason": "Pinned dependencies, workspace version or CI/evidence configuration",
+      "beforeSha256": "909369be434c75dbb250fded82da99f8a584eeaaa11ea10bba32a327762f3757",
+      "afterSha256": "ad91914cc83460bd04e0d21d7630b25b23fdeb87d439a153e050fb420c60402e"
+    },
+    {
+      "path": "./package.json",
+      "operation": "modified",
+      "reason": "Pinned dependencies, workspace version or CI/evidence configuration",
+      "beforeSha256": "dd0a888b088fc66b804ce4c5caade8622fca455194683283cfa89d90c0f9f631",
+      "afterSha256": "c1764487f36d78cf3bf0b4c163ba2d58bf77866c9e15d0f08a58db5015037710"
+    },
+    {
+      "path": "./packages/contracts/src/index.ts",
+      "operation": "modified",
+      "reason": "Shared runtime DTOs for M2",
+      "beforeSha256": "45ee02926a516da5a3be0e81f59e212dc2e286e9283925a698d190c6b071f3a9",
+      "afterSha256": "1a7b659d7e9e763adf7dd8d923221de5fc812f48436245061bc71381099c2a64"
+    },
+    {
+      "path": "./packages/core/src/index.ts",
+      "operation": "modified",
+      "reason": "M2 build version",
+      "beforeSha256": "0e3b6fd0607bbea7e7b17803d2b73626ea1e7d957525c01001829473ad1d0b86",
+      "afterSha256": "fa1d245a4b08bf896ae055a8d538f90f1d682141158d24e805437160d83c0796"
+    },
+    {
+      "path": "./README.md",
+      "operation": "modified",
+      "reason": "M2 runbook, report, traceability and milestone status",
+      "beforeSha256": "496f9260722f8d22d1e40d61482904190c8305b39ef6354a417c3a140c9fcff7",
+      "afterSha256": "b1176efd64c8b1bdf0373162075534106aa38d838b56722bb321966664620b33"
+    },
+    {
+      "path": "./scripts/dev-smoke.mjs",
+      "operation": "modified",
+      "reason": "Owner tooling, test/build/evidence runner changes",
+      "beforeSha256": "7ffd8b93420e137c8c1c53f8dfbf931b08335474b95063a8c562356ff762f59f",
+      "afterSha256": "4d3b8c30a81b5d660e2e248f6e7d44125038c282883e45c947bbb25d44a6a7c7"
+    },
+    {
+      "path": "./scripts/e2e.mjs",
+      "operation": "modified",
+      "reason": "Owner tooling, test/build/evidence runner changes",
+      "beforeSha256": "869388642d913e78ef8893ae91dd0642345f4e69e505fd4b9659beac5d2dc58d",
+      "afterSha256": "2e87b9e2bbf7cb9f487f358409eddfda2770a0f467036fb5659738543439cea1"
+    },
+    {
+      "path": "./scripts/integration.mjs",
+      "operation": "modified",
+      "reason": "Owner tooling, test/build/evidence runner changes",
+      "beforeSha256": "51bc248327a0666064a6d175513e198fd2aca157c406b46918d0e760790915af",
+      "afterSha256": "44b555d67469098b776f586f215e237441c8f5f02cbb70cbc8eb18ec62d54172"
+    },
+    {
+      "path": "./scripts/inventory.mjs",
+      "operation": "modified",
+      "reason": "Owner tooling, test/build/evidence runner changes",
+      "beforeSha256": "71d895cb73e32616b4e5f8cbb54d884fd6eb0b62face051216710ec1b843482c",
+      "afterSha256": "f3bf0ebb48096c1cecf85b744a7978cef8ca1419d1089ac87c40f74286697e27"
+    },
+    {
+      "path": "./scripts/local-worker.mjs",
+      "operation": "modified",
+      "reason": "Owner tooling, test/build/evidence runner changes",
+      "beforeSha256": "936bdc75b5eccc414c532d57d7796251c39b9908fa5b00b80a9bb4de17931966",
+      "afterSha256": "9700069782307a85bd4793df9d795d7d1fb21ef14852408636157f912f47a2e2"
+    },
+    {
+      "path": "./scripts/owner.mjs",
+      "operation": "created",
+      "reason": "Owner tooling, test/build/evidence runner changes",
+      "beforeSha256": null,
+      "afterSha256": "fbf4a08a2bccc218f2c65c0b40879070ad1069195fbd55953e65fb3ceb86f25c"
+    },
+    {
+      "path": "./scripts/record.ps1",
+      "operation": "modified",
+      "reason": "Owner tooling, test/build/evidence runner changes",
+      "beforeSha256": "514da004809356495a6d4a15ed2f4643342c1b5ee193c75296f8930f059aa399",
+      "afterSha256": "0233b203b9715840b3d931030e09325f34808648a227efc3560983b983d1de01"
+    },
+    {
+      "path": "./scripts/room-integration.mjs",
+      "operation": "created",
+      "reason": "Owner tooling, test/build/evidence runner changes",
+      "beforeSha256": null,
+      "afterSha256": "afae8d5e8936b2de38ca9a3d50be9f0bd86e346965a7e5092451e59036af2b9a"
+    },
+    {
+      "path": "./scripts/scaffold-integration.mjs",
+      "operation": "created",
+      "reason": "Owner tooling, test/build/evidence runner changes",
+      "beforeSha256": null,
+      "afterSha256": "0c369197063d047a306e5210f906b800634d3ff4d98953c61b50932958769035"
+    },
+    {
+      "path": "./scripts/security.mjs",
+      "operation": "modified",
+      "reason": "Owner tooling, test/build/evidence runner changes",
+      "beforeSha256": "171f6eefdcd5eda63f7e04113a1663169c2cef00be0f39a78d58fe2b0b9d31a6",
+      "afterSha256": "47c2d1280ed2657ab51292cc997260fb4de1a2d7034df7dac2858e5837bf7bbc"
+    },
+    {
+      "path": "./tests/integration/m2-worker.ts",
+      "operation": "created",
+      "reason": "Explicit test-only clock/fault/fixtures or security/unit regressions",
+      "beforeSha256": null,
+      "afterSha256": "d18fe93af0fb9269c1678b6b8130b8c025b623005c877d87ef114cbd3c22ff46"
+    },
+    {
+      "path": "./tests/integration/worker.ts",
+      "operation": "modified",
+      "reason": "Explicit test-only clock/fault/fixtures or security/unit regressions",
+      "beforeSha256": "c2b4ec147daf64739b5cb30a0bb790db6570ead9b8877a549b53cf25b508bd59",
+      "afterSha256": "eed19f965b0ccd83a4f7ddaab7a41be52c5807d5d066f74200e716ebbbf22f93"
+    },
+    {
+      "path": "./tests/unit/activity.test.ts",
+      "operation": "created",
+      "reason": "Explicit test-only clock/fault/fixtures or security/unit regressions",
+      "beforeSha256": null,
+      "afterSha256": "19a0b921d000913944e10e9e16666f7cde8c0b65dae9750cdc518b00908d1ee2"
+    },
+    {
+      "path": "./tests/unit/security.test.ts",
+      "operation": "created",
+      "reason": "Explicit test-only clock/fault/fixtures or security/unit regressions",
+      "beforeSha256": null,
+      "afterSha256": "00236f3b4ed85e9f69338ca34cfde56ee005bbec6dbf6c44f00ce3cc74343901"
+    },
+    {
+      "path": "./vitest.config.ts",
+      "operation": "modified",
+      "reason": "Pinned dependencies, workspace version or CI/evidence configuration",
+      "beforeSha256": "c64e65c656cc3f8089ae232b9f34fca2230fb5aa610ea2bf16dcb5df653f0d48",
+      "afterSha256": "5ea22c06788e14c9a1815376d0c4becb188b6ea1e7e2dc735f07a406b7ce83c4"
+    }
+  ],
+  "referenceSpecsConfigSeedPromptsImagesUnchanged": true,
+  "generatedEvidence": "docs/evidence/M2/**",
+  "ignoredArtifacts": "dist/** and apps/*/dist/**; hashes in inventory.json"
+}

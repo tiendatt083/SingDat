@@ -1,0 +1,69 @@
+{
+  "directory": [
+    {
+      "version": 1,
+      "name": "initial",
+      "file": "0001_initial.sql",
+      "sha256": "ca5dcba0037d4d80261daefda0e3238afc73aa041a55c724e72de0048aad8297"
+    },
+    {
+      "version": 2,
+      "name": "cleanup_indexes",
+      "file": "0002_cleanup_indexes.sql",
+      "sha256": "74aae7de978561ad5377fcb16c1e8545fbd9a0fcd2d0358f2fced02b9d76152b"
+    },
+    {
+      "version": 3,
+      "name": "lifecycle",
+      "file": "0003_lifecycle.sql",
+      "sha256": "07dc5a4ff33c8c62a6356efab89965f43d724d14007e71df35ad410c4791481b"
+    }
+  ],
+  "room": [
+    {
+      "version": 1,
+      "name": "initial",
+      "file": "0001_initial.sql",
+      "sha256": "16691badcae080d788aa071aa458873c8cb18a3069987e60a2f2b31acba4089e"
+    },
+    {
+      "version": 2,
+      "name": "cleanup_indexes",
+      "file": "0002_cleanup_indexes.sql",
+      "sha256": "80d72cda3e9721e53812662c12442219e994c9c20c3576b57b1e6c63add703a0"
+    },
+    {
+      "version": 3,
+      "name": "lifecycle",
+      "file": "0003_lifecycle.sql",
+      "sha256": "02837a07dd36f6ad5e782afe8c40d70bd234937b656af3a399bffafe545bce7f"
+    },
+    {
+      "version": 4,
+      "name": "queue_player",
+      "file": "0004_queue_player.sql",
+      "sha256": "5456e14ee2bdfe0ce9e9fee98c3e35b31564003b7faf08dc8fa2a3c5da412807"
+    }
+  ],
+  "search": [
+    {
+      "version": 1,
+      "name": "initial",
+      "file": "0001_initial.sql",
+      "sha256": "4dae22d10100d81da75c757c6de0f36b7d3be81dd936b4fdd4e13346af9afb1f"
+    },
+    {
+      "version": 2,
+      "name": "cleanup_indexes",
+      "file": "0002_cleanup_indexes.sql",
+      "sha256": "e1c0542ba2629fd95be13cfedabb8d9eb55668a877912835f13193bc27e096da"
+    },
+    {
+      "version": 3,
+      "name": "search_service",
+      "file": "0003_search_service.sql",
+      "sha256": "20f173405f021f97679a15739361cacbb5376d8ee8a03b0b23a6662c5a1374f3"
+    }
+  ],
+  "ftsSha256": "05c1372ff6f47bee2244b578ab9edfaf10bb7da1c76ac7d99104b52d9a9c55b7"
+}

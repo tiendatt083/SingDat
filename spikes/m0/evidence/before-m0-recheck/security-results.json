@@ -1,0 +1,8 @@
+{
+  "atUTC": "2026-12-08T03:20:16.465Z",
+  "scope": "Repository text, generated bundles and evidence; binary assets, dependencies, local secret/config and runtime storage excluded; heuristic scan only",
+  "scannedFiles": 123,
+  "findings": [],
+  "status": "PASS",
+  "productionSecurityAcceptance": "NOT TESTED"
+}

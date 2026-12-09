@@ -1,0 +1,9 @@
+{
+  "atUTC": "2026-12-08T20:37:25.358Z",
+  "status": "BLOCKED",
+  "reason": "MISSING_OFFICIAL_ELECTRON_BINARY: official install.js fetch failed; no installer can be built. TLS and security remain enabled.",
+  "artifact": null,
+  "sha256": null,
+  "cleanInstall": "NOT RUN",
+  "actualPlayback": "NOT RUN"
+}

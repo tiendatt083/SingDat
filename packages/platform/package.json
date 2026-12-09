@@ -1,0 +1,14 @@
+{
+  "name": "@karaoke/platform",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./tv": "./src/tv.ts",
+    "./desktop": "./src/desktop.ts"
+  },
+  "dependencies": {
+    "@karaoke/contracts": "0.0.0"
+  }
+}

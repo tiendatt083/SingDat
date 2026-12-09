@@ -1,0 +1,18 @@
+﻿{
+    "atUTC":  "2026-12-08T20:37:14.8576133+00:00",
+    "clientDate":  "2026-12-09",
+    "timezone":  "Asia/Saigon",
+    "os":  "Microsoft Windows 11 Home Single Language",
+    "osVersion":  "10.0.26300",
+    "architecture":  "64-bit",
+    "nodeAvailable":  true,
+    "electronBinaryAvailable":  false,
+    "electronBuilderAvailable":  true,
+    "windowsSandboxOnPath":  false,
+    "existingOwnerEnrollment":  false,
+    "installerExists":  false,
+    "cleanWindowsWithoutNode":  "NOT AVAILABLE/NOT TESTED: current build machine has Node; PATH masking is not a clean install test",
+    "actualNativePlayback":  "BLOCKED: no binary/cloud/provider verification; local player identity still pending M0",
+    "actualTvExeRooms":  "BLOCKED physical TV; local cross-platform DO fixture evidence separate",
+    "signing":  "No code-signing certificate/service requested or configured by this work"
+}

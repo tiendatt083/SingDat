@@ -1,0 +1,30 @@
+{
+  "atUTC": "2026-12-08T03:06:13.463Z",
+  "results": [
+    {
+      "id": "M0-UI-01",
+      "status": "PASS",
+      "observed": "Missing approved video blocks player. Zero YouTube requests; no fake player."
+    },
+    {
+      "id": "M0-UI-02",
+      "status": "PASS",
+      "observed": "Actual browser same-origin local WS message and close; WSS/TLS not tested."
+    },
+    {
+      "id": "M0-UI-03",
+      "status": "PASS",
+      "observed": "Keyboard focus and actual evidence download. Physical remote not tested."
+    },
+    {
+      "id": "M0-UI-04",
+      "status": "PASS",
+      "observed": "Actual M0 probe screenshots 390/1280/1920, no horizontal overflow; not product UI acceptance."
+    },
+    {
+      "id": "M0-SEC-02",
+      "status": "PASS",
+      "observed": "Actual Chromium CSP rejects injected inline script."
+    }
+  ]
+}

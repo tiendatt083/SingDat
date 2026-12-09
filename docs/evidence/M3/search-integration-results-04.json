@@ -1,0 +1,245 @@
+{
+  "atUTC": "2026-12-08T06:17:40.564Z",
+  "runtime": "local workerd SQLite DO, explicit synthetic fixtures/fake clock/outbound interception only",
+  "actualYouTubeApiCalled": false,
+  "gitSHA": null,
+  "persistence": ".state/m3-integration-1796710657794",
+  "results": [
+    {
+      "id": "M3-T11 catalog empty default, accents/artist/fuzzy suggestions bounded and zero upstream",
+      "status": "PASS",
+      "observed": {
+        "suggestionsMax": 8,
+        "accentAndArtist": true,
+        "fuzzy": true,
+        "source": "explicit synthetic catalog fixture, no production coverage claim",
+        "candidatesMax": 100
+      },
+      "fixtureUpstreamCounts": {
+        "search": 0,
+        "videos": 0,
+        "playlistItems": 0,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M3-T11-FALLBACK persisted prefix/token/gram path after eviction",
+      "status": "PASS",
+      "observed": {
+        "forcedCapabilityFallback": true,
+        "realIndexedSql": true,
+        "fuzzy": true
+      },
+      "fixtureUpstreamCounts": {
+        "search": 0,
+        "videos": 0,
+        "playlistItems": 0,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M3-T12 validation rejects missing provenance/duplicate, atomic version invalidation and sample quarantine",
+      "status": "PASS",
+      "observed": {
+        "missingProvenanceRejected": true,
+        "duplicateRejected": true,
+        "oldVersionPreservedOnFailure": true,
+        "sampleRejectedByProductionClass": true,
+        "suggestionCacheInvalidated": true
+      },
+      "fixtureUpstreamCounts": {
+        "search": 0,
+        "videos": 0,
+        "playlistItems": 0,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M3-T13 five identical concurrent queries use one search and preserve 50 originals/order",
+      "status": "FAIL",
+      "error": "private search HTTP status (YOUTUBE_UNAVAILABLE)\n\n503 !== 200\n",
+      "fixtureUpstreamCounts": {
+        "search": 0,
+        "videos": 0,
+        "playlistItems": 0,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M3-T14 accent query keys differ, explicit next page/variant only, no arbitrary cursor or pasted URL",
+      "status": "FAIL",
+      "error": "private search HTTP status (YOUTUBE_UNAVAILABLE)\n\n503 !== 200\n",
+      "fixtureUpstreamCounts": {
+        "search": 0,
+        "videos": 0,
+        "playlistItems": 0,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M3-T15 day19 cache survives eviction/restart without TTL sliding",
+      "status": "FAIL",
+      "error": "private search HTTP status (YOUTUBE_UNAVAILABLE)\n\n503 !== 200\n",
+      "fixtureUpstreamCounts": {
+        "search": 0,
+        "videos": 0,
+        "playlistItems": 0,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M3-T16 metadata refresh never extends membership; exact20d query expires",
+      "status": "FAIL",
+      "error": "private search HTTP status (YOUTUBE_UNAVAILABLE)\n\n503 !== 200\n",
+      "fixtureUpstreamCounts": {
+        "search": 0,
+        "videos": 0,
+        "playlistItems": 0,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M3-T16-L1 fixed15m memory expiry, no extension from intervening reads",
+      "status": "FAIL",
+      "error": "private search HTTP status (YOUTUBE_UNAVAILABLE)\n\n503 !== 200\n",
+      "fixtureUpstreamCounts": {
+        "search": 0,
+        "videos": 0,
+        "playlistItems": 0,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M3-NEGATIVE legitimate empty30m only; no stale read at exact expiry",
+      "status": "FAIL",
+      "error": "private search HTTP status (YOUTUBE_UNAVAILABLE)\n\n503 !== 200\n",
+      "fixtureUpstreamCounts": {
+        "search": 0,
+        "videos": 0,
+        "playlistItems": 0,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M3-T17 selected playlists only, on-demand5page cap and local filtering use ordinary bucket",
+      "status": "FAIL",
+      "error": "private playlist-items HTTP status (YOUTUBE_UNAVAILABLE)\n\n503 !== 200\n",
+      "fixtureUpstreamCounts": {
+        "search": 0,
+        "videos": 0,
+        "playlistItems": 0,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M3-T18 100 misses then101st blocked; cache/suggest/playlist remain available",
+      "status": "FAIL",
+      "error": "private search HTTP status (YOUTUBE_UNAVAILABLE)\n\n503 !== 200\n",
+      "fixtureUpstreamCounts": {
+        "search": 0,
+        "videos": 0,
+        "playlistItems": 0,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M3-THRESHOLDS modes80/90/100 require explicit confirmation for new upstream",
+      "status": "FAIL",
+      "error": "private search HTTP status (YOUTUBE_UNAVAILABLE)\n\n503 !== 200\n",
+      "fixtureUpstreamCounts": {
+        "search": 0,
+        "videos": 0,
+        "playlistItems": 0,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M3-T18-UPSTREAM quotaExceeded blocks until next PT midnight and cache survives",
+      "status": "FAIL",
+      "error": "private search HTTP status (YOUTUBE_UNAVAILABLE)\n\n503 !== 200\n",
+      "fixtureUpstreamCounts": {
+        "search": 0,
+        "videos": 0,
+        "playlistItems": 0,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M3-T19 failed HTTP/schema/network-like/timeout attempts counted, no negative caching or implicit retries",
+      "status": "FAIL",
+      "error": "Expected values to be strictly equal:\n\n0 !== 4\n",
+      "fixtureUpstreamCounts": {
+        "search": 0,
+        "videos": 0,
+        "playlistItems": 0,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M3-ORDINARY separate cap and quotaExceeded suppress stale metadata with explicit partial result",
+      "status": "FAIL",
+      "error": "private search HTTP status (YOUTUBE_UNAVAILABLE)\n\n503 !== 200\n",
+      "fixtureUpstreamCounts": {
+        "search": 0,
+        "videos": 0,
+        "playlistItems": 0,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M3-LEASE restart uncertainty waits, expiry reserves a new charged attempt",
+      "status": "FAIL",
+      "error": "private search HTTP status (YOUTUBE_UNAVAILABLE)\n\n503 !== 200\n",
+      "fixtureUpstreamCounts": {
+        "search": 0,
+        "videos": 0,
+        "playlistItems": 0,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M3-RATE suggestions refill4perSecond/burst8, search6actor/20room bounds",
+      "status": "FAIL",
+      "error": "private search HTTP status (YOUTUBE_UNAVAILABLE)\n\n503 !== 200\n",
+      "fixtureUpstreamCounts": {
+        "search": 0,
+        "videos": 0,
+        "playlistItems": 0,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M3-T35 cache caps/usage accounting/cleanup use real SQLite DO and bounded memory",
+      "status": "FAIL",
+      "error": "private search HTTP status (YOUTUBE_UNAVAILABLE)\n\n503 !== 200\n",
+      "fixtureUpstreamCounts": {
+        "search": 0,
+        "videos": 0,
+        "playlistItems": 0,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M3-HTTP auth/CSRF gates, successful search once extends activity and suggestions never do",
+      "status": "FAIL",
+      "error": "public API search status\n\n503 !== 200\n",
+      "fixtureUpstreamCounts": {
+        "search": 0,
+        "videos": 0,
+        "playlistItems": 0,
+        "unexpected": 0
+      }
+    },
+    {
+      "id": "M3-ROOM-CLOSE awaited upstream cannot resurrect or deliver result after close",
+      "status": "FAIL",
+      "error": "public API search status\n\n503 !== 410\n",
+      "fixtureUpstreamCounts": {
+        "search": 0,
+        "videos": 0,
+        "playlistItems": 0,
+        "unexpected": 0
+      }
+    }
+  ]
+}

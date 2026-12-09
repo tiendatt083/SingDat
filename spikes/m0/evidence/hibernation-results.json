@@ -1,0 +1,24 @@
+{
+  "atUTC": "2026-12-08T03:28:21.633Z",
+  "results": [
+    {
+      "id": "M0-WS-02",
+      "status": "PASS",
+      "observed": {
+        "before": {
+          "scope": "m0-fixture",
+          "sequence": 1,
+          "instanceId": "2493079e-43cb-4d61-bc22-99e5ba7eb918"
+        },
+        "after": {
+          "scope": "m0-fixture",
+          "sequence": 2,
+          "instanceId": "ed9278c5-2ab6-4e98-b0c5-96c682de38c0"
+        },
+        "sameSocket": true,
+        "forcedLocalEviction": true,
+        "cloudHibernationMeasured": false
+      }
+    }
+  ]
+}

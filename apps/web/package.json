@@ -1,0 +1,4 @@
+{
+  "name": "@karaoke/web", "version": "0.0.0", "private": true, "type": "module",
+  "dependencies": { "@karaoke/api-client": "0.0.0", "@karaoke/contracts": "0.0.0", "@karaoke/core": "0.0.0", "react": "19.3.1", "react-dom": "19.3.1" }
+}

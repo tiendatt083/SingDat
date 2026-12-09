@@ -1,0 +1,31 @@
+{
+  "atUTC": "2026-12-08T20:38:50.655Z",
+  "status": "PARTIAL",
+  "reports": [
+    {
+      "path": "docs/evidence/M8/audit-all.json",
+      "exitCode": 1,
+      "counts": {
+        "info": 0,
+        "low": 0,
+        "moderate": 11,
+        "high": 0,
+        "critical": 0,
+        "total": 11
+      }
+    },
+    {
+      "path": "docs/evidence/M8/audit-runtime.json",
+      "exitCode": 0,
+      "counts": {
+        "info": 0,
+        "low": 0,
+        "moderate": 0,
+        "high": 0,
+        "critical": 0,
+        "total": 0
+      }
+    }
+  ],
+  "limitation": "Dependency audit is separate from source/secret scan. Remaining build-tool advisories require review; not a release-safe claim."
+}

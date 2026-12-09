@@ -1,0 +1,4 @@
+// Must run before Zod/React imports on Chromium 69. No media/autoplay/security polyfills.
+if(!('globalThis' in window))Object.defineProperty(window,'globalThis',{value:window,configurable:true,writable:true});
+if(!Object.fromEntries)Object.defineProperty(Object,'fromEntries',{value:(entries:Iterable<readonly [PropertyKey,unknown]>)=>{const result={};for(const [key,value] of entries)Object.defineProperty(result,key,{value,enumerable:true,configurable:true,writable:true});return result;},configurable:true,writable:true});
+if(!Promise.allSettled)Object.defineProperty(Promise,'allSettled',{value:(values:Iterable<unknown>)=>Promise.all(Array.from(values,value=>Promise.resolve(value).then(value=>({status:'fulfilled',value}),reason=>({status:'rejected',reason})))),configurable:true,writable:true});

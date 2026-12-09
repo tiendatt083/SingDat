@@ -1,0 +1,37 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "karaoke-v22-local",
+  "main": "apps/worker/src/index.ts",
+  "compatibility_date": "2026-12-03",
+  "workers_dev": false,
+  "preview_urls": false,
+  "send_metrics": false,
+  "vars": { "ENVIRONMENT": "development" },
+  "assets": { "directory": "./dist/assets", "binding": "ASSETS", "run_worker_first": true },
+  "durable_objects": { "bindings": [
+    { "name": "DIRECTORY", "class_name": "DirectoryDO" },
+    { "name": "ROOM", "class_name": "RoomDO" },
+    { "name": "SEARCH_QUOTA", "class_name": "SearchQuotaDO" }
+  ] },
+  "migrations": [{ "tag": "v1-sqlite", "new_sqlite_classes": ["DirectoryDO", "RoomDO", "SearchQuotaDO"] }],
+  "rules": [{ "type": "Text", "globs": ["**/*.sql"], "fallthrough": true }],
+  "observability": { "enabled": false },
+  "env": {
+    "staging": {
+      "name": "karaoke-v22-staging", "workers_dev": true, "vars": { "ENVIRONMENT": "staging" },
+      "durable_objects": { "bindings": [
+        { "name": "DIRECTORY", "class_name": "DirectoryDO" },
+        { "name": "ROOM", "class_name": "RoomDO" },
+        { "name": "SEARCH_QUOTA", "class_name": "SearchQuotaDO" }
+      ] }
+    },
+    "production": {
+      "name": "karaoke-v22-production", "workers_dev": true, "vars": { "ENVIRONMENT": "production" },
+      "durable_objects": { "bindings": [
+        { "name": "DIRECTORY", "class_name": "DirectoryDO" },
+        { "name": "ROOM", "class_name": "RoomDO" },
+        { "name": "SEARCH_QUOTA", "class_name": "SearchQuotaDO" }
+      ] }
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "appId": "org.karaoke.system.v22",
+  "productName": "Karaoke System V2.2",
+  "electronVersion": "45.6.1",
+  "electronDist": "node_modules/electron/dist",
+  "directories": {
+    "app": "dist/desktop",
+    "output": "dist/installers",
+    "buildResources": "apps/desktop/resources"
+  },
+  "files": [
+    "main.cjs",
+    "preload.cjs",
+    "icon.ico",
+    "package.json",
+    "renderer/**/*"
+  ],
+  "asar": true,
+  "npmRebuild": false,
+  "forceCodeSigning": false,
+  "win": {
+    "target": [
+      {
+        "target": "nsis",
+        "arch": [
+          "x64"
+        ]
+      }
+    ],
+    "icon": "apps/desktop/resources/icon.ico",
+    "artifactName": "Karaoke-Setup.exe",
+    "requestedExecutionLevel": "asInvoker"
+  },
+  "nsis": {
+    "oneClick": false,
+    "perMachine": false,
+    "allowElevation": false,
+    "allowToChangeInstallationDirectory": true,
+    "createDesktopShortcut": false,
+    "createStartMenuShortcut": true,
+    "runAfterFinish": false,
+    "deleteAppDataOnUninstall": false
+  },
+  "publish": null
+}

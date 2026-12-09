@@ -1,0 +1,574 @@
+{
+  "atUTC": "2026-12-08T07:52:41.514Z",
+  "runtime": "local Miniflare/workerd SQLite DO, explicit synthetic fixtures only",
+  "results": [
+    {
+      "id": "M1-I01 regression: production DO isolation and latest bootstrap",
+      "status": "PASS",
+      "observed": {
+        "DirectoryDO": [
+          "_schema_migrations",
+          "hosts",
+          "enrollments",
+          "rooms_index",
+          "directory_rate_buckets",
+          "operator_commands",
+          "__miniflare_do_name"
+        ],
+        "RoomDO": [
+          "_schema_migrations",
+          "room",
+          "closed_room_tombstone",
+          "web_sessions",
+          "queue_items",
+          "playback",
+          "commands",
+          "ws_tickets",
+          "room_rate_buckets",
+          "room_runtime",
+          "join_receipts",
+          "ws_ticket_context",
+          "closed_admin_receipt",
+          "playback_runtime",
+          "command_intents",
+          "player_reports",
+          "__miniflare_do_name"
+        ],
+        "SearchQuotaDO": [
+          "_schema_migrations",
+          "catalog_songs",
+          "search_cache",
+          "video_metadata",
+          "playlists",
+          "playlist_cache",
+          "quota_daily",
+          "upstream_leases",
+          "search_rate_buckets",
+          "catalog_state",
+          "catalog_tokens",
+          "catalog_grams",
+          "catalog_imports",
+          "catalog_batches",
+          "catalog_stage",
+          "catalog_stage_tokens",
+          "catalog_stage_grams",
+          "cache_refs",
+          "search_receipts",
+          "search_metrics",
+          "search_admin_commands",
+          "cache_usage",
+          "unavailable_videos",
+          "suggestion_buckets",
+          "_storage_capabilities",
+          "catalog_fts",
+          "catalog_fts_data",
+          "catalog_fts_idx",
+          "catalog_fts_content",
+          "catalog_fts_docsize",
+          "catalog_fts_config",
+          "__miniflare_do_name"
+        ]
+      }
+    },
+    {
+      "id": "M1-I02 regression: v1 to latest upgrades preserve data and are idempotent",
+      "status": "PASS",
+      "observed": {
+        "directory": {
+          "versions": [
+            {
+              "version": 1,
+              "applied_at": 1000
+            },
+            {
+              "version": 2,
+              "applied_at": 2000
+            },
+            {
+              "version": 3,
+              "applied_at": 2000
+            }
+          ],
+          "rows": {
+            "count": 1
+          },
+          "indexes": [
+            {
+              "name": "sqlite_autoindex_hosts_1"
+            },
+            {
+              "name": "sqlite_autoindex_hosts_2"
+            },
+            {
+              "name": "sqlite_autoindex_enrollments_1"
+            },
+            {
+              "name": "sqlite_autoindex_enrollments_2"
+            },
+            {
+              "name": "sqlite_autoindex_rooms_index_1"
+            },
+            {
+              "name": "sqlite_autoindex_rooms_index_2"
+            },
+            {
+              "name": "active_code"
+            },
+            {
+              "name": "active_host"
+            },
+            {
+              "name": "sqlite_autoindex_directory_rate_buckets_1"
+            },
+            {
+              "name": "enrollments_expiry"
+            },
+            {
+              "name": "directory_rate_gc"
+            },
+            {
+              "name": "pending_room_reconcile"
+            },
+            {
+              "name": "closed_index_gc"
+            },
+            {
+              "name": "sqlite_autoindex_operator_commands_1"
+            }
+          ]
+        },
+        "room": {
+          "versions": [
+            {
+              "version": 1,
+              "applied_at": 1000
+            },
+            {
+              "version": 2,
+              "applied_at": 2000
+            },
+            {
+              "version": 3,
+              "applied_at": 2000
+            },
+            {
+              "version": 4,
+              "applied_at": 2000
+            }
+          ],
+          "rows": {
+            "count": 1
+          },
+          "indexes": [
+            {
+              "name": "sqlite_autoindex_room_1"
+            },
+            {
+              "name": "sqlite_autoindex_closed_room_tombstone_1"
+            },
+            {
+              "name": "sqlite_autoindex_web_sessions_1"
+            },
+            {
+              "name": "sqlite_autoindex_web_sessions_2"
+            },
+            {
+              "name": "valid_web_sessions"
+            },
+            {
+              "name": "sqlite_autoindex_queue_items_1"
+            },
+            {
+              "name": "queue_wait_position"
+            },
+            {
+              "name": "queue_one_current"
+            },
+            {
+              "name": "sqlite_autoindex_commands_1"
+            },
+            {
+              "name": "command_gc"
+            },
+            {
+              "name": "sqlite_autoindex_ws_tickets_1"
+            },
+            {
+              "name": "sqlite_autoindex_room_rate_buckets_1"
+            },
+            {
+              "name": "ws_ticket_expiry"
+            },
+            {
+              "name": "tombstone_gc"
+            },
+            {
+              "name": "room_rate_gc"
+            },
+            {
+              "name": "session_revoke_gc"
+            },
+            {
+              "name": "sqlite_autoindex_join_receipts_1"
+            },
+            {
+              "name": "join_receipt_gc"
+            },
+            {
+              "name": "sqlite_autoindex_ws_ticket_context_1"
+            },
+            {
+              "name": "sqlite_autoindex_closed_admin_receipt_1"
+            },
+            {
+              "name": "queue_metadata_gc"
+            },
+            {
+              "name": "sqlite_autoindex_command_intents_1"
+            },
+            {
+              "name": "command_intent_gc"
+            },
+            {
+              "name": "sqlite_autoindex_player_reports_1"
+            },
+            {
+              "name": "player_report_gc"
+            }
+          ],
+          "terminalIdentity": [
+            {
+              "room_id": "fixture-room"
+            }
+          ]
+        },
+        "search": {
+          "versions": [
+            {
+              "version": 1,
+              "applied_at": 1000
+            },
+            {
+              "version": 2,
+              "applied_at": 2000
+            },
+            {
+              "version": 3,
+              "applied_at": 2000
+            }
+          ],
+          "rows": {
+            "count": 1
+          },
+          "indexes": [
+            {
+              "name": "sqlite_autoindex_catalog_songs_1"
+            },
+            {
+              "name": "catalog_title_idx"
+            },
+            {
+              "name": "catalog_artist_idx"
+            },
+            {
+              "name": "sqlite_autoindex_search_cache_1"
+            },
+            {
+              "name": "search_gc"
+            },
+            {
+              "name": "sqlite_autoindex_video_metadata_1"
+            },
+            {
+              "name": "video_gc"
+            },
+            {
+              "name": "sqlite_autoindex_playlists_1"
+            },
+            {
+              "name": "sqlite_autoindex_playlist_cache_1"
+            },
+            {
+              "name": "playlist_gc"
+            },
+            {
+              "name": "sqlite_autoindex_quota_daily_1"
+            },
+            {
+              "name": "sqlite_autoindex_upstream_leases_1"
+            },
+            {
+              "name": "sqlite_autoindex_upstream_leases_2"
+            },
+            {
+              "name": "sqlite_autoindex_search_rate_buckets_1"
+            },
+            {
+              "name": "upstream_lease_expiry"
+            },
+            {
+              "name": "search_rate_gc"
+            },
+            {
+              "name": "sqlite_autoindex_catalog_tokens_1"
+            },
+            {
+              "name": "catalog_token_song"
+            },
+            {
+              "name": "sqlite_autoindex_catalog_grams_1"
+            },
+            {
+              "name": "catalog_gram_song"
+            },
+            {
+              "name": "sqlite_autoindex_catalog_imports_1"
+            },
+            {
+              "name": "sqlite_autoindex_catalog_batches_1"
+            },
+            {
+              "name": "sqlite_autoindex_catalog_stage_1"
+            },
+            {
+              "name": "sqlite_autoindex_catalog_stage_2"
+            },
+            {
+              "name": "sqlite_autoindex_catalog_stage_tokens_1"
+            },
+            {
+              "name": "sqlite_autoindex_catalog_stage_grams_1"
+            },
+            {
+              "name": "sqlite_autoindex_cache_refs_1"
+            },
+            {
+              "name": "refs_video"
+            },
+            {
+              "name": "sqlite_autoindex_search_receipts_1"
+            },
+            {
+              "name": "search_receipt_gc"
+            },
+            {
+              "name": "sqlite_autoindex_search_metrics_1"
+            },
+            {
+              "name": "sqlite_autoindex_search_admin_commands_1"
+            },
+            {
+              "name": "search_cursor"
+            },
+            {
+              "name": "sqlite_autoindex_unavailable_videos_1"
+            },
+            {
+              "name": "unavailable_gc"
+            },
+            {
+              "name": "sqlite_autoindex_suggestion_buckets_1"
+            },
+            {
+              "name": "suggestion_bucket_gc"
+            }
+          ],
+          "cacheRows": [],
+          "refs": {
+            "count": 0
+          },
+          "usage": {
+            "videos": 0,
+            "queries": 0
+          }
+        }
+      }
+    },
+    {
+      "id": "M2-MIGRATION v2 to v3 preserves data and backfills room identity",
+      "status": "PASS",
+      "observed": {
+        "directory": {
+          "versions": [
+            {
+              "version": 1,
+              "applied_at": 1000
+            },
+            {
+              "version": 2,
+              "applied_at": 1000
+            },
+            {
+              "version": 3,
+              "applied_at": 2000
+            }
+          ],
+          "preservedRows": 1,
+          "identityBackfill": false
+        },
+        "room": {
+          "versions": [
+            {
+              "version": 1,
+              "applied_at": 1000
+            },
+            {
+              "version": 2,
+              "applied_at": 1000
+            },
+            {
+              "version": 3,
+              "applied_at": 2000
+            },
+            {
+              "version": 4,
+              "applied_at": 2000
+            }
+          ],
+          "preservedRows": 1,
+          "identityBackfill": true
+        }
+      }
+    },
+    {
+      "id": "M3-MIGRATION Search v2 to v3 keeps membership TTL and backfills refs/usage",
+      "status": "PASS",
+      "observed": {
+        "v2DataAndDeadlinePreserved": true,
+        "derivedReferencesBackfilled": true,
+        "usageBackfilled": true
+      }
+    },
+    {
+      "id": "M1-I03 failed upgrade rolls back DDL and migration version",
+      "status": "PASS",
+      "observed": {
+        "rejected": true,
+        "versions": [
+          {
+            "version": 1
+          }
+        ],
+        "rolledBack": []
+      }
+    },
+    {
+      "id": "M4-MIGRATION Room v3 to v4 preserves current identity, paused position and command receipts",
+      "status": "PASS",
+      "observed": {
+        "v3IdentityAndPositionPreserved": true,
+        "metadataNotInvented": true,
+        "receiptPreserved": true,
+        "v4Idempotent": true
+      }
+    },
+    {
+      "id": "M1-I04 migration drift and downgrade rejected",
+      "status": "PASS",
+      "observed": {
+        "drift": true,
+        "downgrade": true,
+        "versions": [
+          {
+            "version": 1
+          },
+          {
+            "version": 2
+          },
+          {
+            "version": 3
+          },
+          {
+            "version": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "M1-I05 FTS5",
+      "status": "PASS",
+      "observed": {
+        "mode": "fts5",
+        "count": 100,
+        "hostileCount": 0,
+        "totalRows": {
+          "count": 151
+        },
+        "longPrefixCount": 0,
+        "plan": [
+          {
+            "id": 4,
+            "parent": 0,
+            "notused": 164,
+            "detail": "SEARCH catalog_songs USING INDEX catalog_title_idx (normalized_title>? AND normalized_title<?)"
+          }
+        ],
+        "persistedMode": "fts5",
+        "capabilityFailureSimulated": false,
+        "storage": "real SQLite-backed DO in local workerd"
+      }
+    },
+    {
+      "id": "M1-I06 forced missing FTS module with real SQL fallback",
+      "status": "PASS",
+      "observed": {
+        "mode": "prefix",
+        "count": 100,
+        "hostileCount": 0,
+        "totalRows": {
+          "count": 151
+        },
+        "longPrefixCount": 1,
+        "plan": [
+          {
+            "id": 4,
+            "parent": 0,
+            "notused": 164,
+            "detail": "SEARCH catalog_songs USING INDEX catalog_title_idx (normalized_title>? AND normalized_title<?)"
+          }
+        ],
+        "persistedMode": "prefix",
+        "capabilityFailureSimulated": true,
+        "storage": "real SQLite-backed DO in local workerd"
+      }
+    },
+    {
+      "id": "M1-I07 storage errors do not silently select fallback",
+      "status": "PASS",
+      "observed": {
+        "rejected": true,
+        "capabilities": []
+      }
+    },
+    {
+      "id": "M1-I08 API and WS never return SPA or fixture success",
+      "status": "PASS",
+      "observed": {
+        "statuses": {
+          "/api/v1/rooms": 401,
+          "/api/v1/rooms/test/search": 401,
+          "/ws/rooms/test": 401
+        },
+        "publicTestRoute": 404,
+        "mockBindingIgnored": true
+      }
+    },
+    {
+      "id": "M1-I09 health security headers and origin guard",
+      "status": "PASS",
+      "observed": {
+        "healthStatus": 200,
+        "foreignOriginStatus": 403
+      }
+    },
+    {
+      "id": "M1-I10 SPA fallback only for navigation routes",
+      "status": "PASS",
+      "observed": {
+        "navigation": 200,
+        "missingAsset": 404,
+        "existingAsset": 200
+      }
+    }
+  ]
+}

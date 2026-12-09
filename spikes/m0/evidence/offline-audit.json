@@ -1,0 +1,144 @@
+{
+  "atUTC": "2026-12-08T03:28:03.851Z",
+  "scope": "Offline installed dependencies and schema provenance only; no cloud or provider requests",
+  "results": [
+    {
+      "id": "M0-TOOLCHAIN-01",
+      "status": "PASS",
+      "observed": {
+        "node": "v24.18.0",
+        "lts": "Krypton",
+        "platform": "win32",
+        "architecture": "x64",
+        "dependencies": [
+          {
+            "name": "hono",
+            "pinned": "5.0.0",
+            "installed": "5.0.0",
+            "engines": {
+              "node": ">=22.12.0"
+            }
+          },
+          {
+            "name": "@cloudflare/workers-types",
+            "pinned": "5.20261207.1",
+            "installed": "5.20261207.1",
+            "engines": null
+          },
+          {
+            "name": "@playwright/test",
+            "pinned": "1.65.2",
+            "installed": "1.65.2",
+            "engines": {
+              "node": ">=20"
+            }
+          },
+          {
+            "name": "@types/node",
+            "pinned": "24.19.4",
+            "installed": "24.19.4",
+            "engines": null
+          },
+          {
+            "name": "electron",
+            "pinned": "45.6.1",
+            "installed": "45.6.1",
+            "engines": {
+              "node": ">= 22.12.0"
+            }
+          },
+          {
+            "name": "esbuild",
+            "pinned": "0.28.2",
+            "installed": "0.28.2",
+            "engines": {
+              "node": ">=18"
+            }
+          },
+          {
+            "name": "miniflare",
+            "pinned": "5.20261203.0-beta",
+            "installed": "5.20261203.0-beta",
+            "engines": {
+              "node": ">=22.12.0"
+            }
+          },
+          {
+            "name": "typescript",
+            "pinned": "7.0.2",
+            "installed": "7.0.2",
+            "engines": {
+              "node": ">=16.20.0"
+            }
+          },
+          {
+            "name": "wrangler",
+            "pinned": "4.171.1",
+            "installed": "4.171.1",
+            "engines": {
+              "node": ">=22.12.0"
+            }
+          },
+          {
+            "name": "ws",
+            "pinned": "8.23.1",
+            "installed": "8.23.1",
+            "engines": {
+              "node": ">=10.0.0"
+            }
+          },
+          {
+            "name": "workerd",
+            "installed": "1.20261203.1",
+            "engines": {
+              "node": ">=16"
+            },
+            "role": "transitive/native package"
+          },
+          {
+            "name": "@cloudflare/workerd-windows-64",
+            "installed": "1.20261203.1",
+            "engines": {
+              "node": ">=16"
+            },
+            "role": "transitive/native package"
+          },
+          {
+            "name": "@typescript/typescript-win32-x64",
+            "installed": "7.0.2",
+            "engines": {
+              "node": ">=16.20.0"
+            },
+            "role": "transitive/native package"
+          }
+        ]
+      }
+    },
+    {
+      "id": "M0-SCHEMA-01",
+      "status": "PASS",
+      "observed": {
+        "schemas": [
+          {
+            "name": "directory",
+            "sha256": "934e47de63748a1f739e62d7a2f18024d165deda83830511be4221639b37acab"
+          },
+          {
+            "name": "room",
+            "sha256": "c42bb85e86239119928c90299b3b60800df7ab88d541c043c165cc7cb5c4d84c"
+          },
+          {
+            "name": "search",
+            "sha256": "582982a7689599894050656b3f61cd98cd698f49de9c57475ef9cadf18ecf75f"
+          }
+        ],
+        "transformation": "Split by the three documented DO markers; remove whole-line comments only; canonical source unchanged"
+      }
+    }
+  ],
+  "electronBinaryPresent": false,
+  "nativePlaybackTested": false,
+  "cloudAccountTested": false,
+  "buildTarget": "chrome69",
+  "targetFirmwareEngineTested": false
+}
